@@ -148,6 +148,12 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .capa .pais{z-index:0}
 .capa .titulao{font-size:clamp(58px,14vw,120px);margin:14px 0 12px}
 .capa .in p{font-size:clamp(17px,3.6vw,22px)}
+.abertura{background:#f7ecd9!important;justify-content:flex-start!important;overflow-y:auto;padding-top:20px!important}
+.abertura .banner{width:min(980px,100%);height:auto;border-radius:22px;box-shadow:0 14px 40px rgba(120,80,40,.2);display:block}
+.abertura .sub2{margin-top:2px}
+.capa{display:block!important;min-height:0!important;background:#f7ecd9!important}
+.capa img{display:block;width:100%;max-height:78vh;object-fit:cover;object-position:left center}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -176,22 +182,17 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 </defs></svg>
 
 <div class="abertura" id="abertura">
-  <svg class="pais"><use href="#pais"/></svg>
-  <div class="marca">Estudo da Palavra · 40 dias de gratidão</div>
-  <h1 class="titulao">Café<br>com Cristo</h1>
+  <img class="banner" src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico">
   <p class="sub2">Um café, boas leituras, boas amizades e Cristo no centro de tudo.</p>
   <div class="livro"><img src="capa-livro.png" alt="Capa do livro Gratidão" onerror="this.remove()" onload="this.parentNode.querySelector('.alt').remove()"><div class="alt"><i>Livro em estudo</i><b>Gratidão</b><i>Mary K. Mohler</i></div></div>
+  <div class="marca">Estudando agora · 40 dias de gratidão</div>
   <div class="btns"><button id="entrar">Começar o estudo de hoje</button>
   <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a></div>
 </div>
 
 <header class="capa">
-  <svg class="pais"><use href="#pais"/></svg>
-  <div class="in">
-    <small>Estudo da Palavra · 40 dias de gratidão</small>
-    <h1 class="titulao">Café com Cristo</h1>
-    <p id="livro">Estudando juntas o livro Gratidão, de Mary K. Mohler</p>
-  </div>
+  <img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico">
+  <h1 class="so-leitor">Café com Cristo — 40 dias de Gratidão</h1>
 </header>
 
 <section class="pag sobre" id="grupo">
