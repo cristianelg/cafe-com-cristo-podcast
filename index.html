@@ -165,10 +165,26 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .banner-dia img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:24px;box-shadow:0 10px 30px rgba(120,80,40,.18)}
 .caixa-oracao{background:radial-gradient(circle at 92% 10%,#f6dcd6 0,transparent 50%),radial-gradient(circle at 5% 100%,#e1ebdc 0,transparent 55%),#fbf3e8;border:1px solid var(--linha);border-radius:28px;padding:30px 28px;font-family:var(--serif);font-size:clamp(20px,4vw,24px);line-height:1.55}
 .caixa-oracao p:last-child{margin-bottom:0}
+body[data-view="inicio"]{overflow:hidden}
+body:not([data-view="inicio"]) .abertura{display:none!important}
+body[data-view="inicio"] .topbar,body[data-view="inicio"] .capa,body[data-view="inicio"] #grupo,body[data-view="inicio"] .faixa,body[data-view="inicio"] #estudo,body[data-view="inicio"] footer,body[data-view="inicio"] .fs{display:none}
+body[data-view="sobre"] .faixa,body[data-view="sobre"] #estudo{display:none}
+body[data-view="estudo"] .capa,body[data-view="estudo"] #grupo{display:none}
+.btn-ab{display:block;width:min(330px,100%);text-align:center;text-decoration:none;border-radius:99px;padding:15px 22px;font:500 16px var(--sans);background:rgba(255,252,246,.92);color:#5a3a30;border:1px solid #e4d5bb;box-shadow:0 8px 22px rgba(120,80,50,.18)}
+.btn-ab.primario{background:#c98f86;color:#fff;border-color:#c98f86}
+.btn-ab.zap{background:#25a66a;color:#fff;border-color:#25a66a}
+.acoes-ab{gap:10px!important}
+.topbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;max-width:980px;margin:0 auto;padding:16px 22px 4px}
+.topbar a{text-decoration:none;color:var(--tinta);border:1px solid var(--linha);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:400;background:#fffaf2}
+.topbar a.at{background:#c98f86;color:#fff;border-color:#c98f86}
+.topbar a.zap-s{margin-left:auto;background:#25a66a;color:#fff;border-color:#25a66a}
+.cartao-link{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s;cursor:pointer}
+.cartao-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(120,80,50,.16)}
+.cartao-link .abrir{display:inline-block;margin-top:14px;background:#c98f86;color:#fff;border-radius:99px;padding:10px 20px;font-weight:500;font-size:15px}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
-<body>
+<body data-view="inicio">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c9d4"/><stop offset=".45" stop-color="#fbdcc4"/><stop offset=".75" stop-color="#fde9bd"/><stop offset="1" stop-color="#fff4d9"/></linearGradient>
   <radialGradient id="sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6cf"/><stop offset=".35" stop-color="#ffe29a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/></radialGradient>
@@ -195,10 +211,13 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 <div class="abertura" id="abertura">
   <picture class="fundo"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
   <div class="acoes-ab">
-    <button id="entrar">Começar o estudo de hoje</button>
-    <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a>
+    <a class="btn-ab primario" href="#estudo">Começar o estudo</a>
+    <a class="btn-ab" href="#sobre">Sobre o grupo</a>
+    <a class="btn-ab zap" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Grupo no WhatsApp</a>
   </div>
 </div>
+
+<nav class="topbar" id="topbar"><a href="#inicio">← Início</a><a href="#sobre" data-v="sobre">Sobre o grupo</a><a href="#estudo" data-v="estudo">Estudo de hoje</a><a class="zap-s" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">WhatsApp</a></nav>
 
 <header class="capa">
   <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
@@ -214,7 +233,7 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
   <p class="obj">Teremos encontros presenciais mensais para tomar um café, conversar e fortalecer nossa amizade e comunhão. Somos um pequeno grupo independente, sem vínculo com igrejas, denominações ou ministérios.</p>
   <a class="cta" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Participar do grupo no WhatsApp</a>
   <div class="cards">
-    <div class="cartao">
+    <a class="cartao cartao-link" href="#estudo">
       <img class="livro-card" src="capa-livro.png" alt="Capa do livro Gratidão"><h3>Estudo em andamento</h3>
       <dl>
         <dt>Livro</dt><dd>Gratidão — Um estudo para mulheres de todas as idades</dd>
@@ -224,7 +243,8 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
         <dt>Hoje</dt><dd id="hojeDia">—</dd>
       </dl>
       <p class="nota">Todo dia: leitura, estudo bíblico, áudio e perguntas para meditar.</p>
-    </div>
+      <span class="abrir">Abrir o estudo de hoje →</span>
+    </a>
     <div class="cartao">
       <h3>Orientações da jornada</h3>
       <ul class="ok">
@@ -342,7 +362,7 @@ function render(){
       <div class="eyebrow">Dia ${esc(e.dia)} de ${TOTAL}${L.titulo ? ' · ' + esc(L.titulo) : ''}</div>
       <h2 class="titulo">${esc(e.titulo)}</h2>
       <div class="data">${data(e.data)}</div>
-      <nav class="menu"><a href="#grupo">O grupo</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a>${e.oracao ? '<a href="#oracao">Oração</a>' : ''}<a href="#perguntas">Perguntas</a></nav>
+      <nav class="menu"><a href="#sobre">O grupo</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a>${e.oracao ? '<a href="#oracao">Oração</a>' : ''}<a href="#perguntas">Perguntas</a></nav>
     </div>
 
     <section id="audio" class="audios">
@@ -422,9 +442,19 @@ async function montarAudios(e){
 }
 function ir(i){ if (i >= 0 && i < D.estudos.length){ atual = i; render(); scrollTo({top: $('.faixa').offsetTop, behavior:'smooth'}); } }
 $('#aa').onclick = () => { const r = document.documentElement.style; r.setProperty('--fs', r.getPropertyValue('--fs') === '21px' ? '17px' : '21px'); };
-const ab = $("#abertura");
-if (sessionStorage.getItem("entrou")) ab.remove();
-else { document.body.style.overflow = "hidden"; $("#entrar").onclick = () => { ab.classList.add("sai"); document.body.style.overflow = ""; sessionStorage.setItem("entrou", "1"); setTimeout(() => ab.remove(), 700); }; }
+const VISTAS = ['inicio','sobre','estudo']; let primeira = true;
+function setVista(v){
+  document.body.dataset.view = v;
+  document.querySelectorAll('.topbar a[data-v]').forEach(a => a.classList.toggle('at', a.dataset.v === v));
+  scrollTo(0, 0);
+}
+function rota(){
+  const h = location.hash.slice(1);
+  if (VISTAS.includes(h)) setVista(h);
+  else if (primeira) setVista(h ? 'estudo' : 'inicio');   // âncoras internas (#audio, #leitura...) não trocam de tela
+  primeira = false;
+}
+addEventListener('hashchange', rota); rota();
 </script>
 </body>
 </html>
