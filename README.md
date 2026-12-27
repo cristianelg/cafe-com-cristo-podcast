@@ -1,4 +1,4 @@
-# Café com Cristo — Fábrica de podcasts (protótipo 1)
+# Café com Cristo — Fábrica de podcasts (narração didática e pausada)
 Gera dois arquivos MP3 por dia: devocional e Uma Pitada de Estudo Bíblico.
 Trilha instrumental original (gerada para este projeto), reutilizada com transições suaves.
 Abertura 5 s, encerramento 7 s, narração em primeiro plano.
@@ -20,8 +20,8 @@ Para usar uma gravação autorizada:
 ```
 python gerar.py --dia 1 --tipo devocional --voz-gravada minha_voz.wav
 ```
-A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=-8%.
-Arquivos de saída ficam em saida/. O programa não sobrescreve áudios existentes.
+A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=-18%.
+Arquivos de saída ficam em saida/. O programa preserva os arquivos existentes por padrão; use `--force` para regenerar com substituição atômica após validação.
 ## Rotina diária: publicação automática
 - Dia 1: 27/12/2026; dia 40: 04/02/2027 (horário de Brasília).
 - Cristiane autorizou em 27/12/2026 a publicação automática diária de roteiros autorais, estudos autorais e MP3 originais no repositório público, sem aprovação prévia.
@@ -53,3 +53,10 @@ Arquivos de saída ficam em saida/. O programa não sobrescreve áudios existent
 - Piper: instalação e comando de ajuda verificados, sem modelo feminino disponível localmente.
 - Mixagem Python/FFmpeg: teste técnico com tom de 58 segundos (não é uma voz) e trilha original de 48 segundos, gerando MP3 de 70 segundos com repetição suave, entrada e saída. Decodificação aprovada, sem estouro detectado na medição.
 - Trilha original: decodificação e duração verificadas; qualidade musical não foi avaliada por escuta neste ambiente.
+
+## Perfil narrativo
+- Edge TTS: `pt-BR-FranciscaNeural` a -18% (10 pontos abaixo de -8% original); Piper: `atempo=0.90`.
+- Roteiros aceitam listas de objetos `texto` e `pausa` (em segundos); texto antigo continua aceito.
+- Pausas de cerca de 1,4–2 s entre blocos e 3,5 s em perguntas reflexivas.
+- Trilha de fundo em 0,07 de ganho durante a fala; introdução de 5 s e encerramento de 7 s.
+- Estruture os próximos roteiros com contexto, explicação, exemplo, aplicação, reflexão e oração. Não acrescente texto não autorizado do livro.

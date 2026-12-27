@@ -1,5 +1,103 @@
 {
   "tema": "A graça de Deus, fonte da nossa gratidão",
-  "devocional": "Olá, queridos! Sejam bem-vindos ao Café com Cristo. Preparem o café, abram a Bíblia e vamos separar alguns minutos para o segundo dia da nossa jornada de gratidão. Hoje iniciamos o capítulo Uma fonte transbordante, do livro Gratidão, de Mary K. Mohler. O tema é a graça de Deus, fonte da nossa gratidão. Quantas vezes fazemos planos de orar com mais constância, ler a Bíblia e valorizar cada bênção, mas, com o passar dos dias, percebemos que não conseguimos manter tudo aquilo que planejamos? A leitura de hoje nos convida a voltar ao essencial. A verdadeira gratidão cristã não começa com um desempenho perfeito, nem depende de termos uma vida sem dificuldades. Ela começa com o reconhecimento daquilo que Deus fez por nós em Cristo. Em Efésios, capítulo dois, versículos oito e nove, Paulo ensina que somos salvos pela graça, mediante a fé, e que a salvação é dom de Deus, não uma conquista de nossas obras. Que verdade preciosa! Antes mesmo de pedirmos uma nova bênção material, já temos motivos profundos para agradecer. Recebemos o perdão, a reconciliação com o Senhor e a esperança de uma nova vida. Em Efésios, capítulo um, versículo sete, a redenção e o perdão estão associados à riqueza da graça divina. E em Romanos, capítulo oito, Paulo nos encoraja lembrando que nada pode nos separar do amor de Deus em Cristo. Quando nos esquecemos dessas verdades, é fácil transformar nossa relação com Deus em uma lista de pedidos, preocupações e expectativas. Mas podemos começar o dia de outra maneira. Podemos dizer: Senhor, antes mesmo de apresentar meus pedidos, quero lembrar quem tu és e agradecer pela tua graça. Isso não significa esconder nossas tristezas ou ignorar o que precisamos. Podemos apresentar tudo ao Senhor e, ao mesmo tempo, descansar no seu amor. O nosso desafio de hoje é escrever três motivos de gratidão relacionados àquilo que recebemos em Cristo. Depois, escolham uma atitude concreta de bondade para demonstrar essa gratidão. Vamos orar. Senhor, agradecemos pela salvação que recebemos em Jesus, pelo perdão e pela tua presença. Ajuda-nos a não esquecer o evangelho em meio às tarefas e dificuldades do dia. Que a oração e a leitura da tua Palavra não sejam apenas obrigações, mas expressões de amor e comunhão contigo. Transforma nossa gratidão em humildade, generosidade e cuidado com as pessoas ao nosso redor. Em nome de Jesus, amém. Até amanhã, queridos! Café com Cristo: um café, boas leituras, boas amizades e Cristo no centro de tudo!",
-  "pitada": "Olá, queridos! Sejam bem-vindos a Uma Pitada de Estudo Bíblico, do Café com Cristo. Hoje vamos aprofundar Efésios, capítulo dois, versículos oito a dez, e compreender a relação entre graça, fé, boas obras e gratidão. Antes de analisar esses versículos, precisamos observar o contexto. Nos primeiros versículos do capítulo, Paulo descreve a condição humana distante de Deus. No versículo quatro, porém, a passagem muda de direção e apresenta Deus como rico em misericórdia, movido pelo seu grande amor. A iniciativa da reconciliação é divina. Em seguida, Paulo afirma que a salvação é pela graça, por meio da fé. A palavra graça aponta para um favor que não conquistamos por nossos méritos. A fé é a confiança pela qual recebemos esse presente, e não uma realização espiritual da qual possamos nos orgulhar. O versículo nove exclui as obras como fundamento da salvação. Mas precisamos ler também o versículo dez, porque Paulo não está ensinando que as boas obras não têm importância. Ele explica que fomos criados em Cristo Jesus para boas obras. Observem a ordem: não fazemos o bem para comprar a salvação. Praticamos o bem como fruto da nova vida que recebemos pela graça. Essa distinção ajuda a compreender nosso tema de hoje. Podemos dedicar tempo à oração, à leitura bíblica e à gratidão, sem transformar essas práticas em tentativas de merecer o amor do Senhor. Elas são respostas de fé e de amor a Deus. Em Efésios, capítulo um, versículo sete, Paulo relaciona o perdão à riqueza da graça divina. Segunda Timóteo, capítulo um, versículo nove, reforça que o chamado de Deus não se fundamenta em nossas obras. E segunda Coríntios, capítulo cinco, versículo dezessete, aponta para a nova vida em Cristo. Essas passagens se complementam: o evangelho muda nosso relacionamento com Deus e, consequentemente, nossa maneira de viver. Pensem em uma aplicação prática. Quando percebermos que nossa gratidão se tornou mecânica, podemos retornar à Palavra e recordar a misericórdia que recebemos. Quando estivermos enfrentando dificuldades, podemos apresentar nossas necessidades a Deus sem esquecer que seu amor não depende de uma circunstância favorável. Para refletir: tenho tentado conquistar a aceitação de Deus, ou tenho vivido em gratidão pela graça que recebo em Cristo? Vamos orar. Senhor, abre nosso entendimento para compreender tua Palavra. Ajuda-nos a viver em fé, humildade e gratidão, lembrando que nossas boas obras são uma resposta ao teu amor. Que o teu evangelho transforme nosso coração e nossas atitudes todos os dias. Em nome de Jesus, amém. Até a próxima Pitada de Estudo Bíblico!"
+  "devocional": [
+    {
+      "texto": "Olá, queridos! Sejam bem-vindos ao Café com Cristo. Preparem o café, abram a Bíblia e vamos separar alguns minutos para o segundo dia da nossa jornada de gratidão. Hoje iniciamos o capítulo Uma fonte transbordante, do livro Gratidão, de Mary K. Mohler. O tema é a graça de Deus, fonte da nossa gratidão.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Quantas vezes fazemos planos de orar com mais constância, ler a Bíblia e valorizar cada bênção, mas, com o passar dos dias, percebemos que não conseguimos manter tudo aquilo que planejamos?",
+      "pausa": 3.5
+    },
+    {
+      "texto": "A leitura de hoje nos convida a voltar ao essencial. A verdadeira gratidão cristã não começa com um desempenho perfeito, nem depende de termos uma vida sem dificuldades. Ela começa com o reconhecimento daquilo que Deus fez por nós em Cristo.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Em Efésios, capítulo dois, versículos oito e nove, Paulo ensina que somos salvos pela graça, mediante a fé, e que a salvação é dom de Deus, não uma conquista de nossas obras. Que verdade preciosa! Antes mesmo de pedirmos uma nova bênção material, já temos motivos profundos para agradecer.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Recebemos o perdão, a reconciliação com o Senhor e a esperança de uma nova vida. Em Efésios, capítulo um, versículo sete, a redenção e o perdão estão associados à riqueza da graça divina. E em Romanos, capítulo oito, Paulo nos encoraja lembrando que nada pode nos separar do amor de Deus em Cristo.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Quando nos esquecemos dessas verdades, é fácil transformar nossa relação com Deus em uma lista de pedidos, preocupações e expectativas. Mas podemos começar o dia de outra maneira. Podemos dizer: Senhor, antes mesmo de apresentar meus pedidos, quero lembrar quem tu és e agradecer pela tua graça. Isso não significa esconder nossas tristezas ou ignorar o que precisamos.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Podemos apresentar tudo ao Senhor e, ao mesmo tempo, descansar no seu amor. Imagine alguém que deixou de fazer a leitura bíblica durante alguns dias. Essa pessoa pode retomar sua rotina em comunhão com Deus, sem achar que precisa conquistar o amor do Senhor por desempenho.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "O nosso desafio de hoje é escrever três motivos de gratidão relacionados àquilo que recebemos em Cristo. Depois, escolham uma atitude concreta de bondade para demonstrar essa gratidão.",
+      "pausa": 2
+    },
+    {
+      "texto": "Reflitam: se eu não receber uma nova bênção material hoje, por quais motivos já posso agradecer ao Senhor?",
+      "pausa": 3.5
+    },
+    {
+      "texto": "Vamos orar.",
+      "pausa": 2
+    },
+    {
+      "texto": "Senhor, agradecemos pela salvação que recebemos em Jesus, pelo perdão e pela tua presença. Ajuda-nos a não esquecer o evangelho em meio às tarefas e dificuldades do dia. Que a oração e a leitura da tua Palavra não sejam apenas obrigações, mas expressões de amor e comunhão contigo.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Transforma nossa gratidão em humildade, generosidade e cuidado com as pessoas ao nosso redor. Em nome de Jesus, amém.",
+      "pausa": 2
+    },
+    {
+      "texto": "Até amanhã, queridos! Café com Cristo: um café, boas leituras, boas amizades e Cristo no centro de tudo!",
+      "pausa": 1
+    }
+  ],
+  "pitada": [
+    {
+      "texto": "Olá, queridos! Sejam bem-vindos a Uma Pitada de Estudo Bíblico, do Café com Cristo. Hoje vamos aprofundar Efésios, capítulo dois, versículos oito a dez, e compreender a relação entre graça, fé, boas obras e gratidão. Antes de analisar esses versículos, precisamos observar o contexto. Nos primeiros versículos do capítulo, Paulo descreve a condição humana distante de Deus.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "No versículo quatro, porém, a passagem muda de direção e apresenta Deus como rico em misericórdia, movido pelo seu grande amor. A iniciativa da reconciliação é divina. Em seguida, Paulo afirma que a salvação é pela graça, por meio da fé. A palavra graça aponta para um favor que não conquistamos por nossos méritos.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "A fé é a confiança pela qual recebemos esse presente, e não uma realização espiritual da qual possamos nos orgulhar. O versículo nove exclui as obras como fundamento da salvação. Mas precisamos ler também o versículo dez, porque Paulo não está ensinando que as boas obras não têm importância. Ele explica que fomos criados em Cristo Jesus para boas obras.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Observem a ordem: não fazemos o bem para comprar a salvação. Praticamos o bem como fruto da nova vida que recebemos pela graça. Essa distinção ajuda a compreender nosso tema de hoje. Podemos dedicar tempo à oração, à leitura bíblica e à gratidão, sem transformar essas práticas em tentativas de merecer o amor do Senhor.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Elas são respostas de fé e de amor a Deus. Em Efésios, capítulo um, versículo sete, Paulo relaciona o perdão à riqueza da graça divina. Segunda Timóteo, capítulo um, versículo nove, reforça que o chamado de Deus não se fundamenta em nossas obras. E segunda Coríntios, capítulo cinco, versículo dezessete, aponta para a nova vida em Cristo.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Essas passagens se complementam: o evangelho muda nosso relacionamento com Deus e, consequentemente, nossa maneira de viver. Pensem em alguém que ajuda um vizinho: essa atitude não compra o favor de Deus; pode ser uma expressão da gratidão pela graça recebida. Pensem em uma aplicação prática.",
+      "pausa": 1.5
+    },
+    {
+      "texto": "Quando percebermos que nossa gratidão se tornou mecânica, podemos retornar à Palavra e recordar a misericórdia que recebemos. Quando estivermos enfrentando dificuldades, podemos apresentar nossas necessidades a Deus sem esquecer que seu amor não depende de uma circunstância favorável.",
+      "pausa": 2
+    },
+    {
+      "texto": "Para refletir: tenho tentado conquistar a aceitação de Deus, ou tenho vivido em gratidão pela graça que recebo em Cristo?",
+      "pausa": 3.5
+    },
+    {
+      "texto": "Vamos orar.",
+      "pausa": 2
+    },
+    {
+      "texto": "Senhor, abre nosso entendimento para compreender tua Palavra. Ajuda-nos a viver em fé, humildade e gratidão, lembrando que nossas boas obras são uma resposta ao teu amor. Que o teu evangelho transforme nosso coração e nossas atitudes todos os dias. Em nome de Jesus, amém.",
+      "pausa": 2
+    },
+    {
+      "texto": "Até a próxima Pitada de Estudo Bíblico!",
+      "pausa": 1
+    }
+  ]
 }

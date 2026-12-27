@@ -2,6 +2,8 @@
 import argparse
 import asyncio
 import json
+import re
+import os
 import shutil
 import subprocess
 import tempfile
@@ -35,7 +37,62 @@ def narrate(text, path, args):
     if not path.exists() or duration(path) <= 0:
         raise ValueError("A síntese não retornou áudio válido.")
 
-def mix(voice, music, dest, gain=0.12):
+def sections(content):
+    """Accept legacy string or a list of {texto, pausa} blocks."""
+    if isinstance(content, str):
+        blocks = []
+        for paragraph in re.split(r"\n\s*\n", content):
+            sentences = re.split(r"(?<=[.!?])\s+", paragraph.strip())
+            group = []
+            for sentence in sentences:
+                if not sentence:
+                    continue
+                if group and len(" ".join(group + [sentence]).split()) > 65:
+                    blocks.append({"texto": " ".join(group), "pausa": 1.4})
+                    group = []
+                group.append(sentence)
+                if sentence.endswith("?"):
+                    blocks.append({"texto": " ".join(group), "pausa": 3.5})
+                    group = []
+            if group:
+                blocks.append({"texto": " ".join(group), "pausa": 1.4})
+        return blocks
+    if not isinstance(content, list) or not content:
+        raise ValueError("Forneça texto ou lista de blocos narrativos.")
+    blocks = []
+    for block in content:
+        if not isinstance(block, dict) or not isinstance(block.get("texto"), str):
+            raise ValueError("Cada bloco precisa de texto.")
+        text = block["texto"].strip()
+        pause = float(block.get("pausa", 1.4))
+        if not text or not 0 <= pause <= 8:
+            raise ValueError("Bloco vazio ou pausa fora do intervalo 0–8 s.")
+        blocks.append({"texto": text, "pausa": pause})
+    return blocks
+
+def narrate_sections(content, path, args):
+    """Renderiza cada bloco separadamente; pausas são inseridas na faixa de voz."""
+    blocks = sections(content)
+    if not blocks:
+        raise ValueError("Roteiro sem blocos válidos.")
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        files = []
+        for i, block in enumerate(blocks):
+            raw = tmp / f"voz-{i:03d}.{ 'mp3' if args.engine == 'edge' else 'wav' }"
+            narrate(block["texto"], raw, args)
+            pcm = tmp / f"bloco-{i:03d}.wav"
+            tempo = "atempo=0.90," if args.engine == "piper" else ""
+            run("ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
+                f"{tempo}aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={block['pausa']}",
+                "-c:a", "pcm_s16le", pcm)
+            files.append(pcm)
+        manifest = tmp / "concat.txt"
+        manifest.write_text("".join(f"file '{p.name}'\n" for p in files), encoding="utf-8")
+        run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0",
+            "-i", manifest, "-c:a", "pcm_s16le", path)
+
+def mix(voice, music, dest, gain=0.07):
     n = duration(voice)
     intro, outro = 5, 7
     total = n + intro + outro
@@ -66,7 +123,13 @@ def mix(voice, music, dest, gain=0.12):
         if abs(duration(temporary)-total) > 0.5:
             raise ValueError("Duração inesperada na mixagem.")
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(temporary, dest)
+        # Publicação atômica: nunca substitui o anterior por arquivo incompleto.
+        staged = dest.with_suffix(".pending.mp3")
+        try:
+            shutil.copyfile(temporary, staged)
+            os.replace(staged, dest)
+        finally:
+            staged.unlink(missing_ok=True)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -74,12 +137,13 @@ def main():
     parser.add_argument("--inicio", default="2026-12-27")
     parser.add_argument("--engine", choices=["edge", "piper"], default="edge")
     parser.add_argument("--voice", default="pt-BR-FranciscaNeural")
-    parser.add_argument("--rate", default="-8%")
+    parser.add_argument("--rate", default="-18%")
     parser.add_argument("--model", help="Arquivo .onnx Piper para execução local.")
     parser.add_argument("--music", type=Path, default=ROOT/"assets"/"trilha_original.mp3")
-    parser.add_argument("--gain", type=float, default=.12)
+    parser.add_argument("--gain", type=float, default=.07)
     parser.add_argument("--output", type=Path, default=ROOT/"saida")
     parser.add_argument("--tipo", choices=["devocional","pitada","ambos"], default="ambos")
+    parser.add_argument("--force", action="store_true", help="Regenera e substitui o MP3 somente após validação.")
     parser.add_argument("--voz-gravada", type=Path, help="Usa gravação em vez de síntese. Requer --tipo devocional ou pitada.")
     args = parser.parse_args()
     if not 0 <= args.gain <= .28:
@@ -100,16 +164,16 @@ def main():
     kinds = ["devocional","pitada"] if args.tipo=="ambos" else [args.tipo]
     for kind in kinds:
         dest = args.output/f"Cafe_com_Cristo_Dia_{day:02d}_{kind}.mp3"
-        if dest.exists():
-            print(f"Já existe: {dest}. Apague ou escolha outra pasta para regenerar.")
+        if dest.exists() and not args.force:
+            print(f"Já existe: {dest}. Use --force para regenerar.")
             continue
         with tempfile.TemporaryDirectory() as tmp:
             voice = args.voz_gravada
             if voice is None:
-                voice = Path(tmp)/("voz.mp3" if args.engine=="edge" else "voz.wav")
-                content = lesson.get(kind,"").strip()
+                voice = Path(tmp)/"voz.wav"
+                content = lesson.get(kind,"")
                 if not content: parser.error(f"Roteiro vazio: {kind}")
-                narrate(content,voice,args)
+                narrate_sections(content,voice,args)
             mix(voice,args.music,dest,args.gain)
         print(f"Pronto: {dest} ({duration(dest):.1f}s)")
 if __name__=="__main__":
