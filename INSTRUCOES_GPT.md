@@ -83,7 +83,7 @@ Depois de aprovados, precisam ser copiados para `audios/` com os nomes acima.
 `leitura/Cafe_com_Cristo_Dia_NN.pdf`, e então preencher `leitura.pdf` no `estudos.json`.
 
 ## 5. Arte do dia (imagem): pasta `imagens/`
-Cada dia tem **uma imagem própria**, gerada pelo GPT, que o site mostra dentro do estudo, no canto inferior da seção "Uma pitada de estudo bíblico", com o texto em volta. **Não existe mais banner fixo no estudo**: a única imagem do dia é esta.
+Cada dia tem **uma imagem própria**, gerada pelo GPT, que o site mostra dentro do estudo, **do lado esquerdo do texto** da seção "Uma pitada de estudo bíblico", com o texto em volta. O banner "Café com Cristo" no topo do estudo continua igual em todos os dias; a arte do dia é uma segunda imagem, só do dia.
 
 **Onde salvar** (no repositório, branch `main`):
 
