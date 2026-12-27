@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 
 def run(*args, timeout=180):
     return subprocess.run([str(a) for a in args], check=True, capture_output=True,
-                          text=True, timeout=timeout).stdout
+                          text=True, stdin=subprocess.DEVNULL, timeout=timeout).stdout
 
 def duration(path):
     return float(run("ffprobe", "-v", "error", "-show_entries", "format=duration",
