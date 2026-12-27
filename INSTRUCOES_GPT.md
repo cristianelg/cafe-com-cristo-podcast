@@ -34,18 +34,21 @@ Dia N = 27/12/2026 + (N − 1) dias. Dia 40 = 04/02/2027. Copie a estrutura do d
     "perguntas": ["pergunta 1", "pergunta 2", "pergunta 3", "pergunta 4", "pergunta 5"],
     "desafio": {"titulo": "Desafio prático do dia", "itens": ["item 1", "item 2"]}
   },
-  "reflexao": "Pergunta para compartilhar do estudo bíblico."
+  "reflexao": "Pergunta para compartilhar do estudo bíblico.",
+  "oracao": "Texto da oração do dia, em um parágrafo, terminando com Em nome de Jesus, amém."
 }
 ```
 - `leitura.pdf`: preencher **somente** se o PDF do dia for enviado para `leitura/`. Caso contrário, apagar essa linha.
 - Campos que não existirem no dia podem ser omitidos; a página só mostra o que estiver preenchido.
 - Texto simples: sem Markdown, sem emojis nos campos do site.
+- `oracao`: **todo dia tem oração.** É a mesma oração que fecha o `devocional` do roteiro de áudio (`roteiros/dia_NN.json`), com as mesmas palavras, para o texto do site e o áudio dizerem a mesma coisa. Pode ser um texto ou uma lista de parágrafos curtos; termina com "Em nome de Jesus, amém." Linguagem inclusiva, sem Markdown e sem emojis. O site mostra a oração numa seção própria, depois do estudo bíblico.
 
 ## 2. Roteiro para os áudios: `roteiros/dia_NN.json` (NN com dois dígitos)
 ```json
 { "tema": "...", "devocional": "texto falado", "pitada": "texto falado" }
 ```
 Os dois textos começam com **"Olá, queridos!"**, em linguagem inclusiva, sem siglas nem números por extenso difíceis.
+O `devocional` termina com a oração do dia (a mesma do campo `oracao` do `estudos.json`), seguida de "Até nosso próximo encontro" e da frase do Café com Cristo.
 
 ## 3. Áudios: pasta `audios/`
 O site toca automaticamente estes dois arquivos do dia, **com exatamente estes nomes**:
