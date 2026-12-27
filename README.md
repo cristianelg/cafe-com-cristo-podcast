@@ -22,13 +22,30 @@ python gerar.py --dia 1 --tipo devocional --voz-gravada minha_voz.wav
 ```
 A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=-8%.
 Arquivos de saída ficam em saida/. O programa não sobrescreve áudios existentes.
-## Rotina diária e aprovação editorial
+## Rotina diária: publicação automática
 - Dia 1: 27/12/2026; dia 40: 04/02/2027 (horário de Brasília).
-- Um roteiro JSON por dia em `roteiros/dia_XX.json`, com tema, devocional e pitada. Ambos iniciam com **Olá, queridos!**, e usam linguagem inclusiva.
-- Alterar ou criar um roteiro em main aciona a geração de MP3 daquele dia, sem publicar no site. Também é possível executar manualmente em Actions.
-- Os dois MP3 são mantidos como artefato privado por 7 dias. A automação diária deve enviá-los para Cristiane por e-mail, com o texto do estudo e links privados quando necessário.
-- Pendente de aprovação: todo conteúdo novo é rascunho. Só publicar no site depois de aprovação explícita de Cristiane para a versão e o dia correspondentes. Não copiar automaticamente para audios/ nem expor a chave ou token do GitHub em código cliente.
-- O agendamento de preparação fica na automação ChatGPT, não no cron do GitHub Actions. Se houver erro ou risco de cobrança, avisar Cristiane; não contratar serviços pagos.
+- Cristiane autorizou em 27/12/2026 a publicação automática diária de roteiros autorais, estudos autorais e MP3 originais no repositório público, sem aprovação prévia.
+- Um roteiro por dia em `roteiros/dia_NN.json`, com tema, devocional e pitada. Os dois iniciam com "Olá, queridos!".
+- Criação/alteração do roteiro em main dispara o workflow, que gera ambos os MP3, verifica o par, decodifica os arquivos, e publica apenas em `audios/`. O artefato da mesma execução permanece disponível por 7 dias.
+- Após os MP3 aparecerem no repositório, a automação diária confirma a validade de `estudos.json`, preserva todos os registros anteriores, e acrescenta somente o dia novo. O site lê essa lista e os áudios. Nenhuma alteração em index.html, capa-*.webp, capa-livro.png ou layout.
+- WhatsApp é o canal principal: a automação envia e-mail com mensagem pronta para compartilhar, dois MP3 para download e card visual quando disponível. O site é complementar. O livro privado nunca deve ser publicado em cópia ou trechos.
+- Agenda diária no ChatGPT; não habilitar um segundo cron. Se houver falha, informar Cristiane; não contratar serviços pagos.
+ 
+## Recovery — recuperação sem duplicar ou perder estudos
+1. Consulte Actions → Gerar podcasts Café com Cristo e o estado de `roteiros/dia_NN.json`, dos dois arquivos em `audios/` e de `estudos.json`.
+2. Se a geração falhar, use Re-run failed jobs na execução existente ou Run workflow com o número do dia; o job gera os dois arquivos e publica o par após validação. Não há necessidade de recriar o roteiro se estiver correto.
+3. Se os dois MP3 já estiverem presentes, mas o estudo ainda não, valide-os e apenas acrescente o registro daquele dia ao JSON atual. Nunca repita o dia existente. Se só o e-mail faltou, envie apenas o e-mail; se já foi entregue, não duplique.
+4. Se um estudo publicado tiver um erro, preserve todos os outros estudos. Corrija exclusivamente aquele registro e valide o JSON. Para desfazer uma publicação com problema, use a versão/commit registrado e faça um novo commit corretivo apenas no conteúdo daquele dia, sem reset global ou force push. Uma reversão do commit completo só deve ser usada se não desfizer mudanças posteriores independentes.
+5. Confirme novamente o site e os players. Se uma etapa estiver indisponível, preserve o material e relate o erro; o encaminhamento para WhatsApp via e-mail não depende do site.
+ 
+### Checkpoint de demonstração Dia 02 (28/12/2026)
+- Workflow de publicação: `09ea673b501220fd0ad9a83da36f209e720ed13d`
+- Roteiro: `3613cd2dbc76260167b2d2dec0a4466d22fea617`
+- Execução Actions: [52124775296](https://github.com/cristianelg/cafe-com-cristo-podcast/actions/runs/52124775296)
+- MP3 publicados: `df9d7aca17207abc64b2d55e7f732181516eb517`
+- Estudo: `5bf0548ea00cd4c551e6b4cdd7684b19a39c1c15` (Dia 1 preservado).
+- Blob de estudos.json imediatamente antes do Dia 2: `23a17d61fda8ab397ad6db809ce5644b86180d6e`.
+- Ambos os MP3 foram decodificados e comparados com os blobs publicados. O Dia 2 apareceu no site com os dois players.
 
 ## Validação desta versão
 - Instalação de Edge TTS e Piper concluída neste ambiente.
