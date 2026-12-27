@@ -21,14 +21,12 @@ body{background:var(--creme);color:var(--tinta);font-family:var(--sans);font-wei
 b,strong{font-weight:600}
 
 /* ---------- capa ---------- */
-.capa{position:relative;overflow:hidden;color:var(--tinta);min-height:460px;
-  background:linear-gradient(90deg,rgba(252,246,236,.92) 0%,rgba(252,246,236,.6) 55%,rgba(252,246,236,.1) 100%),url(hero.jpg) center/cover,var(--aguada);
-  display:flex;align-items:center}
-.capa .in{position:relative;z-index:2;width:100%;max-width:980px;margin:0 auto;padding:64px 28px 120px}
-.capa small{color:var(--suave);font-size:15px;letter-spacing:.5px;opacity:.85}
+.capa{position:relative;overflow:hidden;color:#3d2a22;min-height:520px;display:flex;align-items:flex-start;background:#fde9d0}
+.capa .in{position:relative;z-index:2;width:100%;max-width:980px;margin:0 auto;padding:64px 28px 120px;text-align:center}
+.capa small{color:#6b4f43;letter-spacing:3px;text-transform:uppercase;font-size:15px;letter-spacing:.5px;opacity:.85}
 .capa .ital{font-family:var(--serif);font-style:italic;font-size:clamp(28px,6vw,40px);margin-top:18px;opacity:.95}
-.capa h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,11vw,84px);line-height:1;margin:2px 0 18px}
-.capa p{font-style:italic;font-size:clamp(16px,3.5vw,20px);opacity:.92}
+.capa h1.old{font-family:var(--serif);font-weight:400;font-size:clamp(46px,11vw,84px);line-height:1;margin:2px 0 18px}
+.capa .in p{text-shadow:0 1px 12px rgba(255,255,255,.7);font-style:italic;font-size:clamp(16px,3.5vw,20px);opacity:.92}
 .pontos{position:absolute;top:34px;right:34px;width:56px;height:96px;z-index:2;opacity:.9;
   background-image:radial-gradient(#c9a77a 3px,transparent 3.5px);background-size:19px 19px}
 .arco{position:absolute;left:0;bottom:-2px;width:min(520px,80%);z-index:1;opacity:.9}
@@ -138,38 +136,61 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .sobre .sub{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--ouro);margin:6px 0 8px}
 .cartao ul.ok li::before{background:#8fa88a}
 .cartao ul.nao li::before{background:#c98f86}
+.pais{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.titulao{font-family:var(--serif);font-weight:400;line-height:.95;color:#3d2a22;text-shadow:0 2px 24px rgba(255,255,255,.6)}
+.abertura{background:#fde9d0!important;overflow:hidden}
+.abertura > *:not(.pais){position:relative;z-index:2}
+.abertura .titulao{font-size:clamp(58px,15vw,120px)}
+.abertura .sub2{font-style:italic;font-size:clamp(17px,3.6vw,22px);color:#5b4338}
+.abertura .livro{width:min(130px,34vw);flex:0 0 auto;margin-top:2px}
+.abertura .btns{display:flex;flex-direction:column;gap:12px;align-items:center}
+.abertura button{box-shadow:0 8px 22px rgba(160,90,70,.3)}
+.capa .pais{z-index:0}
+.capa .titulao{font-size:clamp(58px,14vw,120px);margin:14px 0 12px}
+.capa .in p{font-size:clamp(17px,3.6vw,22px)}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c9d4"/><stop offset=".45" stop-color="#fbdcc4"/><stop offset=".75" stop-color="#fde9bd"/><stop offset="1" stop-color="#fff4d9"/></linearGradient>
+  <radialGradient id="sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6cf"/><stop offset=".35" stop-color="#ffe29a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c6ea"/><stop offset="1" stop-color="#c3b2de"/></linearGradient>
+  <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d9b4"/><stop offset="1" stop-color="#9cc9a2"/></linearGradient>
+  <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86bd8f"/><stop offset="1" stop-color="#5fa27a"/></linearGradient>
+  <linearGradient id="h4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9cf8e"/><stop offset="1" stop-color="#d9b56e"/></linearGradient>
+  <symbol id="pais" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+    <rect width="1200" height="700" fill="url(#ceu)"/>
+    <circle cx="820" cy="400" r="260" fill="url(#sol)"/>
+    <circle cx="820" cy="400" r="62" fill="#fff3c4"/>
+    <g fill="#fff" opacity=".7"><ellipse cx="220" cy="150" rx="130" ry="26"/><ellipse cx="300" cy="132" rx="90" ry="24"/><ellipse cx="980" cy="110" rx="140" ry="24"/><ellipse cx="1060" cy="132" rx="90" ry="20"/><ellipse cx="560" cy="230" rx="110" ry="18"/></g>
+    <g fill="none" stroke="#8a6a7a" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M1010 250q12-14 24 0q12-14 24 0"/><path d="M1070 290q9-10 18 0q9-10 18 0"/><path d="M960 300q8-9 16 0q8-9 16 0"/></g>
+    <path d="M0 470C140 400 260 410 380 450S600 500 720 440 980 380 1200 450V700H0z" fill="url(#h1)"/>
+    <path d="M0 540C180 470 330 500 470 530S760 560 900 500 1100 480 1200 520V700H0z" fill="url(#h2)"/>
+    <path d="M0 600C160 550 300 570 440 600S720 640 880 590 1100 570 1200 600V700H0z" fill="url(#h3)"/>
+    <path d="M0 660C200 630 360 650 560 664S900 668 1200 640V700H0z" fill="url(#h4)"/>
+    <path d="M520 700C560 660 600 640 650 628S760 604 830 596" fill="none" stroke="#fff4d6" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+    <g fill="#f4a9b6"><circle cx="90" cy="650" r="7"/><circle cx="140" cy="668" r="6"/><circle cx="1040" cy="660" r="7"/><circle cx="1100" cy="676" r="6"/></g>
+    <g fill="#fff3c4"><circle cx="210" cy="675" r="5"/><circle cx="980" cy="680" r="5"/></g>
+  </symbol>
+</defs></svg>
 
 <div class="abertura" id="abertura">
-  <div class="marca">Café com Cristo</div>
+  <svg class="pais"><use href="#pais"/></svg>
+  <div class="marca">Estudo da Palavra · 40 dias de gratidão</div>
+  <h1 class="titulao">Café<br>com Cristo</h1>
+  <p class="sub2">Um café, boas leituras, boas amizades e Cristo no centro de tudo.</p>
   <div class="livro"><img src="capa-livro.png" alt="Capa do livro Gratidão" onerror="this.remove()" onload="this.parentNode.querySelector('.alt').remove()"><div class="alt"><i>Livro em estudo</i><b>Gratidão</b><i>Mary K. Mohler</i></div></div>
-  <h1>40 dias de Gratidão</h1>
-  <p>Estudando juntas o livro <b>Gratidão</b>, de Mary K. Mohler.</p>
-  <button id="entrar">Começar o estudo de hoje</button>
-  <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a>
+  <div class="btns"><button id="entrar">Começar o estudo de hoje</button>
+  <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a></div>
 </div>
 
 <header class="capa">
-  <div class="pontos"></div>
-  <svg class="arco" viewBox="0 0 520 140" fill="none" stroke="#c9a77a" stroke-width="3"><path d="M0 40H300a110 110 0 0 1 110 110"/><path d="M0 62H290a90 90 0 0 1 90 88"/><path d="M0 84H280a70 70 0 0 1 70 66"/><path d="M0 106H270a50 50 0 0 1 50 44"/></svg>
-  <svg class="arco d" viewBox="0 0 520 140" fill="none" stroke="#c9a77a" stroke-width="3"><path d="M0 40H300a110 110 0 0 1 110 110"/><path d="M0 62H290a90 90 0 0 1 90 88"/><path d="M0 84H280a70 70 0 0 1 70 66"/></svg>
-  <div class="deco"><svg viewBox="0 0 330 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <ellipse cx="165" cy="268" rx="120" ry="14" fill="#e9d3c4" opacity=".55"/>
-      <path d="M95 150h140v38a70 70 0 0 1-70 70 70 70 0 0 1-70-70z" fill="#fffaf2" stroke="#c9a77a" stroke-width="3"/>
-      <path d="M235 164c32-4 40 34 4 40" stroke="#c9a77a" stroke-width="3"/>
-      <path d="M100 168h130" stroke="#f0cfc8" stroke-width="10" opacity=".8"/>
-      <path d="M135 120c-14-20 14-26 0-46M170 124c-14-20 14-26 0-46M205 120c-14-20 14-26 0-46" stroke="#c9a77a" stroke-width="3" opacity=".6"/>
-      <g stroke="#8fa88a" stroke-width="3"><path d="M40 250C48 190 70 140 110 96"/><path d="M60 205c-26-4-34-26-30-40 22 0 34 16 30 40z" fill="#dfead9"/><path d="M72 172c-24-10-26-32-18-44 22 6 30 24 18 44z" fill="#e7f0e1"/><path d="M92 138c-18-14-16-34-6-44 20 10 22 28 6 44z" fill="#dfead9"/><path d="M64 214c20-8 38 0 46 14-20 8-38 2-46-14z" fill="#e7f0e1"/></g>
-      <g fill="#f3cfc9" stroke="#d9a59d" stroke-width="2"><circle cx="268" cy="86" r="11"/><circle cx="284" cy="98" r="11"/><circle cx="268" cy="108" r="11"/><circle cx="252" cy="96" r="11"/></g><circle cx="268" cy="97" r="6" fill="#f6e3b8" stroke="#c9a77a" stroke-width="2"/>
-    </svg></div>
+  <svg class="pais"><use href="#pais"/></svg>
   <div class="in">
-    <small>Café com Cristo</small>
-    <div class="ital">Estudo da Palavra</div>
-    <h1>40 dias de Gratidão</h1>
-    <p id="livro">Uma jornada de fé e comunhão</p>
+    <small>Estudo da Palavra · 40 dias de gratidão</small>
+    <h1 class="titulao">Café com Cristo</h1>
+    <p id="livro">Estudando juntas o livro Gratidão, de Mary K. Mohler</p>
   </div>
 </header>
 
