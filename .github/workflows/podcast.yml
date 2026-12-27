@@ -2,24 +2,24 @@ name: Gerar podcasts Café com Cristo
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/podcast.yml']
+    paths: ['roteiros/dia_*.json']
   workflow_dispatch:
     inputs:
       dia:
         description: 'Dia de 1 a 40'
         required: true
         type: number
-  # Para ativar a execução diária, após inserir os roteiros e testar:
-  # schedule:
-  #   - cron: '0 10 * * *' # 07h00 em Brasília
+  # A automação diária prepara roteiros privados; nenhum passo publica no site.
 permissions:
-  contents: write
+  contents: read
 jobs:
   gerar:
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -29,18 +29,20 @@ jobs:
         env:
           DIA: ${{ inputs.dia }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then python gerar.py --dia 1; elif [ -n "$DIA" ]; then python gerar.py --dia "$DIA"; else python gerar.py; fi
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            while IFS= read -r path; do
+              if [[ "$path" =~ ^roteiros/dia_([0-9][0-9])\.json$ ]]; then
+                python gerar.py --dia "$((10#${BASH_REMATCH[1]}))"
+              fi
+            done < <(git diff --diff-filter=AM --name-only HEAD^ HEAD -- roteiros/)
+          elif [ -n "$DIA" ]; then
+            python gerar.py --dia "$DIA"
+          else
+            python gerar.py
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: cafe-com-cristo-mp3
           path: saida/*.mp3
           if-no-files-found: error
           retention-days: 7
-      - name: Publicar áudios no site
-        run: |
-          mkdir -p audios
-          cp saida/*.mp3 audios/
-          git config user.name "github-actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add audios
-          git diff --cached --quiet || (git commit -m "Áudios do dia" && git push)
