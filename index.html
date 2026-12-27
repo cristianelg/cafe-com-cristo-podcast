@@ -161,10 +161,11 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .capa picture{display:block}
 .capa img{max-height:72vh!important;object-position:center top!important}
 .livro-card{float:right;width:96px;border-radius:4px 8px 8px 4px;box-shadow:-4px 6px 0 -2px #e9d3c4,0 12px 24px rgba(120,80,50,.25);margin:0 0 10px 16px}
-.arte-dia{float:left;width:min(40%,360px);margin:6px 26px 14px 0;shape-margin:14px}
+.arte-dia{float:left;width:min(38%,340px);margin:22px 24px 14px 0}
 .arte-dia img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 10px 30px rgba(120,80,40,.2)}
 @media(max-width:640px){.arte-dia{float:none;width:100%;margin:6px 0 18px}}
-#estudo-biblico::after{content:"";display:block;clear:both}
+#leitura{clear:both}
+.arte-dia ~ .audios,.arte-dia ~ .versiculo{overflow:hidden}
 .banner-dia{display:block;margin-top:26px}
 .banner-dia img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:24px;box-shadow:0 10px 30px rgba(120,80,40,.18)}
 .caixa-oracao{background:radial-gradient(circle at 92% 10%,#f6dcd6 0,transparent 50%),radial-gradient(circle at 5% 100%,#e1ebdc 0,transparent 55%),#fbf3e8;border:1px solid var(--linha);border-radius:28px;padding:30px 28px;font-family:var(--serif);font-size:clamp(20px,4vw,24px);line-height:1.55}
@@ -393,6 +394,7 @@ function render(){
       <nav class="menu"><a href="#sobre">O grupo</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a>${e.oracao ? '<a href="#oracao">Oração</a>' : ''}<a href="#perguntas">Perguntas</a></nav>
     </div>
 
+    ${arteDia(e)}
     <section id="audio" class="audios">
       <h3>Ouça o estudo de hoje</h3>
       <div class="sub">Dia ${esc(e.dia)} · escolha uma faixa</div>
@@ -414,7 +416,6 @@ function render(){
     <section id="estudo-biblico" class="grupo">
       <div class="rot">Uma pitada de estudo bíblico</div>
       <h3>${esc(e.titulo)}</h3>
-      ${arteDia(e)}
       ${e.contexto?.length ? `<div class="bloco"><h4>Contexto histórico e bíblico</h4><div class="c">${paras(e.contexto)}</div></div>` : ''}
       ${e.aprofundando?.length ? `<div class="bloco"><h4>Aprofundando nosso conhecimento</h4><div class="c">${paras(e.aprofundando)}</div></div>` : ''}
       ${comp ? `<div class="bloco"><h4>Textos complementares</h4><div class="c"><ul class="p">${comp}</ul></div></div>` : ''}
