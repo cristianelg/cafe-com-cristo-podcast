@@ -22,9 +22,13 @@ python gerar.py --dia 1 --tipo devocional --voz-gravada minha_voz.wav
 ```
 A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=-8%.
 Arquivos de saída ficam em saida/. O programa não sobrescreve áudios existentes.
-## Automatizar
-Inclua um JSON em roteiros/dia_02.json etc. seguindo o exemplo do dia 1. O conteúdo é preparado e revisado separadamente, sem precisar de API do ChatGPT. Só o dia 1 está incluído.
-No repositório privado, abra Actions e execute manualmente. O primeiro envio do workflow aciona um teste do dia 1. Valide a voz e os dois arquivos antes de habilitar agendamento (descomente schedule). O dia é determinado pelo calendário de São Paulo; início 27/12/2026. Final 04/02/2027. O agendamento é exemplo de 07h00, modificável; GitHub Actions pode atrasar e tem franquias/termos aplicáveis. Após executar, baixe os MP3 nos Artifacts; não há envio automático ao WhatsApp ou Drive. Se faltar roteiro, o processo para explicitamente. O agendamento diário está desativado até validar a narração e preparar os roteiros restantes.
+## Rotina diária e aprovação editorial
+- Dia 1: 27/12/2026; dia 40: 04/02/2027 (horário de Brasília).
+- Um roteiro JSON por dia em `roteiros/dia_XX.json`, com tema, devocional e pitada. Ambos iniciam com **Olá, queridos!**, e usam linguagem inclusiva.
+- Alterar ou criar um roteiro em main aciona a geração de MP3 daquele dia, sem publicar no site. Também é possível executar manualmente em Actions.
+- Os dois MP3 são mantidos como artefato privado por 7 dias. A automação diária deve enviá-los para Cristiane por e-mail, com o texto do estudo e links privados quando necessário.
+- Pendente de aprovação: todo conteúdo novo é rascunho. Só publicar no site depois de aprovação explícita de Cristiane para a versão e o dia correspondentes. Não copiar automaticamente para audios/ nem expor a chave ou token do GitHub em código cliente.
+- O agendamento de preparação fica na automação ChatGPT, não no cron do GitHub Actions. Se houver erro ou risco de cobrança, avisar Cristiane; não contratar serviços pagos.
 
 ## Validação desta versão
 - Instalação de Edge TTS e Piper concluída neste ambiente.
