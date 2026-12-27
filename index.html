@@ -330,14 +330,23 @@ fetch(BASE + 'estudos.json?v=' + Date.now()).then(r => r.json()).then(j => {
   D = j;
   const i = D.estudos.map(e => e.data <= hojeISO()).lastIndexOf(true);
   atual = i >= 0 ? i : 0;
+  const pedido = diaDoHash(); if (pedido >= 0) atual = pedido;
   render();
 }).catch(() => { $('#estudo').innerHTML = '<p class="vazio">Não foi possível carregar o estudo.<br>Tente novamente em instantes.</p>'; });
+
+// Link de cada dia: .../#dia-3
+function diaDoHash(){
+  const m = location.hash.match(/^#dia-(\d+)$/); if (!m) return -1;
+  return D.estudos.findIndex(x => +x.dia === +m[1]);
+}
+const linkDoDia = e => location.href.split('#')[0] + '#dia-' + e.dia;
 
 function render(){
   const E = D.estudos;
   if (!E.length){ $('#estudo').innerHTML = '<p class="vazio">Os estudos aparecerão aqui em breve ☕</p>'; return; }
   const e = E[atual], L = e.leitura || {};
   $("#hojeDia").textContent = `Dia ${e.dia} de ${TOTAL} — ${e.titulo}`;
+  if (document.body.dataset.view === 'estudo' && location.hash !== '#dia-' + e.dia) history.replaceState(null, '', '#dia-' + e.dia);
 
   let b = '';
   for (let n = 1; n <= TOTAL; n++){
@@ -404,7 +413,8 @@ function render(){
 
     <div class="acoes">
       <button class="btn ${lidos.has(+e.dia)?'feito':''}" id="lido">${lidos.has(+e.dia) ? '✓ Estudo concluído' : 'Marcar como lido'}</button>
-      <a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('☕ Café com Cristo — Dia ' + e.dia + ': ' + e.titulo + '\n' + location.href.split('#')[0])}">Compartilhar no WhatsApp</a>
+      <a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('☕ Café com Cristo — Dia ' + e.dia + ': ' + e.titulo + '\n' + linkDoDia(e))}">Compartilhar este dia no WhatsApp</a>
+      <button class="btn sec" id="copiar">Copiar link deste dia</button>
     </div>
     <div class="nav">
       <button id="ant" ${atual===0?'disabled':''}>← Dia anterior</button>
@@ -412,6 +422,11 @@ function render(){
     </div>`;
 
   $('#lido').onclick = () => { const n = +e.dia; lidos.has(n) ? lidos.delete(n) : lidos.add(n); salvar(); render(); };
+  $('#copiar').onclick = async ev => {
+    const b = ev.currentTarget, u = linkDoDia(e);
+    try { await navigator.clipboard.writeText(u); } catch { const t = document.createElement('textarea'); t.value = u; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+    b.textContent = 'Link copiado ✓'; setTimeout(() => b.textContent = 'Copiar link deste dia', 2000);
+  };
   $('#ant').onclick = () => ir(atual - 1);
   $('#prox').onclick = () => ir(atual + 1);
   montarAudios(e);
@@ -451,6 +466,12 @@ function setVista(v){
 function rota(){
   const h = location.hash.slice(1);
   if (VISTAS.includes(h)) setVista(h);
+  else if (/^dia-\d+$/.test(h)) {
+    const i = diaDoHash();
+    if (i >= 0 && i !== atual) { atual = i; render(); }
+    setVista('estudo');
+    if (i >= 0) render();   // registra o link do dia já na tela de estudo
+  }
   else if (primeira) setVista(h ? 'estudo' : 'inicio');   // âncoras internas (#audio, #leitura...) não trocam de tela
   primeira = false;
 }
