@@ -161,7 +161,7 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .capa picture{display:block}
 .capa img{max-height:72vh!important;object-position:center top!important}
 .livro-card{float:right;width:96px;border-radius:4px 8px 8px 4px;box-shadow:-4px 6px 0 -2px #e9d3c4,0 12px 24px rgba(120,80,50,.25);margin:0 0 10px 16px}
-.arte-dia{float:right;width:min(42%,400px);margin:4px 0 14px 26px;shape-margin:14px}
+.arte-dia{float:left;width:min(40%,360px);margin:6px 26px 14px 0;shape-margin:14px}
 .arte-dia img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 10px 30px rgba(120,80,40,.2)}
 @media(max-width:640px){.arte-dia{float:none;width:100%;margin:6px 0 18px}}
 #estudo-biblico::after{content:"";display:block;clear:both}
@@ -173,7 +173,7 @@ body[data-view="inicio"]{overflow:hidden}
 body:not([data-view="inicio"]) .abertura{display:none!important}
 body[data-view="inicio"] .topbar,body[data-view="inicio"] .capa,body[data-view="inicio"] #grupo,body[data-view="inicio"] .faixa,body[data-view="inicio"] #estudo,body[data-view="inicio"] footer,body[data-view="inicio"] .fs{display:none}
 body[data-view="sobre"] .faixa,body[data-view="sobre"] #estudo{display:none}
-body[data-view="estudo"] .capa,body[data-view="estudo"] #grupo{display:none!important}
+body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:none!important}
 .btn-ab{display:block;width:min(330px,100%);text-align:center;text-decoration:none;border-radius:99px;padding:15px 22px;font:500 16px var(--sans);background:rgba(255,252,246,.92);color:#5a3a30;border:1px solid #e4d5bb;box-shadow:0 8px 22px rgba(120,80,50,.18)}
 .btn-ab.primario{background:#c98f86;color:#fff;border-color:#c98f86}
 .btn-ab.zap{background:#25a66a;color:#fff;border-color:#25a66a}
@@ -385,6 +385,7 @@ function render(){
   const perg = (L.perguntas || []).map(p => `<li>${esc(p)}</li>`).join('');
 
   $('#estudo').innerHTML = `
+    <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
     <div class="dia-cab">
       <div class="eyebrow">Dia ${esc(e.dia)} de ${TOTAL}${L.titulo ? ' · ' + esc(L.titulo) : ''}</div>
       <h2 class="titulo">${esc(e.titulo)}</h2>
@@ -413,10 +414,10 @@ function render(){
     <section id="estudo-biblico" class="grupo">
       <div class="rot">Uma pitada de estudo bíblico</div>
       <h3>${esc(e.titulo)}</h3>
+      ${arteDia(e)}
       ${e.contexto?.length ? `<div class="bloco"><h4>Contexto histórico e bíblico</h4><div class="c">${paras(e.contexto)}</div></div>` : ''}
       ${e.aprofundando?.length ? `<div class="bloco"><h4>Aprofundando nosso conhecimento</h4><div class="c">${paras(e.aprofundando)}</div></div>` : ''}
       ${comp ? `<div class="bloco"><h4>Textos complementares</h4><div class="c"><ul class="p">${comp}</ul></div></div>` : ''}
-      ${arteDia(e)}
       ${e.aplicacao?.length ? `<div class="bloco"><h4>Aplicação para nossa vida</h4><div class="c">${paras(e.aplicacao)}</div></div>` : ''}
       ${e.reflexao ? `<div class="bloco"><h4>Para compartilhar</h4><div class="c"><p>${esc(e.reflexao)}</p></div></div>` : ''}
     </section>
