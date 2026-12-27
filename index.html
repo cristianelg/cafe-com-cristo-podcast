@@ -154,6 +154,13 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .capa{display:block!important;min-height:0!important;background:#f7ecd9!important}
 .capa img{display:block;width:100%;max-height:78vh;object-fit:cover;object-position:left center}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.abertura{background:#f7ecd9!important;padding:0!important;justify-content:flex-end!important;overflow:hidden!important}
+.abertura .fundo{position:absolute;inset:0;z-index:0}
+.abertura .fundo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.acoes-ab{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;padding:90px 24px 34px;background:linear-gradient(rgba(247,236,217,0),rgba(247,236,217,.92) 60%)}
+.capa picture{display:block}
+.capa img{max-height:72vh!important;object-position:center top!important}
+.livro-card{float:right;width:96px;border-radius:4px 8px 8px 4px;box-shadow:-4px 6px 0 -2px #e9d3c4,0 12px 24px rgba(120,80,50,.25);margin:0 0 10px 16px}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -182,16 +189,15 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 </defs></svg>
 
 <div class="abertura" id="abertura">
-  <img class="banner" src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico">
-  <p class="sub2">Um café, boas leituras, boas amizades e Cristo no centro de tudo.</p>
-  <div class="livro"><img src="capa-livro.png" alt="Capa do livro Gratidão" onerror="this.remove()" onload="this.parentNode.querySelector('.alt').remove()"><div class="alt"><i>Livro em estudo</i><b>Gratidão</b><i>Mary K. Mohler</i></div></div>
-  <div class="marca">Estudando agora · 40 dias de gratidão</div>
-  <div class="btns"><button id="entrar">Começar o estudo de hoje</button>
-  <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a></div>
+  <picture class="fundo"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+  <div class="acoes-ab">
+    <button id="entrar">Começar o estudo de hoje</button>
+    <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a>
+  </div>
 </div>
 
 <header class="capa">
-  <img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
   <h1 class="so-leitor">Café com Cristo — 40 dias de Gratidão</h1>
 </header>
 
@@ -205,7 +211,7 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
   <a class="cta" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Participar do grupo no WhatsApp</a>
   <div class="cards">
     <div class="cartao">
-      <h3>Estudo em andamento</h3>
+      <img class="livro-card" src="capa-livro.png" alt="Capa do livro Gratidão"><h3>Estudo em andamento</h3>
       <dl>
         <dt>Livro</dt><dd>Gratidão — Um estudo para mulheres de todas as idades</dd>
         <dt>Autora</dt><dd>Mary K. Mohler</dd>
