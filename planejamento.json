@@ -1,0 +1,1104 @@
+{
+  "projeto": "Café com Cristo — 40 Dias de Gratidão",
+  "livro": "Gratidão — Um estudo para mulheres de todas as idades",
+  "autora": "Mary K. Mohler",
+  "versao": "1.0",
+  "inicio": "2026-12-27",
+  "fim": "2027-02-04",
+  "fuso_horario": "America/Sao_Paulo",
+  "fonte_paginacao": "PDF privado de 133 páginas. Números correspondem às páginas físicas do PDF, não à edição impressa de 142 páginas.",
+  "regras": [
+    "Consultar este arquivo na branch main antes de preparar qualquer dia. É a referência oficial para capítulo, páginas, tema, mensagem, estudo, questões e desafio. Não calcular páginas por fórmula.",
+    "As direções são planejamento editorial, não transcrição nem material final; ler as páginas privadas correspondentes antes de escrever; confirmar o assunto, referências bíblicas e coerência. Se houver divergência, não improvisar outra faixa: registrar pendência e revisar o planejamento.",
+    "Cada dia deve conter leitura indicada, resumo autoral, mensagem devocional, versículo-base com texto verificado e tradução de domínio público, estudo bíblico com contexto e explicação, textos de apoio, cinco questões de reflexão, desafio prático e oração. A oração final é igual no site, mensagem e áudio. Produzir as duas faixas do site e o único áudio completo do WhatsApp conforme as instruções operacionais vigentes; voz feminina acolhedora, didática e pausada.",
+    "As questões são orientadoras e podem ser adaptadas à leitura do dia sem perder os cinco questionamentos. Os dois primeiros dias já publicados permanecem intactos.",
+    "Não publicar conteúdo literal do livro nem gerar PDFs de leitura em substituição a arquivos específicos enviados por Cristiane; quando disponível e autorizado para publicação, usar somente o PDF específico fornecido e conferir o caminho antes de atualizar estudos.json.",
+    "Omitir páginas vazias e deixar notas bibliográficas opcionais. Leitura principal de 14 a 130, agradecimentos p. 133 opcionais. Não incluir capa, sumário ou páginas legais na carga obrigatória."
+  ],
+  "dias": [
+    {
+      "dia": 1,
+      "data": "2026-12-27",
+      "capitulo": "Introdução",
+      "titulo_capitulo": "Introdução: Uma vida de gratidão",
+      "leitura": {
+        "paginas_pdf": [
+          14,
+          15,
+          16
+        ]
+      },
+      "tema": "A gratidão como vontade de Deus",
+      "versiculo_base": "1 Tessalonicenses 5:18",
+      "mensagem_devocional": "Reconhecer a bondade de Deus em todas as circunstâncias.",
+      "estudo_biblico": "Estudar alegria, oração e gratidão em 1 Tessalonicenses 5:16–18.",
+      "questoes_reflexao": [
+        "Minha gratidão está fundamentada em quem Deus é ou apenas naquilo que Ele me proporciona?",
+        "Tenho cultivado um coração agradecido mesmo nos momentos difíceis?",
+        "Quais bênçãos de Deus tenho deixado de reconhecer em minha rotina?",
+        "O que mais chamou minha atenção na leitura de hoje?",
+        "O que preciso mudar em minhas atitudes para desenvolver uma vida de gratidão?"
+      ],
+      "desafio_pratico": "Registrar três motivos de gratidão.",
+      "oracao_direcao": "Agradecer pela presença e fidelidade de Deus.",
+      "situacao": "publicado_preservar"
+    },
+    {
+      "dia": 2,
+      "data": "2026-12-28",
+      "capitulo": "1",
+      "titulo_capitulo": "Uma fonte transbordante",
+      "leitura": {
+        "paginas_pdf": [
+          18,
+          19
+        ],
+        "observacao": "Página 18: abertura de capítulo; página 19: texto. Dia seguinte continua na página 20."
+      },
+      "tema": "A graça de Deus, fonte da nossa gratidão",
+      "versiculo_base": "Efésios 2:8-9",
+      "mensagem_devocional": "A salvação é dádiva, não recompensa por mérito.",
+      "estudo_biblico": "Examinar a graça e as obras como fruto da fé em Efésios 2:1–10.",
+      "questoes_reflexao": [
+        "Por que às vezes é difícil manter uma rotina de gratidão?",
+        "Tenho confundido a prática espiritual com a necessidade de merecer o amor de Deus?",
+        "O que Efésios 2:8-10 me ensina sobre graça e boas obras?",
+        "Qual benefício espiritual em Cristo preciso recordar hoje?",
+        "Que atitude concreta pode expressar minha gratidão ao Senhor?"
+      ],
+      "desafio_pratico": "Agradecer por três dádivas em Cristo e praticar generosidade.",
+      "oracao_direcao": "Louvar a Deus pelo perdão, salvação e comunhão.",
+      "situacao": "publicado_preservar"
+    },
+    {
+      "dia": 3,
+      "data": "2026-12-29",
+      "capitulo": "1",
+      "titulo_capitulo": "Uma fonte transbordante",
+      "leitura": {
+        "paginas_pdf": [
+          20,
+          21,
+          22
+        ]
+      },
+      "tema": "Uma nova vida em Cristo",
+      "versiculo_base": "Efésios 2:4–5",
+      "mensagem_devocional": "A misericórdia recebida muda nossa maneira de viver.",
+      "estudo_biblico": "Explicar a passagem da morte espiritual para a vida em Cristo.",
+      "questoes_reflexao": [
+        "Como a graça muda minhas escolhas?",
+        "O que significa receber vida com Cristo?",
+        "Que hábito precisa refletir essa nova vida?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Memorizar uma verdade do texto e aplicá-la hoje.",
+      "oracao_direcao": "Agradecer pela misericórdia e pedir transformação.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 4,
+      "data": "2026-12-30",
+      "capitulo": "1",
+      "titulo_capitulo": "Uma fonte transbordante",
+      "leitura": {
+        "paginas_pdf": [
+          23,
+          24,
+          25
+        ]
+      },
+      "tema": "Gratidão que se torna atitude",
+      "versiculo_base": "Colossenses 3:15–17",
+      "mensagem_devocional": "A gratidão se expressa na vida cotidiana.",
+      "estudo_biblico": "Relacionar gratidão, Palavra e ações no nome de Jesus.",
+      "questoes_reflexao": [
+        "Minha gratidão aparece em minhas palavras?",
+        "Como trato quem me cerca?",
+        "Que atitude pode honrar a Deus hoje?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Realizar uma ação de serviço sem expectativa de retorno.",
+      "oracao_direcao": "Pedir um coração verdadeiramente agradecido.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 5,
+      "data": "2026-12-31",
+      "capitulo": "1",
+      "titulo_capitulo": "Uma fonte transbordante",
+      "leitura": {
+        "paginas_pdf": [
+          26,
+          27,
+          28
+        ]
+      },
+      "tema": "O perigo de esquecer o Doador",
+      "versiculo_base": "Romanos 1:21",
+      "mensagem_devocional": "A ingratidão obscurece o reconhecimento de Deus.",
+      "estudo_biblico": "Examinar o contraste entre honrar a Deus e viver centrado em si.",
+      "questoes_reflexao": [
+        "Que bênçãos considero garantidas?",
+        "Como o orgulho interfere na gratidão?",
+        "Onde preciso reconhecer a dependência de Deus?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Anotar uma dádiva cotidiana e agradecer conscientemente.",
+      "oracao_direcao": "Pedir humildade e memória espiritual.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 6,
+      "data": "2027-01-01",
+      "capitulo": "1",
+      "titulo_capitulo": "Uma fonte transbordante",
+      "leitura": {
+        "paginas_pdf": [
+          30
+        ],
+        "referencias_opcionais_pdf": [
+          31
+        ]
+      },
+      "tema": "Revisão: uma fonte que transborda",
+      "versiculo_base": "Salmos 100:4–5",
+      "mensagem_devocional": "Consolidar o capítulo 1 e transformar seus ensinamentos em prática.",
+      "estudo_biblico": "Estudar o chamado à gratidão no Salmo 100.",
+      "questoes_reflexao": [
+        "O que aprendi sobre a origem da gratidão?",
+        "Onde minha resposta à graça ainda é limitada?",
+        "Qual prática quero manter na próxima semana?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Rever anotações do capítulo e escolher uma prática.",
+      "oracao_direcao": "Agradecer pelas lições e pedir perseverança.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 7,
+      "data": "2027-01-02",
+      "capitulo": "2",
+      "titulo_capitulo": "Gratidões gêmeas",
+      "leitura": {
+        "paginas_pdf": [
+          33,
+          34,
+          35
+        ]
+      },
+      "tema": "Agradecer pelos dons e pelo Doador",
+      "versiculo_base": "Tiago 1:17",
+      "mensagem_devocional": "Distinguir gratidão por benefícios e gratidão pelo caráter de Deus.",
+      "estudo_biblico": "Identificar Deus como fonte das boas dádivas.",
+      "questoes_reflexao": [
+        "Qual é minha motivação para agradecer?",
+        "O que admiro em Deus além de suas dádivas?",
+        "Que diferença isso faz na oração?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Louvar a Deus por três atributos.",
+      "oracao_direcao": "Pedir amor pelo Doador acima de seus presentes.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 8,
+      "data": "2027-01-03",
+      "capitulo": "2",
+      "titulo_capitulo": "Gratidões gêmeas",
+      "leitura": {
+        "paginas_pdf": [
+          36,
+          37
+        ]
+      },
+      "tema": "Quando a gratidão se volta para Deus",
+      "versiculo_base": "Salmos 73:25–26",
+      "mensagem_devocional": "Cultivar amor a Deus, sem reduzir a fé a vantagens pessoais.",
+      "estudo_biblico": "Examinar Deus como porção e força do coração.",
+      "questoes_reflexao": [
+        "Minha fé depende do que recebo?",
+        "O que pode ocupar indevidamente o lugar de Deus?",
+        "Como fortalecer meu relacionamento com ele?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Fazer uma oração de louvor sem pedidos.",
+      "oracao_direcao": "Pedir que Deus seja o centro do coração.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 9,
+      "data": "2027-01-04",
+      "capitulo": "2",
+      "titulo_capitulo": "Gratidões gêmeas",
+      "leitura": {
+        "paginas_pdf": [
+          38,
+          39
+        ]
+      },
+      "tema": "Agradecer de modo sincero",
+      "versiculo_base": "João 4:23–24",
+      "mensagem_devocional": "Transformar palavras de agradecimento em adoração verdadeira.",
+      "estudo_biblico": "Estudar adoração em espírito e verdade.",
+      "questoes_reflexao": [
+        "Como evitar orações mecânicas?",
+        "O que revela a sinceridade da adoração?",
+        "Como praticar gratidão sem aparência religiosa?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Reservar um tempo de oração espontânea.",
+      "oracao_direcao": "Pedir sinceridade e reverência.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 10,
+      "data": "2027-01-05",
+      "capitulo": "2",
+      "titulo_capitulo": "Gratidões gêmeas",
+      "leitura": {
+        "paginas_pdf": [
+          40,
+          41,
+          42
+        ]
+      },
+      "tema": "Memória das bênçãos e gratidão constante",
+      "versiculo_base": "Salmos 103:2",
+      "mensagem_devocional": "Registrar e reconhecer os cuidados do Senhor.",
+      "estudo_biblico": "Refletir sobre memória espiritual no Salmo 103.",
+      "questoes_reflexao": [
+        "Que cuidados de Deus quase esqueci?",
+        "Por que lembrar ajuda na fé?",
+        "Como criar um hábito sustentável de gratidão?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Começar um diário de gratidão.",
+      "oracao_direcao": "Agradecer pelos cuidados percebidos e não percebidos.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 11,
+      "data": "2027-01-06",
+      "capitulo": "2",
+      "titulo_capitulo": "Gratidões gêmeas",
+      "leitura": {
+        "paginas_pdf": [
+          43
+        ],
+        "referencias_opcionais_pdf": [
+          44
+        ]
+      },
+      "tema": "Revisão: as duas expressões de gratidão",
+      "versiculo_base": "Salmos 34:1",
+      "mensagem_devocional": "Reunir gratidão pelos presentes e louvor pelo caráter divino.",
+      "estudo_biblico": "Estudar o louvor em todo tempo no Salmo 34.",
+      "questoes_reflexao": [
+        "Como as duas formas de gratidão se complementam?",
+        "O que mudou em minhas orações?",
+        "Que atributo de Deus quero meditar?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Revisar o diário e escrever uma oração de louvor.",
+      "oracao_direcao": "Agradecer pelo próprio Deus, não apenas pelas bênçãos.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 12,
+      "data": "2027-01-07",
+      "capitulo": "3",
+      "titulo_capitulo": "Desejando o perdido",
+      "leitura": {
+        "paginas_pdf": [
+          46,
+          47,
+          48
+        ]
+      },
+      "tema": "Compaixão por quem ainda não conhece Cristo",
+      "versiculo_base": "Romanos 10:1",
+      "mensagem_devocional": "Unir gratidão pela salvação e cuidado com o próximo.",
+      "estudo_biblico": "Examinar a oração de Paulo pela salvação de outros.",
+      "questoes_reflexao": [
+        "Por quem tenho orado?",
+        "Como a graça recebida influencia meu olhar?",
+        "O que significa compartilhar a fé com respeito?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Orar por alguém querido, sem pressioná-lo.",
+      "oracao_direcao": "Pedir compaixão e oportunidades de testemunho.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 13,
+      "data": "2027-01-08",
+      "capitulo": "3",
+      "titulo_capitulo": "Desejando o perdido",
+      "leitura": {
+        "paginas_pdf": [
+          49,
+          50,
+          51
+        ]
+      },
+      "tema": "Perseverança na intercessão",
+      "versiculo_base": "Colossenses 4:2–3",
+      "mensagem_devocional": "Não abandonar a oração quando a resposta parece demorar.",
+      "estudo_biblico": "Estudar perseverança, vigilância e gratidão na oração.",
+      "questoes_reflexao": [
+        "Que oração tenho desistido de fazer?",
+        "Como agradecer enquanto espero?",
+        "Como interceder respeitando a liberdade do outro?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Anotar uma pessoa e interceder regularmente.",
+      "oracao_direcao": "Pedir paciência e esperança.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 14,
+      "data": "2027-01-09",
+      "capitulo": "3",
+      "titulo_capitulo": "Desejando o perdido",
+      "leitura": {
+        "paginas_pdf": [
+          52,
+          53,
+          54
+        ]
+      },
+      "tema": "Confiar na obra de Deus",
+      "versiculo_base": "1 Coríntios 3:6–7",
+      "mensagem_devocional": "Reconhecer que o crescimento espiritual não está sob nosso controle.",
+      "estudo_biblico": "Examinar responsabilidade humana e ação de Deus na imagem do plantio.",
+      "questoes_reflexao": [
+        "Tento controlar resultados espirituais?",
+        "Que parte me cabe realizar?",
+        "Como agir com amor sem ansiedade?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Praticar um gesto respeitoso de cuidado.",
+      "oracao_direcao": "Entregar a Deus os resultados da intercessão.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 15,
+      "data": "2027-01-10",
+      "capitulo": "3",
+      "titulo_capitulo": "Desejando o perdido",
+      "leitura": {
+        "paginas_pdf": [
+          55,
+          56,
+          57
+        ]
+      },
+      "tema": "Esperança e paciência com o próximo",
+      "versiculo_base": "1 Timóteo 1:15–16",
+      "mensagem_devocional": "A misericórdia divina encoraja a perseverança esperançosa.",
+      "estudo_biblico": "Estudar a experiência de Paulo como exemplo de paciência de Cristo.",
+      "questoes_reflexao": [
+        "Tenho rotulado pessoas pela história delas?",
+        "Como a misericórdia transforma meu olhar?",
+        "O que posso fazer com bondade hoje?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escrever uma oração específica por alguém.",
+      "oracao_direcao": "Agradecer pela paciência de Deus.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 16,
+      "data": "2027-01-11",
+      "capitulo": "3",
+      "titulo_capitulo": "Desejando o perdido",
+      "leitura": {
+        "paginas_pdf": [
+          58
+        ],
+        "referencias_opcionais_pdf": [
+          59
+        ]
+      },
+      "tema": "Revisão: uma gratidão que intercede",
+      "versiculo_base": "1 Timóteo 2:1",
+      "mensagem_devocional": "Consolidar oração, compaixão e respeito ao próximo.",
+      "estudo_biblico": "Estudar o chamado à intercessão por todas as pessoas.",
+      "questoes_reflexao": [
+        "Que mudança ocorreu no meu olhar?",
+        "Quais pessoas costumo esquecer em oração?",
+        "Como manter a intercessão na rotina?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Criar uma lista pessoal de intercessão.",
+      "oracao_direcao": "Pedir amor, humildade e constância.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 17,
+      "data": "2027-01-12",
+      "capitulo": "4",
+      "titulo_capitulo": "Ocupada demais para se importar?",
+      "leitura": {
+        "paginas_pdf": [
+          61,
+          62,
+          63
+        ]
+      },
+      "tema": "O perigo de viver ocupado demais",
+      "versiculo_base": "Lucas 17:15–16",
+      "mensagem_devocional": "Perceber como a pressa pode esconder motivos de gratidão.",
+      "estudo_biblico": "Examinar o relato da cura dos dez leprosos em Lucas 17:11–19.",
+      "questoes_reflexao": [
+        "Quando deixo de agradecer por pressa?",
+        "Que exemplo encontro na pessoa que retornou?",
+        "Que prioridade estou deixando de lado?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Fazer uma pausa consciente para agradecer.",
+      "oracao_direcao": "Pedir atenção aos cuidados de Deus.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 18,
+      "data": "2027-01-13",
+      "capitulo": "4",
+      "titulo_capitulo": "Ocupada demais para se importar?",
+      "leitura": {
+        "paginas_pdf": [
+          64,
+          65,
+          66
+        ]
+      },
+      "tema": "Prioridades e comunhão com Deus",
+      "versiculo_base": "Lucas 10:41–42",
+      "mensagem_devocional": "Diferenciar diligência de distração que sufoca a comunhão.",
+      "estudo_biblico": "Refletir sobre Marta e Maria em Lucas 10:38–42.",
+      "questoes_reflexao": [
+        "O que tem ocupado minha mente?",
+        "Quais compromissos podem ser reorganizados?",
+        "Como reservar tempo de comunhão?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Separar um período breve sem celular para oração.",
+      "oracao_direcao": "Pedir equilíbrio e sabedoria.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 19,
+      "data": "2027-01-14",
+      "capitulo": "4",
+      "titulo_capitulo": "Ocupada demais para se importar?",
+      "leitura": {
+        "paginas_pdf": [
+          67,
+          68
+        ]
+      },
+      "tema": "Pensamentos, atitudes e gratidão",
+      "versiculo_base": "Filipenses 4:8",
+      "mensagem_devocional": "Direcionar os pensamentos para o que honra a Deus.",
+      "estudo_biblico": "Relacionar pensamento, oração e paz em Filipenses 4.",
+      "questoes_reflexao": [
+        "Que pensamentos alimentam a reclamação?",
+        "Como distinguir dor legítima de hábito de resmungar?",
+        "Que verdade bíblica me ajuda hoje?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Substituir uma reclamação automática por reflexão e gratidão.",
+      "oracao_direcao": "Pedir renovação da mente.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 20,
+      "data": "2027-01-15",
+      "capitulo": "4",
+      "titulo_capitulo": "Ocupada demais para se importar?",
+      "leitura": {
+        "paginas_pdf": [
+          69,
+          70
+        ]
+      },
+      "tema": "Tempo, descanso e sabedoria",
+      "versiculo_base": "Efésios 5:15–16",
+      "mensagem_devocional": "Cultivar intencionalidade, sem transformar gratidão em mais uma cobrança.",
+      "estudo_biblico": "Estudar o uso sábio do tempo e a vida no Espírito.",
+      "questoes_reflexao": [
+        "Minha rotina reflete minhas prioridades?",
+        "Como posso desacelerar com responsabilidade?",
+        "Que espaço existe para descanso e oração?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Reorganizar uma atividade para abrir espaço à comunhão.",
+      "oracao_direcao": "Pedir sabedoria na administração do tempo.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 21,
+      "data": "2027-01-16",
+      "capitulo": "4",
+      "titulo_capitulo": "Ocupada demais para se importar?",
+      "leitura": {
+        "paginas_pdf": [
+          72
+        ],
+        "referencias_opcionais_pdf": [
+          73
+        ]
+      },
+      "tema": "Revisão: presença em meio à rotina",
+      "versiculo_base": "Salmos 90:12",
+      "mensagem_devocional": "Revisar os obstáculos provocados pela correria.",
+      "estudo_biblico": "Meditar sobre contar os dias com sabedoria.",
+      "questoes_reflexao": [
+        "O que aprendi sobre atenção e gratidão?",
+        "Qual distração quero reduzir?",
+        "Como criar uma rotina realista?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escolher duas pausas diárias de gratidão.",
+      "oracao_direcao": "Agradecer pelo tempo recebido e pedir discernimento.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 22,
+      "data": "2027-01-17",
+      "capitulo": "5",
+      "titulo_capitulo": "Ah, se ao menos a minha vida fosse diferente...",
+      "leitura": {
+        "paginas_pdf": [
+          75,
+          76,
+          77
+        ]
+      },
+      "tema": "Quando a vida não é como desejamos",
+      "versiculo_base": "2 Coríntios 12:9",
+      "mensagem_devocional": "Reconhecer sofrimento sem negar a realidade e recordar a graça.",
+      "estudo_biblico": "Estudar fraqueza e suficiência da graça em 2 Coríntios 12.",
+      "questoes_reflexao": [
+        "O que é difícil aceitar em minha realidade?",
+        "Posso expressar dor a Deus sem culpa?",
+        "Onde preciso de apoio e cuidado?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Identificar um motivo de esperança e procurar apoio se necessário.",
+      "oracao_direcao": "Pedir consolação e graça nas fragilidades.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 23,
+      "data": "2027-01-18",
+      "capitulo": "5",
+      "titulo_capitulo": "Ah, se ao menos a minha vida fosse diferente...",
+      "leitura": {
+        "paginas_pdf": [
+          78,
+          79,
+          80
+        ]
+      },
+      "tema": "Orar com honestidade em tempos difíceis",
+      "versiculo_base": "Salmos 42:11",
+      "mensagem_devocional": "A oração permite lamentar e esperar sem fingir alegria.",
+      "estudo_biblico": "Examinar o diálogo da alma com Deus no Salmo 42.",
+      "questoes_reflexao": [
+        "Como tenho expressado minhas dificuldades?",
+        "Que diferença existe entre esperança e negação da dor?",
+        "Que promessa ou verdade me sustenta?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escrever uma oração honesta de lamento e esperança.",
+      "oracao_direcao": "Pedir acolhimento e força para o dia.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 24,
+      "data": "2027-01-19",
+      "capitulo": "5",
+      "titulo_capitulo": "Ah, se ao menos a minha vida fosse diferente...",
+      "leitura": {
+        "paginas_pdf": [
+          81,
+          82,
+          83
+        ]
+      },
+      "tema": "Perceber a presença de Deus nas adversidades",
+      "versiculo_base": "Romanos 8:35–39",
+      "mensagem_devocional": "A segurança do amor de Cristo não depende das circunstâncias.",
+      "estudo_biblico": "Estudar a permanência do amor de Deus em meio a aflições.",
+      "questoes_reflexao": [
+        "O que ameaça minha sensação de segurança?",
+        "Como a passagem me encoraja?",
+        "Que cuidado posso oferecer a alguém que sofre?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Fazer um gesto concreto de apoio.",
+      "oracao_direcao": "Agradecer pelo amor de Cristo e orar pelos que sofrem.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 25,
+      "data": "2027-01-20",
+      "capitulo": "5",
+      "titulo_capitulo": "Ah, se ao menos a minha vida fosse diferente...",
+      "leitura": {
+        "paginas_pdf": [
+          84,
+          86
+        ],
+        "observacao": "Página 85 em branco: excluir da carga obrigatória.",
+        "referencias_opcionais_pdf": [
+          87
+        ]
+      },
+      "tema": "Revisão: gratidão sem negar a dor",
+      "versiculo_base": "Salmos 34:18",
+      "mensagem_devocional": "Integrar lamento, fé, apoio e gratidão.",
+      "estudo_biblico": "Estudar a proximidade do Senhor com os quebrantados.",
+      "questoes_reflexao": [
+        "O que mudou em minha compreensão do sofrimento?",
+        "Como podemos acolher sem julgar?",
+        "Que esperança quero guardar?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Registrar uma lição e uma ação de cuidado.",
+      "oracao_direcao": "Pedir consolo e compaixão.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 26,
+      "data": "2027-01-21",
+      "capitulo": "6",
+      "titulo_capitulo": "O assassino da dúvida",
+      "leitura": {
+        "paginas_pdf": [
+          89,
+          90,
+          91
+        ]
+      },
+      "tema": "Graça maior que a culpa",
+      "versiculo_base": "Romanos 8:1",
+      "mensagem_devocional": "Distinguir arrependimento de condenação paralisante.",
+      "estudo_biblico": "Examinar a ausência de condenação em Cristo.",
+      "questoes_reflexao": [
+        "Que culpa ainda me paralisa?",
+        "Qual a diferença entre arrependimento e autocondenação?",
+        "Como a graça muda meu próximo passo?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Refletir sobre uma verdade do evangelho.",
+      "oracao_direcao": "Agradecer pelo perdão e pedir restauração.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 27,
+      "data": "2027-01-22",
+      "capitulo": "6",
+      "titulo_capitulo": "O assassino da dúvida",
+      "leitura": {
+        "paginas_pdf": [
+          92,
+          93,
+          94
+        ]
+      },
+      "tema": "Uma fé apoiada na Palavra",
+      "versiculo_base": "2 Timóteo 3:16–17",
+      "mensagem_devocional": "Enfrentar dúvidas com estudo bíblico responsável e humildade.",
+      "estudo_biblico": "Examinar o propósito das Escrituras e a formação do discípulo.",
+      "questoes_reflexao": [
+        "Que questão bíblica preciso estudar melhor?",
+        "Como distinguir evidência de suposição?",
+        "Com quem posso buscar orientação confiável?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Estudar uma passagem em contexto.",
+      "oracao_direcao": "Pedir entendimento e humildade.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 28,
+      "data": "2027-01-23",
+      "capitulo": "6",
+      "titulo_capitulo": "O assassino da dúvida",
+      "leitura": {
+        "paginas_pdf": [
+          95,
+          96
+        ]
+      },
+      "tema": "Arrependimento e restauração",
+      "versiculo_base": "Salmos 51:10–12",
+      "mensagem_devocional": "Reconhecer falhas e buscar restauração sem perder a esperança.",
+      "estudo_biblico": "Examinar a oração de arrependimento de Davi no Salmo 51.",
+      "questoes_reflexao": [
+        "Como reajo quando reconheço um erro?",
+        "O que caracteriza arrependimento sincero?",
+        "Que passo reparador é possível hoje?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Pedir perdão e reparar um erro quando apropriado.",
+      "oracao_direcao": "Pedir renovação do coração.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 29,
+      "data": "2027-01-24",
+      "capitulo": "6",
+      "titulo_capitulo": "O assassino da dúvida",
+      "leitura": {
+        "paginas_pdf": [
+          97,
+          98
+        ]
+      },
+      "tema": "O passado não precisa definir o futuro",
+      "versiculo_base": "Filipenses 3:13–14",
+      "mensagem_devocional": "Aprender com o passado sem viver aprisionado nele.",
+      "estudo_biblico": "Estudar o chamado de Paulo a prosseguir em direção a Cristo.",
+      "questoes_reflexao": [
+        "Que lembrança me impede de avançar?",
+        "Como reconhecer responsabilidade e buscar restauração?",
+        "Qual próximo passo saudável é possível?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Definir um pequeno passo de esperança.",
+      "oracao_direcao": "Agradecer pela oportunidade de recomeçar.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 30,
+      "data": "2027-01-25",
+      "capitulo": "6",
+      "titulo_capitulo": "O assassino da dúvida",
+      "leitura": {
+        "paginas_pdf": [
+          100
+        ],
+        "referencias_opcionais_pdf": [
+          101
+        ]
+      },
+      "tema": "Revisão: esperança em meio às dúvidas",
+      "versiculo_base": "Hebreus 4:16",
+      "mensagem_devocional": "Levar dúvidas e fragilidades a Deus com confiança e humildade.",
+      "estudo_biblico": "Estudar o acesso ao trono da graça.",
+      "questoes_reflexao": [
+        "O que aprendi sobre culpa e dúvida?",
+        "Como posso acolher perguntas de outros?",
+        "Que verdade quero recordar esta semana?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Registrar uma pergunta e uma verdade bíblica correlata.",
+      "oracao_direcao": "Pedir fé, discernimento e esperança.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 31,
+      "data": "2027-01-26",
+      "capitulo": "7",
+      "titulo_capitulo": "Agradecendo a Deus enquanto sofremos!",
+      "leitura": {
+        "paginas_pdf": [
+          103,
+          104,
+          105
+        ]
+      },
+      "tema": "Gratidão em meio ao sofrimento",
+      "versiculo_base": "Salmos 46:1",
+      "mensagem_devocional": "Reconhecer que gratidão e sofrimento podem coexistir.",
+      "estudo_biblico": "Estudar Deus como refúgio e força no Salmo 46.",
+      "questoes_reflexao": [
+        "Que dificuldade pesa sobre mim?",
+        "Como buscar refúgio sem negar a realidade?",
+        "Que apoio consigo receber ou oferecer?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Identificar uma fonte de apoio e agradecer por ela.",
+      "oracao_direcao": "Pedir refúgio e consolo.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 32,
+      "data": "2027-01-27",
+      "capitulo": "7",
+      "titulo_capitulo": "Agradecendo a Deus enquanto sofremos!",
+      "leitura": {
+        "paginas_pdf": [
+          106,
+          107,
+          108
+        ]
+      },
+      "tema": "Fragilidades, dependência e esperança",
+      "versiculo_base": "2 Coríntios 4:16–18",
+      "mensagem_devocional": "Valorizar a esperança sem minimizar perdas ou dor.",
+      "estudo_biblico": "Examinar a renovação interior e a esperança na passagem.",
+      "questoes_reflexao": [
+        "Como minhas limitações afetam a rotina?",
+        "Que esperança encontro no texto?",
+        "Como apoiar alguém sem dar respostas fáceis?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Praticar uma atitude de cuidado consigo e com alguém.",
+      "oracao_direcao": "Pedir força e sensibilidade.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 33,
+      "data": "2027-01-28",
+      "capitulo": "7",
+      "titulo_capitulo": "Agradecendo a Deus enquanto sofremos!",
+      "leitura": {
+        "paginas_pdf": [
+          109,
+          110,
+          111
+        ]
+      },
+      "tema": "Práticas de gratidão durante a aflição",
+      "versiculo_base": "1 Pedro 5:7",
+      "mensagem_devocional": "Apresentar preocupações ao Senhor enquanto buscamos apoio.",
+      "estudo_biblico": "Estudar humildade, cuidado de Deus e confiança em 1 Pedro 5.",
+      "questoes_reflexao": [
+        "Que preocupação posso apresentar em oração?",
+        "Que pequena dádiva consigo reconhecer hoje?",
+        "Como pedir ajuda sem culpa?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escrever uma preocupação e um motivo de gratidão.",
+      "oracao_direcao": "Entregar preocupações e agradecer pelo cuidado divino.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 34,
+      "data": "2027-01-29",
+      "capitulo": "7",
+      "titulo_capitulo": "Agradecendo a Deus enquanto sofremos!",
+      "leitura": {
+        "paginas_pdf": [
+          113
+        ],
+        "referencias_opcionais_pdf": [
+          114
+        ]
+      },
+      "tema": "Revisão: esperança e cuidado na dor",
+      "versiculo_base": "Romanos 12:15",
+      "mensagem_devocional": "Cultivar gratidão sem impor alegria a quem sofre.",
+      "estudo_biblico": "Estudar a empatia e comunhão na vida cristã.",
+      "questoes_reflexao": [
+        "Como acolho a dor de outras pessoas?",
+        "Que aprendizado quero guardar?",
+        "Que ação expressa compaixão hoje?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Oferecer escuta ou auxílio a alguém.",
+      "oracao_direcao": "Orar pelos que sofrem e pedir compaixão.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 35,
+      "data": "2027-01-30",
+      "capitulo": "8",
+      "titulo_capitulo": "Façamos!",
+      "leitura": {
+        "paginas_pdf": [
+          116,
+          117,
+          118
+        ]
+      },
+      "tema": "Gratidão em atitudes concretas",
+      "versiculo_base": "Colossenses 3:17",
+      "mensagem_devocional": "Transformar gratidão em conduta visível e bondosa.",
+      "estudo_biblico": "Examinar palavras e ações praticadas no nome de Jesus.",
+      "questoes_reflexao": [
+        "Minha gratidão influencia meu comportamento?",
+        "A quem posso demonstrar apreço?",
+        "Que atitude simples faz diferença?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Agradecer pessoalmente a alguém.",
+      "oracao_direcao": "Pedir coerência entre fé e ações.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 36,
+      "data": "2027-01-31",
+      "capitulo": "8",
+      "titulo_capitulo": "Façamos!",
+      "leitura": {
+        "paginas_pdf": [
+          119,
+          120,
+          121
+        ]
+      },
+      "tema": "Gratidão nos relacionamentos",
+      "versiculo_base": "Efésios 4:32",
+      "mensagem_devocional": "Expressar reconhecimento, bondade e perdão nos vínculos cotidianos.",
+      "estudo_biblico": "Estudar bondade e misericórdia nas relações.",
+      "questoes_reflexao": [
+        "Quem recebe pouco reconhecimento de mim?",
+        "Como posso demonstrar apreciação sem formalidade?",
+        "Que relação precisa de mais cuidado?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Enviar uma mensagem sincera de agradecimento.",
+      "oracao_direcao": "Agradecer pelas pessoas e pedir mansidão.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 37,
+      "data": "2027-02-01",
+      "capitulo": "8",
+      "titulo_capitulo": "Façamos!",
+      "leitura": {
+        "paginas_pdf": [
+          122,
+          123
+        ]
+      },
+      "tema": "Gratidão comunicada com intenção",
+      "versiculo_base": "1 Tessalonicenses 5:11",
+      "mensagem_devocional": "Usar palavras e gestos para encorajar de maneira concreta.",
+      "estudo_biblico": "Examinar edificação mútua na comunidade cristã.",
+      "questoes_reflexao": [
+        "Que palavras fortalecem outras pessoas?",
+        "Quando tenho deixado de expressar reconhecimento?",
+        "Como posso cultivar uma comunicação mais gentil?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escrever um bilhete ou ligar para alguém.",
+      "oracao_direcao": "Pedir palavras que edifiquem e consolem.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 38,
+      "data": "2027-02-02",
+      "capitulo": "8",
+      "titulo_capitulo": "Façamos!",
+      "leitura": {
+        "paginas_pdf": [
+          124
+        ],
+        "referencias_opcionais_pdf": [
+          125
+        ]
+      },
+      "tema": "Revisão: uma vida que pratica gratidão",
+      "versiculo_base": "Hebreus 13:15–16",
+      "mensagem_devocional": "Consolidar o capítulo 8 em práticas concretas.",
+      "estudo_biblico": "Relacionar louvor a Deus e prática do bem.",
+      "questoes_reflexao": [
+        "Que ação de gratidão foi mais significativa?",
+        "Como fazer disso um hábito?",
+        "Quem pode ser beneficiado por minha gratidão?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Escolher uma prática semanal de bondade.",
+      "oracao_direcao": "Agradecer e pedir constância no serviço.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 39,
+      "data": "2027-02-03",
+      "capitulo": "Conclusão",
+      "titulo_capitulo": "Conclusão: A gratidão que honra ao Senhor",
+      "leitura": {
+        "paginas_pdf": [
+          127,
+          128
+        ]
+      },
+      "tema": "Escolher uma vida de gratidão",
+      "versiculo_base": "Salmos 92:1–2",
+      "mensagem_devocional": "Retomar os fundamentos da gratidão e escolher práticas duradouras.",
+      "estudo_biblico": "Meditar sobre louvor, misericórdia e fidelidade divinos.",
+      "questoes_reflexao": [
+        "O que mudou ao longo destes dias?",
+        "Qual obstáculo ainda exige atenção?",
+        "Que prática levarei adiante?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Revisar o diário e registrar as mudanças percebidas.",
+      "oracao_direcao": "Agradecer pelo percurso e pedir perseverança.",
+      "situacao": "planejado"
+    },
+    {
+      "dia": 40,
+      "data": "2027-02-04",
+      "capitulo": "Conclusão",
+      "titulo_capitulo": "Conclusão: A gratidão que honra ao Senhor",
+      "leitura": {
+        "paginas_pdf": [
+          129,
+          130
+        ],
+        "referencias_opcionais_pdf": [
+          131
+        ]
+      },
+      "tema": "A gratidão que honra ao Senhor",
+      "versiculo_base": "Colossenses 2:6–7",
+      "mensagem_devocional": "Concluir o ciclo com compromisso de cultivar gratidão centrada em Cristo.",
+      "estudo_biblico": "Estudar enraizamento em Cristo, fé e abundância de gratidão.",
+      "questoes_reflexao": [
+        "Que aprendizado foi mais transformador?",
+        "Como manter a gratidão depois dos 40 dias?",
+        "Como compartilhar esse aprendizado no grupo?",
+        "Que verdade bíblica desta leitura quero guardar e por quê?",
+        "Qual ação concreta posso colocar em prática hoje?"
+      ],
+      "desafio_pratico": "Elaborar um compromisso pessoal de continuidade.",
+      "oracao_direcao": "Agradecer pelos 40 dias e pedir crescimento espiritual contínuo.",
+      "situacao": "planejado"
+    }
+  ]
+}
