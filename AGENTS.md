@@ -1,0 +1,10 @@
+# Instruções do projeto Café com Cristo — 40 Dias de Gratidão
+
+## Fonte única do planejamento
+- Antes de preparar, revisar, gerar áudio, publicar ou enviar o material de qualquer dia, leia `planejamento.json` na branch `main` e selecione o registro pelo número do dia e data local (America/Sao_Paulo).
+- Consulte também `estudos.json`, `README.md` e o roteiro daquele dia para preservar os dias publicados e respeitar a rotina de publicação e recovery.
+- O planejamento determina as páginas físicas do PDF privado, capítulo, tema, referência bíblica-base, mensagem devocional, direção do estudo bíblico, cinco questões de reflexão, desafio e direção da oração. Leia e confira as páginas indicadas antes de redigir; valide referências e traduções bíblicas. Não calcule páginas por fórmula, não pule trechos nem inverta capítulos. Se o arquivo não estiver acessível ou houver divergência, sinalize a pendência e não invente uma leitura.
+- As direções são orientações editoriais, não substitutos do estudo completo. Produza resumo autoral, mensagem, estudo bíblico com contexto, explicação e aplicação, versículos verificados, cinco perguntas, desafio e oração; mantenha o conteúdo coerente entre a mensagem de WhatsApp, os áudios e o site. Use a mesma oração final.
+- Narração feminina em português brasileiro, delicada, acolhedora, didática e pausada. Leia os versículos completos verificados, com pausas para compreensão e reflexão. Siga a configuração existente, sem alterar layout ou dias anteriores sem autorização.
+- Preserve dias 1 e 2 já publicados. Não publique texto literal do livro nem crie PDF substituto. Somente PDF específico fornecido por Cristiane para publicação, sem aprovação adicional: arquivo primeiro em `leitura/Cafe_com_Cristo_Dia_NN.pdf`, confirmar existência antes de preencher `leitura.pdf` em `estudos.json`; se ausente, omitir o campo e informar.
+- Se a Cristiane solicitar mudança de planejamento, atualize primeiro `planejamento.json` com controle de versão, confira sequência das datas, capítulos e cobertura das páginas, e só depois produza o material correspondente.
