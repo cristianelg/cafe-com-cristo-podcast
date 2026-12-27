@@ -9,9 +9,12 @@ on:
         description: 'Dia de 1 a 40'
         required: true
         type: number
-  # A automação diária prepara roteiros privados; nenhum passo publica no site.
+  # Publicação autorizada de MP3 autorais para o site público, após validação técnica.
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: cafe-com-cristo-publicacao
+  cancel-in-progress: false
 jobs:
   gerar:
     runs-on: ubuntu-latest
@@ -46,3 +49,28 @@ jobs:
           path: saida/*.mp3
           if-no-files-found: error
           retention-days: 7
+      - name: Publicar pares de MP3 validados para o site
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          devocionais=(saida/*_devocional.mp3)
+          pitadas=(saida/*_pitada.mp3)
+          [ "${#devocionais[@]}" -gt 0 ] && [ "${#devocionais[@]}" -eq "${#pitadas[@]}" ]
+          for f in "${devocionais[@]}"; do
+            test -s "$f"
+            test -s "${f%_devocional.mp3}_pitada.mp3"
+          done
+          for f in saida/*.mp3; do
+            ffmpeg -v error -xerror -i "$f" -f null -
+          done
+          git pull --ff-only origin main
+          mkdir -p audios
+          cp saida/*.mp3 audios/
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- audios
+          if ! git diff --cached --quiet; then
+            git commit -m "Publicar áudios Café com Cristo"
+            git push origin HEAD:main
+          fi
