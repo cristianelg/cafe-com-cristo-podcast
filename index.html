@@ -189,6 +189,79 @@ body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:non
 .cartao-link{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s;cursor:pointer}
 .cartao-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(120,80,50,.16)}
 .cartao-link .abrir{display:inline-block;margin-top:14px;background:#c98f86;color:#fff;border-radius:99px;padding:10px 20px;font-weight:500;font-size:15px}
+/* ===== Playlist ===== */
+#playlist{display:none}
+body[data-view="playlist"] #playlist{display:block}
+body[data-view="playlist"] header.capa,body[data-view="playlist"] #grupo,body[data-view="playlist"] .faixa,body[data-view="playlist"] #estudo{display:none!important}
+.acoes-ab{flex-wrap:wrap!important}
+.acoes-ab .btn-ab.ouvir{flex:1 1 100%;max-width:480px;background:#7b3f45;color:#fff;border-color:#7b3f45;border-radius:99px;gap:9px}
+.btn-ab svg,.ouvir-todos svg{width:18px;height:18px;fill:currentColor;flex:0 0 auto}
+.ouvir-todos{display:inline-flex;align-items:center;gap:8px;margin-top:2px;text-decoration:none;color:#7b3f45;font-weight:500;font-size:15px}
+#playlist .banner-dia img{max-height:240px}
+.pl-abas{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.pl-abas button{border:1px solid var(--linha);background:#fffaf2;color:var(--tinta);border-radius:99px;padding:9px 16px;font:400 14px var(--sans);cursor:pointer}
+.pl-abas button i{font-style:normal;opacity:.65;margin-left:6px;font-size:12.5px}
+.pl-abas button.at{background:#c98f86;color:#fff;border-color:#c98f86}
+.pl-info{color:var(--suave);font-size:15px;margin-bottom:16px;min-height:1.6em}
+.pl-player{background:radial-gradient(circle at 92% 8%,#e1ebdc 0,transparent 50%),radial-gradient(circle at 4% 100%,#f6dcd6 0,transparent 55%),#fbf3e8;border:1px solid var(--linha);border-radius:28px;padding:24px 26px 20px;margin-bottom:22px}
+.pl-etq{display:block;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.pl-tit{font-family:var(--serif);font-weight:400;font-size:clamp(22px,4.6vw,30px);line-height:1.2;margin:4px 0 2px}
+.pl-sub{color:var(--suave);font-size:15px;line-height:1.4}
+input.rg{-webkit-appearance:none;appearance:none;display:block;width:100%;height:22px;background:transparent;cursor:pointer;margin:14px 0 0;padding:0}
+input.rg::-webkit-slider-runnable-track{height:5px;border-radius:5px;background:linear-gradient(to right,#c98f86 var(--p,0%),var(--linha) var(--p,0%))}
+input.rg::-moz-range-track{height:5px;border-radius:5px;background:var(--linha)}
+input.rg::-moz-range-progress{height:5px;border-radius:5px;background:#c98f86}
+input.rg::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid #c98f86;margin-top:-6.5px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+input.rg::-moz-range-thumb{box-sizing:border-box;width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid #c98f86}
+input.rg:focus-visible{outline:2px solid #c98f86;outline-offset:3px;border-radius:6px}
+.pl-tempos{display:flex;justify-content:space-between;font-size:13px;color:var(--suave);font-variant-numeric:tabular-nums}
+.pl-ctl{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-top:10px}
+.pl-ctl .meio{display:flex;align-items:center;gap:14px}
+.ic{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:#fffaf2;color:var(--tinta);display:grid;place-items:center;cursor:pointer;padding:0}
+.ic svg{width:22px;height:22px;fill:currentColor}
+.ic:disabled{opacity:.35;cursor:default}
+.ic.grande{width:64px;height:64px;background:#c98f86;color:#fff;border-color:#c98f86;box-shadow:0 8px 20px rgba(160,90,70,.3)}
+.ic.grande svg{width:30px;height:30px}
+.pl-vel{justify-self:start;border:1px solid var(--linha);background:#fffaf2;color:var(--tinta);border-radius:99px;padding:8px 14px;font:400 14px var(--sans);cursor:pointer;min-width:58px}
+.pl-ver{justify-self:end;white-space:nowrap;font-size:14px;color:var(--tinta);text-decoration:none;border-bottom:1px solid var(--linha);text-align:right}
+.pl-dia{border-top:1px solid var(--linha);padding:16px 0 6px}
+.pl-dia-cab{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin-bottom:6px}
+.pl-dia-cab .n{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.pl-dia-cab b{font-family:var(--serif);font-weight:400;font-size:20px;flex:1 1 200px;line-height:1.25}
+.pl-dia-cab a{font-size:13px;color:var(--suave)}
+.pl-t{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:16px;padding:10px 12px;font:300 16px var(--sans);color:var(--tinta);cursor:pointer}
+.pl-t:hover{background:#fffaf2}
+.pl-t.on{background:#f6dcd6;border-color:#e8c4bc}
+.pl-t .pi{width:36px;height:36px;border-radius:50%;background:#fffaf2;border:1px solid var(--linha);display:grid;place-items:center;flex:0 0 auto}
+.pl-t.on .pi{background:#c98f86;color:#fff;border-color:#c98f86}
+.pl-t .pi svg{width:16px;height:16px;fill:currentColor}
+.pl-t .nm{flex:1;min-width:0}
+.pl-t .nm b{font-weight:500;display:block}
+.pl-t .tp{display:inline-block;margin-top:2px;font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;border-radius:99px;padding:1px 9px;background:#f6dcd6;color:#8a4a44}
+.pl-t .tp.pitada{background:#e1ebdc;color:#486a47}
+.pl-t .du{color:var(--suave);font-size:14px;font-variant-numeric:tabular-nums}
+.mini{display:none;position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(250,243,230,.97);backdrop-filter:blur(10px);border-top:1px solid var(--linha);box-shadow:0 -6px 22px rgba(120,80,40,.12);padding:0 max(12px,calc((100% - 980px)/2)) env(safe-area-inset-bottom,0)}
+body.tem-player:not([data-view="inicio"]) #mini{display:block}
+body[data-view="playlist"]:not(.pl-fora) #mini{display:none}
+body.tem-player:not([data-view="inicio"]):not([data-view="playlist"]),body[data-view="playlist"].pl-fora{padding-bottom:84px}
+body.tem-player .fs{bottom:96px}
+.mini input.rg{margin:0;height:16px}
+.mini .linha{display:flex;align-items:center;gap:10px;padding:2px 0 8px}
+.mini .info{flex:1;min-width:0;text-decoration:none;color:var(--tinta)}
+.mini .info b{display:block;font-weight:500;font-size:14.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .info span{display:block;font-size:12.5px;color:var(--suave);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .ic{width:40px;height:40px}
+.mini .ic svg{width:19px;height:19px}
+.mini .ic.grande{width:46px;height:46px}
+.mini .ic.grande svg{width:24px;height:24px}
+.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%);z-index:60;background:#3b2b25;color:#fff;border-radius:14px;padding:11px 18px;font-size:14px;max-width:min(92vw,420px);text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:440px){
+  .topbar{gap:3px;overflow-x:auto;scrollbar-width:none;padding-left:8px;padding-right:8px}
+  .topbar::-webkit-scrollbar{display:none}
+  .topbar a{padding:7px 7px;font-size:12px}
+  .pl-player{padding:20px 18px 16px}
+  .pl-ver{font-size:13px}
+}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -222,10 +295,11 @@ body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:non
     <a class="btn-ab" href="#sobre">Sobre o grupo</a>
     <a class="btn-ab primario" href="#estudo">Começar o estudo</a>
     <a class="btn-ab zap" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Grupo no WhatsApp</a>
+    <a class="btn-ab ouvir" href="#playlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ouvir todos os áudios</a>
   </div>
 </div>
 
-<nav class="topbar" id="topbar"><a href="#inicio" data-v="inicio">Início</a><a href="#sobre" data-v="sobre">Sobre o grupo</a><a href="#estudo" data-v="estudo">Estudo</a><a class="zap-s" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">WhatsApp</a></nav>
+<nav class="topbar" id="topbar"><a href="#inicio" data-v="inicio">Início</a><a href="#sobre" data-v="sobre">Sobre o grupo</a><a href="#estudo" data-v="estudo">Estudo</a><a href="#playlist" data-v="playlist">Playlist</a><a class="zap-s" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">WhatsApp</a></nav>
 
 <header class="capa">
   <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
@@ -302,11 +376,51 @@ body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:non
   </div>
 </section>
 
+<section class="pag sobre" id="playlist">
+  <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+  <div class="rot" style="margin-top:34px">Reprodução contínua</div>
+  <h2>Playlist</h2>
+  <p class="resumo">Ouça os áudios de todos os dias em sequência, sem precisar iniciar um por um.</p>
+  <div class="pl-abas" role="group" aria-label="Tipo de playlist">
+    <button type="button" data-m="completa">Playlist completa<i>0</i></button>
+    <button type="button" data-m="devocionais">Devocionais<i>0</i></button>
+    <button type="button" data-m="pitadas">Pitadas<i>0</i></button>
+  </div>
+  <div class="pl-info" id="plInfo" aria-live="polite"></div>
+  <div class="pl-player" id="plPlayer">
+    <span class="pl-etq" id="plEtq">Pronto para ouvir</span>
+    <div class="pl-tit" id="plTit">Toque em ▶ para começar</div>
+    <div class="pl-sub" id="plSub">Reprodução contínua de todos os dias</div>
+    <input class="rg" type="range" id="plSeek" min="0" max="1000" value="0" step="1" aria-label="Posição do áudio">
+    <div class="pl-tempos"><span id="plTempo">0:00</span><span id="plDur">0:00</span></div>
+    <div class="pl-ctl">
+      <button type="button" class="pl-vel" id="plVel" aria-label="Velocidade">1×</button>
+      <div class="meio">
+        <button type="button" class="ic" id="plPrev" aria-label="Faixa anterior"></button>
+        <button type="button" class="ic grande" id="plPlay" aria-label="Tocar"></button>
+        <button type="button" class="ic" id="plNext" aria-label="Próxima faixa"></button>
+      </div>
+      <a class="pl-ver" id="plVer" href="#estudo" hidden>Ver estudo</a>
+    </div>
+  </div>
+  <div id="plLista"><p class="vazio">Carregando os áudios…</p></div>
+</section>
+
 <div class="faixa"><div class="dias" id="dias"></div></div>
 <div class="pag" id="estudo"></div>
 
 <footer>Um café, boas leituras, boas amizades e Cristo no centro de tudo.</footer>
 <button class="fs" id="aa" aria-label="Aumentar letra">Aa</button>
+
+<div class="mini" id="mini" role="region" aria-label="Player da playlist">
+  <input class="rg" type="range" id="miniSeek" min="0" max="1000" value="0" step="1" aria-label="Posição do áudio">
+  <div class="linha">
+    <a class="info" href="#playlist" aria-label="Abrir a playlist"><b id="miniT"></b><span id="miniS"></span></a>
+    <button type="button" class="ic" id="miniPrev" aria-label="Faixa anterior"></button>
+    <button type="button" class="ic grande" id="miniPlay" aria-label="Tocar"></button>
+    <button type="button" class="ic" id="miniNext" aria-label="Próxima faixa"></button>
+  </div>
+</div>
 
 <script>
 const $ = s => document.querySelector(s);
@@ -338,6 +452,7 @@ fetch(BASE + 'estudos.json?v=' + Date.now()).then(r => r.json()).then(j => {
   atual = i >= 0 ? i : 0;
   const pedido = diaDoHash(); if (pedido >= 0) atual = pedido;
   render();
+  construirPlaylist();
 }).catch(() => { $('#estudo').innerHTML = '<p class="vazio">Não foi possível carregar o estudo.<br>Tente novamente em instantes.</p>'; });
 
 // Link de cada dia: .../#dia-3
@@ -396,6 +511,7 @@ function render(){
     <section id="audio" class="audios">
       <h3>Ouça o estudo de hoje</h3>
       <div class="sub">Dia ${esc(e.dia)} · escolha uma faixa</div>
+      <a class="ouvir-todos" href="#playlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ouvir todos os áudios em sequência</a>
       <div id="faixas"></div>
     </section>
 
@@ -463,7 +579,7 @@ async function montarAudios(e){
       <button class="vel">1×</button><audio preload="none" src="${esc(BASE + f.arquivo)}"></audio>`;
     box.appendChild(el); todos.push(el);
     const a = el.querySelector('audio'), p = el.querySelector('.play'), bar = el.querySelector('.prog i'), t = el.querySelector('.t');
-    p.onclick = () => { todos.forEach(o => { const x = o.querySelector('audio'); if (x !== a) x.pause(); }); a.paused ? a.play() : a.pause(); };
+    p.onclick = () => { PL.quer = false; PL.a.pause(); todos.forEach(o => { const x = o.querySelector('audio'); if (x !== a) x.pause(); }); a.paused ? a.play() : a.pause(); };
     a.onplay = () => p.textContent = '❚❚'; a.onpause = () => p.textContent = '▶';
     a.ontimeupdate = () => { bar.style.width = (a.currentTime / a.duration * 100 || 0) + '%'; t.textContent = mm(a.currentTime) + ' / ' + mm(a.duration); };
     el.querySelector('.prog').onclick = ev => { const r = ev.currentTarget.getBoundingClientRect(); a.currentTime = (ev.clientX - r.left) / r.width * a.duration; };
@@ -474,9 +590,205 @@ async function montarAudios(e){
 }
 function ir(i){ if (i >= 0 && i < D.estudos.length){ atual = i; render(); scrollTo({top: $('.faixa').offsetTop, behavior:'smooth'}); } }
 $('#aa').onclick = () => { const r = document.documentElement.style; r.setProperty('--fs', r.getPropertyValue('--fs') === '21px' ? '17px' : '21px'); };
-const VISTAS = ['inicio','sobre','estudo']; let primeira = true;
+// ===== Playlist: reprodução contínua dos áudios de todos os dias =====
+// Montada a partir do estudos.json (mesma convenção de listaAudios). Só entram arquivos que existem; nada é concatenado nem duplicado.
+const MODOS = {completa: null, devocionais: 'devocional', pitadas: 'pitada'};
+const NOME_TIPO = {devocional: 'Devocional', pitada: 'Uma Pitada de Estudo Bíblico'};
+const ICO = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
+  prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6L18 18V6z"/></svg>',
+  next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>'
+};
+const CHAVE = 'cafe-playlist-v1', VELS = [1, 1.25, 1.5, 2, 0.75];
+const G = id => document.getElementById(id);
+const PL = {a: new Audio(), todas: [], modo: 'completa', cur: null, quer: false, pronto: false, rate: 1, arrasta: null, restaurar: null, ultimo: 0, durIniciado: false};
+const A = PL.a; A.preload = 'none';
+const tipoDe = f => /pitada/i.test(f.arquivo + ' ' + (f.titulo || '')) ? 'pitada' : 'devocional';
+const vis = () => PL.todas.filter(t => !MODOS[PL.modo] || t.tipo === MODOS[PL.modo]);
+const fmtH = s => { const m = Math.round(s / 60); return m >= 60 ? Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0') + ' min' : Math.max(m, 1) + ' min'; };
+const lerSalvo = () => { try { return JSON.parse(localStorage.getItem(CHAVE)) || {}; } catch { return {}; } };
+{ const s = lerSalvo(); if (s.modo in MODOS) PL.modo = s.modo; if (VELS.includes(s.rate)) PL.rate = s.rate; }
+
+function salvar(forca, tempo){
+  const n = Date.now(); if (!forca && n - PL.ultimo < 2000) return; PL.ultimo = n;
+  try { localStorage.setItem(CHAVE, JSON.stringify({modo: PL.modo, arq: PL.cur ? PL.cur.arquivo : null, t: tempo ?? (PL.restaurar ?? A.currentTime), rate: PL.rate})); } catch {}
+}
+async function existe(arq){
+  try { const r = await fetch(BASE + arq, {method: 'HEAD'}); return r.ok && !/text\/html/.test(r.headers.get('content-type') || ''); } catch { return false; }
+}
+async function construirPlaylist(){
+  const lista = [];
+  D.estudos.slice().sort((x, y) => x.dia - y.dia).forEach(e => listaAudios(e).forEach(f => lista.push({dia: +e.dia, diaTit: e.titulo, tipo: tipoDe(f), arquivo: f.arquivo, dur: null})));
+  const ok = await Promise.all(lista.map(t => existe(t.arquivo)));
+  PL.todas = lista.filter((t, i) => ok[i]);
+  PL.todas.forEach((t, i) => t.ord = i);
+  PL.pronto = true;
+  const s = lerSalvo(), t = s.arq && PL.todas.find(x => x.arquivo === s.arq);
+  if (t && !PL.cur){ PL.cur = t; A.src = BASE + t.arquivo; A.defaultPlaybackRate = A.playbackRate = PL.rate; PL.restaurar = s.t > 1 ? s.t : null; }
+  desenhaTudo();
+  if (document.body.dataset.view === 'playlist') carregaDurs();
+}
+function vizinho(dir){
+  const l = vis();
+  if (!PL.cur) return dir > 0 ? (l[0] || null) : null;
+  if (dir > 0) return l.find(t => t.ord > PL.cur.ord) || null;
+  const antes = l.filter(t => t.ord < PL.cur.ord); return antes[antes.length - 1] || null;
+}
+function tocar(t){
+  if (!t) return;
+  PL.quer = true;
+  document.querySelectorAll('#faixas audio').forEach(x => x.pause());
+  if (PL.cur !== t || !A.src){ PL.cur = t; PL.restaurar = null; A.src = BASE + t.arquivo; }
+  A.defaultPlaybackRate = A.playbackRate = PL.rate;
+  const p = A.play(); if (p && p.catch) p.catch(() => {});
+  atualizaMedia(); desenhaEstado(); salvar(true, 0);
+}
+function alternar(){
+  if (!A.paused){ PL.quer = false; A.pause(); }
+  else if (PL.cur) tocar(PL.cur);
+  else tocar(vis()[0]);
+}
+function anterior(){ if (!PL.cur) return; if (A.currentTime > 3){ A.currentTime = 0; return; } const p = vizinho(-1); if (p) tocar(p); else A.currentTime = 0; }
+function proxima(){ const n = vizinho(1); if (n) tocar(n); }
+function indisponivel(){
+  const t = PL.cur; if (!t || !A.src) return;
+  const n = vizinho(1), quer = PL.quer;
+  PL.todas = PL.todas.filter(x => x !== t); PL.cur = null; PL.restaurar = null;
+  aviso('Um áudio está indisponível no momento' + (quer && n ? '; passando para o próximo.' : '.'));
+  if (quer && n) tocar(n); else { PL.quer = false; desenhaTudo(); }
+}
+function aviso(msg){
+  let t = G('toast'); if (!t){ t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); }
+  t.textContent = msg; t.hidden = false; clearTimeout(aviso.h); aviso.h = setTimeout(() => t.hidden = true, 3800);
+}
+
+A.onplay = () => { document.querySelectorAll('#faixas audio').forEach(x => x.pause()); desenhaEstado(); };
+A.onpause = () => { salvar(true); desenhaEstado(); };
+A.onended = () => { PL.restaurar = null; const n = vizinho(1); if (n) tocar(n); else { PL.quer = false; salvar(true, 0); desenhaEstado(); } };
+A.ontimeupdate = () => { atualizaProgresso(); salvar(); };
+A.onloadedmetadata = () => {
+  if (PL.cur && isFinite(A.duration)) PL.cur.dur = A.duration;
+  if (PL.restaurar != null){ try { A.currentTime = Math.max(0, Math.min(PL.restaurar, A.duration - 1)); } catch {} PL.restaurar = null; }
+  atualizaDurs(); atualizaProgresso();
+};
+A.onerror = indisponivel;
+
+function atualizaProgresso(){
+  const t = PL.restaurar != null ? PL.restaurar : A.currentTime;
+  const d = isFinite(A.duration) && A.duration ? A.duration : (PL.cur && PL.cur.dur) || 0;
+  const f = d ? Math.min(1000, t / d * 1000) : 0;
+  [G('plSeek'), G('miniSeek')].forEach(r => { if (r !== PL.arrasta){ r.value = f; r.style.setProperty('--p', f / 10 + '%'); } });
+  G('plTempo').textContent = mm(t); G('plDur').textContent = d ? mm(d) : '0:00';
+}
+function desenhaEstado(){
+  const t = PL.cur, tocando = !A.paused;
+  document.body.classList.toggle('tem-player', !!t);
+  const titulo = t ? NOME_TIPO[t.tipo] : 'Toque em ▶ para começar';
+  const sub = t ? `Dia ${t.dia} · ${t.diaTit}` : 'Reprodução contínua de todos os dias';
+  G('plEtq').textContent = t ? (tocando ? 'Tocando agora' : 'Em pausa') : 'Pronto para ouvir';
+  G('plTit').textContent = titulo; G('plSub').textContent = sub;
+  G('miniT').textContent = titulo; G('miniS').textContent = sub;
+  const ver = G('plVer'); ver.hidden = !t; if (t) ver.href = '#dia-' + t.dia;
+  document.querySelectorAll('.pl-t').forEach(b => {
+    const on = !!t && +b.dataset.o === t.ord;
+    b.classList.toggle('on', on); b.setAttribute('aria-current', on ? 'true' : 'false');
+    b.querySelector('.pi').innerHTML = on && tocando ? ICO.pause : ICO.play;
+  });
+  G('plPrev').disabled = G('miniPrev').disabled = !t;
+  G('plNext').disabled = G('miniNext').disabled = !vizinho(1);
+  [G('plPlay'), G('miniPlay')].forEach(b => { b.innerHTML = tocando ? ICO.pause : ICO.play; b.setAttribute('aria-label', tocando ? 'Pausar' : 'Tocar'); });
+  G('plVel').textContent = String(PL.rate).replace('.', ',') + '×';
+  atualizaProgresso();
+}
+function desenhaLista(){
+  const box = G('plLista'), l = vis();
+  if (!PL.pronto){ box.innerHTML = '<p class="vazio">Carregando os áudios…</p>'; return; }
+  if (!l.length){ box.innerHTML = '<p class="vazio">Os áudios aparecerão aqui assim que forem publicados ☕</p>'; return; }
+  let h = '', dia = null;
+  for (const t of l){
+    if (t.dia !== dia){
+      if (dia !== null) h += '</div>';
+      dia = t.dia;
+      h += `<div class="pl-dia"><div class="pl-dia-cab"><span class="n">Dia ${t.dia}</span><b>${esc(t.diaTit)}</b><a href="#dia-${t.dia}">Ler o estudo →</a></div>`;
+    }
+    h += `<button type="button" class="pl-t" data-o="${t.ord}"><span class="pi">${ICO.play}</span><span class="nm"><b>${esc(NOME_TIPO[t.tipo])}</b><span class="tp ${t.tipo}">Dia ${t.dia} · ${t.tipo === 'pitada' ? 'Pitada' : 'Devocional'}</span></span><span class="du">${t.dur ? mm(t.dur) : ''}</span></button>`;
+  }
+  box.innerHTML = h + '</div>';
+}
+function desenhaInfo(){
+  const l = vis(), conh = l.filter(t => t.dur), soma = conh.reduce((s, t) => s + t.dur, 0);
+  let txt = '';
+  if (PL.pronto && l.length){
+    const d = conh.length === l.length ? fmtH(soma) : conh.length ? '≈ ' + fmtH(soma) + ' (calculando…)' : 'calculando duração…';
+    txt = `${l.length} ${l.length === 1 ? 'faixa' : 'faixas'} · ${d}`;
+  }
+  G('plInfo').textContent = txt;
+  document.querySelectorAll('.pl-abas button').forEach(b => {
+    const tp = MODOS[b.dataset.m];
+    b.querySelector('i').textContent = PL.todas.filter(t => !tp || t.tipo === tp).length;
+    b.classList.toggle('at', b.dataset.m === PL.modo); b.setAttribute('aria-pressed', b.dataset.m === PL.modo);
+  });
+}
+function atualizaDurs(){
+  document.querySelectorAll('.pl-t').forEach(b => { const t = PL.todas.find(x => x.ord === +b.dataset.o); if (t) b.querySelector('.du').textContent = t.dur ? mm(t.dur) : ''; });
+  desenhaInfo();
+}
+function desenhaTudo(){ desenhaLista(); desenhaInfo(); desenhaEstado(); }
+// Descobre a duração de cada faixa (só metadados, 3 por vez) quando a Playlist é aberta.
+function carregaDurs(){
+  if (PL.durIniciado || !PL.pronto) return; PL.durIniciado = true;
+  const fila = PL.todas.filter(t => !t.dur); let ativos = 0;
+  const prox = () => {
+    while (ativos < 3 && fila.length){
+      const t = fila.shift(); ativos++;
+      const x = new Audio(); x.preload = 'metadata';
+      const fim = () => { x.onloadedmetadata = x.onerror = null; ativos--; x.removeAttribute('src'); atualizaDurs(); prox(); };
+      x.onloadedmetadata = () => { if (isFinite(x.duration)) t.dur = x.duration; fim(); };
+      x.onerror = fim;
+      x.src = BASE + t.arquivo;
+    }
+  };
+  prox();
+}
+function atualizaMedia(){
+  if (!('mediaSession' in navigator) || !PL.cur || typeof MediaMetadata === 'undefined') return;
+  navigator.mediaSession.metadata = new MediaMetadata({title: NOME_TIPO[PL.cur.tipo], artist: `Dia ${PL.cur.dia} · ${PL.cur.diaTit}`, album: 'Café com Cristo', artwork: [{src: new URL('capa-livro.png', location.href).href, type: 'image/png'}]});
+}
+function ligaSeek(el){
+  el.addEventListener('pointerdown', () => PL.arrasta = el);
+  ['pointerup', 'pointercancel', 'change', 'blur'].forEach(ev => el.addEventListener(ev, () => { if (PL.arrasta === el) PL.arrasta = null; }));
+  el.addEventListener('input', () => {
+    const d = A.duration; el.style.setProperty('--p', el.value / 10 + '%');
+    if (PL.cur && isFinite(d)){ A.currentTime = el.value / 1000 * d; if (PL.restaurar != null) PL.restaurar = null; }
+  });
+}
+ligaSeek(G('plSeek')); ligaSeek(G('miniSeek'));
+[G('plPlay'), G('miniPlay')].forEach(b => b.onclick = alternar);
+[G('plPrev'), G('miniPrev')].forEach(b => b.onclick = anterior);
+[G('plNext'), G('miniNext')].forEach(b => b.onclick = proxima);
+[G('plPrev'), G('miniPrev')].forEach(b => b.innerHTML = ICO.prev);
+[G('plNext'), G('miniNext')].forEach(b => b.innerHTML = ICO.next);
+[G('plPlay'), G('miniPlay')].forEach(b => b.innerHTML = ICO.play);
+G('plVel').onclick = () => { PL.rate = VELS[(VELS.indexOf(PL.rate) + 1) % VELS.length]; A.defaultPlaybackRate = A.playbackRate = PL.rate; salvar(true); desenhaEstado(); };
+document.querySelectorAll('.pl-abas button').forEach(b => b.onclick = () => { PL.modo = b.dataset.m; salvar(true); desenhaTudo(); });
+G('plLista').onclick = ev => {
+  const b = ev.target.closest('.pl-t'); if (!b) return;
+  const t = PL.todas.find(x => x.ord === +b.dataset.o); if (!t) return;
+  if (PL.cur === t && !A.paused){ PL.quer = false; A.pause(); } else tocar(t);
+};
+if ('mediaSession' in navigator){
+  const ms = navigator.mediaSession;
+  [['play', alternar], ['pause', () => { PL.quer = false; A.pause(); }], ['previoustrack', anterior], ['nexttrack', proxima]].forEach(([k, f]) => { try { ms.setActionHandler(k, f); } catch {} });
+}
+// Mostra o mini-player também na tela da Playlist quando o player grande sai da vista.
+if ('IntersectionObserver' in window) new IntersectionObserver(es => document.body.classList.toggle('pl-fora', !es[0].isIntersecting), {rootMargin: '-60px 0px 0px 0px'}).observe(G('plPlayer'));
+desenhaTudo();
+
+const VISTAS = ['inicio','sobre','estudo','playlist']; let primeira = true;
 function setVista(v){
   document.body.dataset.view = v;
+  if (v === 'playlist') carregaDurs();
   document.querySelectorAll('.topbar a[data-v]').forEach(a => a.classList.toggle('at', a.dataset.v === v));
   scrollTo(0, 0);
 }
