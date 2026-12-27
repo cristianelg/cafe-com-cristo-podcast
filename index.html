@@ -314,8 +314,6 @@ const TOTAL = 40;
 // Em outros endereços (ex.: Netlify) o conteúdo diário é lido do repositório publicado no GitHub Pages.
 const BASE = /(github\.io|localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : 'https://cristianelg.github.io/cafe-com-cristo-podcast/';
 let D = {estudos: []}, atual = 0;
-const lidos = new Set(JSON.parse(localStorage.getItem('lidos') || '[]'));
-const salvar = () => localStorage.setItem('lidos', JSON.stringify([...lidos]));
 const esc = t => String(t ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const data = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('pt-BR', {weekday:'long', day:'numeric', month:'long'}) : '';
 const paras = a => (a || []).map(p => `<p>${esc(p)}</p>`).join('');
@@ -371,8 +369,8 @@ function render(){
   let b = '';
   for (let n = 1; n <= TOTAL; n++){
     const i = E.findIndex(x => +x.dia === n);
-    const cls = i < 0 ? 'futuro' : (i === atual ? 'atual' : (lidos.has(n) ? 'lido' : ''));
-    b += `<button class="dia-b ${cls}" data-i="${i}" ${i<0?'disabled':''}>${i>=0 && lidos.has(n) && i!==atual ? '✓' : n}</button>`;
+    const cls = i < 0 ? 'futuro' : (i === atual ? 'atual' : '');
+    b += `<button class="dia-b ${cls}" data-i="${i}" ${i<0?'disabled':''}>${n}</button>`;
   }
   $('#dias').innerHTML = b;
   document.querySelectorAll('.dia-b:not([disabled])').forEach(x => x.onclick = () => ir(+x.dataset.i));
@@ -433,7 +431,6 @@ function render(){
     </section>
 
     <div class="acoes">
-      <button class="btn ${lidos.has(+e.dia)?'feito':''}" id="lido">${lidos.has(+e.dia) ? '✓ Estudo concluído' : 'Marcar como lido'}</button>
       <a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('☕ Café com Cristo — Dia ' + e.dia + ': ' + e.titulo + '\n' + linkDoDia(e))}">Compartilhar este dia no WhatsApp</a>
       <button class="btn sec" id="copiar">Copiar link deste dia</button>
     </div>
@@ -442,7 +439,6 @@ function render(){
       <button id="prox" ${atual===E.length-1?'disabled':''}>Próximo dia →</button>
     </div>`;
 
-  $('#lido').onclick = () => { const n = +e.dia; lidos.has(n) ? lidos.delete(n) : lidos.add(n); salvar(); render(); };
   $('#copiar').onclick = async ev => {
     const b = ev.currentTarget, u = linkDoDia(e);
     try { await navigator.clipboard.writeText(u); } catch { const t = document.createElement('textarea'); t.value = u; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
