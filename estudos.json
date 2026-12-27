@@ -51,8 +51,15 @@
         "leitura_complementar": ["1 Tessalonicenses 5:16-18", "Salmos 103:1-5", "Salmos 100 (capítulo completo)", "Tiago 1:16-18", "Efésios 5:19-20"],
         "perguntas": [
           "Minha gratidão está fundamentada em quem Deus é ou apenas naquilo que Ele me proporciona?",
-          "Tenho cultivado um coração agradecido mesmo nos momentos difíceis?"
-        ]
+          "Tenho cultivado um coração agradecido mesmo nos momentos difíceis?",
+          "Quais bênçãos de Deus tenho deixado de reconhecer em minha rotina?",
+          "O que mais chamou minha atenção na leitura de hoje?",
+          "O que preciso mudar em minhas atitudes para desenvolver uma vida de gratidão?"
+        ],
+        "desafio": {
+          "titulo": "Identifique cinco motivos pelos quais você é grata a Deus",
+          "itens": ["Uma bênção espiritual.", "Uma bênção em sua vida cotidiana.", "Uma pessoa especial.", "Um livramento ou cuidado recebido.", "Uma experiência difícil na qual reconheceu o cuidado de Deus."]
+        }
       },
       "reflexao": "Tenho condicionado minha gratidão às respostas das minhas orações ou consigo agradecer a Deus enquanto ainda aguardo essas respostas?",
       "audio": ""
