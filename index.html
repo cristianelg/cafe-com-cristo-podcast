@@ -161,6 +161,8 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .capa picture{display:block}
 .capa img{max-height:72vh!important;object-position:center top!important}
 .livro-card{float:right;width:96px;border-radius:4px 8px 8px 4px;box-shadow:-4px 6px 0 -2px #e9d3c4,0 12px 24px rgba(120,80,50,.25);margin:0 0 10px 16px}
+.banner-dia{display:block;margin-top:26px}
+.banner-dia img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:24px;box-shadow:0 10px 30px rgba(120,80,40,.18)}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -279,6 +281,8 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 <script>
 const $ = s => document.querySelector(s);
 const TOTAL = 40;
+// Em outros endereços (ex.: Netlify) o conteúdo diário é lido do repositório publicado no GitHub Pages.
+const BASE = /(github\.io|localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : 'https://cristianelg.github.io/cafe-com-cristo-podcast/';
 let D = {estudos: []}, atual = 0;
 const lidos = new Set(JSON.parse(localStorage.getItem('lidos') || '[]'));
 const salvar = () => localStorage.setItem('lidos', JSON.stringify([...lidos]));
@@ -300,7 +304,7 @@ function listaAudios(e){
   ];
 }
 
-fetch('estudos.json?v=' + Date.now()).then(r => r.json()).then(j => {
+fetch(BASE + 'estudos.json?v=' + Date.now()).then(r => r.json()).then(j => {
   D = j;
   const i = D.estudos.map(e => e.data <= hojeISO()).lastIndexOf(true);
   atual = i >= 0 ? i : 0;
@@ -331,6 +335,7 @@ function render(){
   const perg = (L.perguntas || []).map(p => `<li>${esc(p)}</li>`).join('');
 
   $('#estudo').innerHTML = `
+    <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
     <div class="dia-cab">
       <div class="eyebrow">Dia ${esc(e.dia)} de ${TOTAL}${L.titulo ? ' · ' + esc(L.titulo) : ''}</div>
       <h2 class="titulo">${esc(e.titulo)}</h2>
@@ -349,6 +354,7 @@ function render(){
     <section id="leitura" class="grupo">
       <div class="rot">Leitura do dia</div>
       <h3>${esc(L.titulo || 'Leitura')}</h3>
+      ${L.pdf ? `<p style="margin:0 0 6px"><a class="btn sec" target="_blank" rel="noopener" href="${esc(BASE + L.pdf)}">Baixar a leitura do dia (PDF)</a></p>` : ''}
       ${L.resumo ? `<div class="bloco"><h4>Resumo da leitura</h4><div class="c">${paras(L.resumo)}</div></div>` : ''}
       ${vApoio ? `<div class="bloco"><h4>Versículos de apoio</h4><div class="c lista-v">${vApoio}</div></div>` : ''}
       ${apoio}
@@ -393,12 +399,12 @@ async function montarAudios(e){
   const todos = [];
   for (const f of listaAudios(e)){
     let ok = false;
-    try { const r = await fetch(f.arquivo, {method:'HEAD'}); ok = r.ok; } catch(_){}
+    try { const r = await fetch(BASE + f.arquivo, {method:'HEAD'}); ok = r.ok; } catch(_){}
     if (!ok) continue;
     const el = document.createElement('div'); el.className = 'faixa-a';
     el.innerHTML = `<button class="play" aria-label="Tocar">▶</button>
       <div class="tx"><b>${esc(f.titulo)}</b><span class="t">0:00</span><div class="prog"><i></i></div></div>
-      <button class="vel">1×</button><audio preload="none" src="${esc(f.arquivo)}"></audio>`;
+      <button class="vel">1×</button><audio preload="none" src="${esc(BASE + f.arquivo)}"></audio>`;
     box.appendChild(el); todos.push(el);
     const a = el.querySelector('audio'), p = el.querySelector('.play'), bar = el.querySelector('.prog i'), t = el.querySelector('.t');
     p.onclick = () => { todos.forEach(o => { const x = o.querySelector('audio'); if (x !== a) x.pause(); }); a.paused ? a.play() : a.pause(); };
