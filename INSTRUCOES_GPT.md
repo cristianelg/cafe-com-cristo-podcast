@@ -1,8 +1,25 @@
 # Como publicar um dia novo no site Café com Cristo
 
 O site lê tudo deste repositório (branch `main`). Não existe outro passo: o que for gravado aqui aparece no site
-(https://cristianelg.github.io/cafe-com-cristo-podcast/ e no endereço do Netlify) em cerca de 1 a 2 minutos.
+(https://grupocafecomcristo.netlify.app e https://cristianelg.github.io/cafe-com-cristo-podcast/) em cerca de 1 a 2 minutos.
 
+## Como o site funciona (importante para os links)
+Endereço principal: **https://grupocafecomcristo.netlify.app** (reserva: https://cristianelg.github.io/cafe-com-cristo-podcast/).
+O site tem três telas, e uma barra fixa no topo leva de uma para outra (Início, Sobre o grupo, Estudo e o botão do WhatsApp):
+1. **Início**: três botões lado a lado, *Sobre o grupo*, *Começar o estudo* e *Grupo no WhatsApp*.
+2. **Sobre o grupo**: propósito, orientações, o que compartilhar e evitar, princípios e o livro em estudo (o cartão do livro abre o estudo).
+3. **Estudo**: um dia de cada vez, com áudios, leitura, estudo bíblico, oração e perguntas.
+
+### Link de cada dia
+Cada dia tem o seu próprio link, que abre **direto no estudo daquele dia**, sem passar pela tela inicial:
+
+`https://grupocafecomcristo.netlify.app/#dia-N`   (N = número do dia, sem zero à esquerda)
+
+Exemplos: dia 1 → `https://grupocafecomcristo.netlify.app/#dia-1`; dia 12 → `https://grupocafecomcristo.netlify.app/#dia-12`.
+- **Ao enviar o estudo do dia para a Cristiane, sempre incluir o link daquele dia** (não o endereço geral do site).
+- O link só funciona depois que o dia estiver publicado em `estudos.json`. Por isso, mande o link **depois** de conferir que o dia está no ar.
+- Não é preciso criar nada para o link existir: basta o dia estar em `estudos.json` com o campo `"dia": N`.
+- O endereço sem `#dia-N` abre a tela inicial.
 ## Regras
 - Só publicar um dia depois da aprovação da Cristiane para aquela versão.
 - **Nunca alterar** `index.html`, `capa-*.webp`, `capa-livro.png`.
@@ -70,4 +87,5 @@ Depois de aprovados, precisam ser copiados para `audios/` com os nomes acima.
 2. Cristiane aprova texto e áudio.
 3. Copiar os MP3 aprovados para `audios/`.
 4. Acrescentar o dia em `estudos.json` (se o PDF existir, enviá-lo antes e preencher `leitura.pdf`).
-5. Conferir no site se o dia apareceu com os dois players.
+5. Conferir no site se o dia apareceu com os dois players e a oração.
+6. Enviar à Cristiane o estudo do dia com o **link do dia** (`https://grupocafecomcristo.netlify.app/#dia-N`).
