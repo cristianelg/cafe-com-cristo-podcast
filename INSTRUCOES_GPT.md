@@ -1,4 +1,4 @@
-# Como publicar um dia novo no site Café com Cristo
+﻿# Como publicar um dia novo no site Café com Cristo
 
 O site lê tudo deste repositório (branch `main`). Não existe outro passo: o que for gravado aqui aparece no site
 (https://grupocafecomcristo.netlify.app e https://cristianelg.github.io/cafe-com-cristo-podcast/) em cerca de 1 a 2 minutos.
@@ -79,6 +79,11 @@ Se o arquivo não existir, a página mostra "O áudio deste dia ainda está send
 Os MP3 são gerados pelo fluxo **Gerar podcasts Café com Cristo** (Actions → Run workflow → informar o dia).
 Depois de aprovados, precisam ser copiados para `audios/` com os nomes acima.
 
+## 3.1 Playlist (automática, nada a fazer)
+O site tem a aba **Playlist** (https://grupocafecomcristo.netlify.app/#playlist) e o botão "Ouvir todos os áudios" na página inicial. Ela é montada sozinha a partir do `estudos.json` e da pasta `audios/`: todo dia publicado entra nas três listas (completa, devocionais, pitadas) assim que os MP3 existirem. Para isso funcionar:
+- Use exatamente os nomes `audios/Cafe_com_Cristo_Dia_NN_devocional.mp3` e `audios/Cafe_com_Cristo_Dia_NN_pitada.mp3`.
+- Publique o MP3 **antes** de avisar que o dia está pronto. Arquivo que não existe é simplesmente ignorado.
+- Não crie áudios extras, não junte áudios e não copie os MP3 para outras pastas.
 ## 4. PDF da leitura (opcional): pasta `leitura/`
 `leitura/Cafe_com_Cristo_Dia_NN.pdf`, e então preencher `leitura.pdf` no `estudos.json`.
 
