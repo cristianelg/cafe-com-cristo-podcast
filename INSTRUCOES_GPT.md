@@ -22,7 +22,7 @@ Exemplos: dia 1 → `https://grupocafecomcristo.netlify.app/#dia-1`; dia 12 → 
 - O endereço sem `#dia-N` abre a tela inicial.
 ## Regras
 - Só publicar um dia depois da aprovação da Cristiane para aquela versão.
-- **Nunca alterar** `index.html`, `capa-*.webp`, `capa-livro.png`.
+- **Nunca alterar** `index.html`, `capa-*.webp`, `capa-livro.png` nem a arte de dias já publicados (salvo pedido da Cristiane).
 - Nunca apagar dias anteriores de `estudos.json`: apenas **acrescentar** o dia novo no final da lista `estudos`.
 - Não publicar o texto do livro (cópia de trechos ou do PDF da autora). Só resumos e estudos próprios.
 - O JSON precisa ser válido (aspas duplas, vírgulas, sem comentários). Se falhar, o site mostra erro para todos.
@@ -82,10 +82,33 @@ Depois de aprovados, precisam ser copiados para `audios/` com os nomes acima.
 ## 4. PDF da leitura (opcional): pasta `leitura/`
 `leitura/Cafe_com_Cristo_Dia_NN.pdf`, e então preencher `leitura.pdf` no `estudos.json`.
 
+## 5. Arte do dia (imagem): pasta `imagens/`
+Cada dia tem **uma imagem própria**, gerada pelo GPT, que o site mostra dentro do estudo, no canto inferior da seção "Uma pitada de estudo bíblico", com o texto em volta. **Não existe mais banner fixo no estudo**: a única imagem do dia é esta.
+
+**Onde salvar** (no repositório, branch `main`):
+
+`imagens/Cafe_com_Cristo_Dia_NN.webp`   (NN com dois dígitos)
+
+Exemplos: `imagens/Cafe_com_Cristo_Dia_02.webp`, `imagens/Cafe_com_Cristo_Dia_15.webp`.
+- Aceitos também, com o mesmo nome: `.jpg`, `.jpeg` ou `.png`. Preferir `.webp` (menor e mais rápido no celular).
+- Se a imagem do dia não existir, simplesmente não aparece nada. Nada quebra.
+- Tamanho recomendado: quadrada ou levemente vertical (cerca de 1200 × 1300 px), até 400 KB.
+- A imagem já aparece sozinha: **não é preciso** alterar o `estudos.json` (só use o campo opcional `"imagem": "imagens/outro_nome.webp"` se o nome for diferente do padrão).
+
+**Como gerar** (mesmo padrão da arte do dia 1, que está em `imagens/Cafe_com_Cristo_Dia_01.webp`):
+- Estilo delicado e acolhedor: tons de creme, rosa e bordô, luz suave, xícara de café, flores e a Bíblia aberta.
+- Sempre com a **capa do livro Gratidão** (Mary K. Mohler) à esquerda.
+- Topo à direita: marca "Café com Cristo" + faixa "Grupo de Estudo" + "40 Dias de Gratidão com Cristo".
+- Quadro "DIA NN/40" com "Tema de Hoje:" e o **tema do dia** em destaque.
+- Rodapé em faixa bordô com o **versículo do dia** e a referência (a mesma de `estudos.json`).
+- Todo texto da imagem em português, sem erros de ortografia; conferir antes de salvar.
+- Não usar rostos de pessoas reais.
+
+**Ordem**: gerar a arte junto com o estudo, mostrar à Cristiane **na aprovação do dia**, e só depois de aprovada gravar em `imagens/` (como o resto do conteúdo).
 ## Ordem recomendada para cada dia
 1. Gravar `roteiros/dia_NN.json` → o fluxo gera os dois MP3 (artefato privado de revisão).
 2. Cristiane aprova texto e áudio.
-3. Copiar os MP3 aprovados para `audios/`.
+3. Copiar os MP3 aprovados para `audios/` e a arte aprovada para `imagens/`.
 4. Acrescentar o dia em `estudos.json` (se o PDF existir, enviá-lo antes e preencher `leitura.pdf`).
 5. Conferir no site se o dia apareceu com os dois players e a oração.
 6. Enviar à Cristiane o estudo do dia com o **link do dia** (`https://grupocafecomcristo.netlify.app/#dia-N`).
