@@ -1,0 +1,2 @@
+edge-tts==7.4.3
+# Opcional para voz local: pip install piper-tts

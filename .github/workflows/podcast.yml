@@ -1,0 +1,38 @@
+name: Gerar podcasts Café com Cristo
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/podcast.yml']
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: 'Dia de 1 a 40'
+        required: true
+        type: number
+  # Para ativar a execução diária, após inserir os roteiros e testar:
+  # schedule:
+  #   - cron: '0 10 * * *' # 07h00 em Brasília
+permissions:
+  contents: read
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: command -v ffmpeg && command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: pip install -r requirements.txt
+      - name: Gerar MP3
+        env:
+          DIA: ${{ inputs.dia }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then python gerar.py --dia 1; elif [ -n "$DIA" ]; then python gerar.py --dia "$DIA"; else python gerar.py; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cafe-com-cristo-mp3
+          path: saida/*.mp3
+          if-no-files-found: error
+          retention-days: 7

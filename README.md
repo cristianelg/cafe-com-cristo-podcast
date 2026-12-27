@@ -24,7 +24,7 @@ A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz E
 Arquivos de saída ficam em saida/. O programa não sobrescreve áudios existentes.
 ## Automatizar
 Inclua um JSON em roteiros/dia_02.json etc. seguindo o exemplo do dia 1. O conteúdo é preparado e revisado separadamente, sem precisar de API do ChatGPT. Só o dia 1 está incluído.
-Crie um repositório privado no GitHub, envie o projeto (inclusive .github), abra Actions e execute manualmente. Valide a voz e os dois arquivos antes de habilitar agendamento (descomente schedule). O dia é determinado pelo calendário de São Paulo; início 27/12/2026. Final 04/02/2027. O agendamento é exemplo de 07h00, modificável; GitHub Actions pode atrasar e tem franquias/termos aplicáveis. Após executar, baixe os MP3 nos Artifacts; não há envio automático ao WhatsApp ou Drive. Se faltar roteiro, o processo para explicitamente. O repositório e cron não foram ativados.
+No repositório privado, abra Actions e execute manualmente. O primeiro envio do workflow aciona um teste do dia 1. Valide a voz e os dois arquivos antes de habilitar agendamento (descomente schedule). O dia é determinado pelo calendário de São Paulo; início 27/12/2026. Final 04/02/2027. O agendamento é exemplo de 07h00, modificável; GitHub Actions pode atrasar e tem franquias/termos aplicáveis. Após executar, baixe os MP3 nos Artifacts; não há envio automático ao WhatsApp ou Drive. Se faltar roteiro, o processo para explicitamente. O agendamento diário está desativado até validar a narração e preparar os roteiros restantes.
 
 ## Validação desta versão
 - Instalação de Edge TTS e Piper concluída neste ambiente.
