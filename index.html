@@ -118,6 +118,22 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .abertura h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,7vw,46px);line-height:1.1}
 .abertura p{color:var(--suave);max-width:340px}
 .abertura button{border:0;background:#c98f86;color:#fff;border-radius:99px;padding:15px 34px;font:500 16px var(--sans);cursor:pointer}
+.sobre{padding:56px 0 24px}
+.sobre .rot{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.sobre h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,7vw,56px);line-height:1.05;margin:10px 0 14px}
+.sobre .obj{max-width:640px;font-size:1.06em}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;text-decoration:none;background:#25a66a;color:#fff;border-radius:99px;padding:15px 30px;font:500 16px var(--sans)}
+.cta.peq{margin:0;padding:12px 24px;font-size:15px}
+.cards{display:grid;gap:18px;margin-top:38px}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.cartao{border:1px solid var(--linha);border-radius:26px;padding:28px 26px;background:radial-gradient(circle at 95% 8%,#e1ebdc 0,transparent 45%),radial-gradient(circle at 4% 100%,#f6dcd6 0,transparent 50%),#fdf7ee}
+.cartao h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:12px}
+.cartao ul{list-style:none}
+.cartao li{padding:7px 0 7px 26px;position:relative}
+.cartao li::before{content:'';position:absolute;left:2px;top:17px;width:9px;height:9px;border-radius:50%;background:#c98f86}
+.cartao dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.cartao dt{color:var(--suave)}.cartao dd{font-weight:500}
+.cartao .nota{margin-top:14px;font-size:.92em;color:var(--suave)}
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -129,6 +145,7 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
   <h1>40 dias de Gratidão</h1>
   <p>Estudando juntas o livro <b>Gratidão</b>, de Mary K. Mohler.</p>
   <button id="entrar">Começar o estudo de hoje</button>
+  <a class="cta peq" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Entrar no grupo do WhatsApp</a>
 </div>
 
 <header class="capa">
@@ -151,6 +168,36 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
     <p id="livro">Uma jornada de fé e comunhão</p>
   </div>
 </header>
+
+<section class="pag sobre" id="grupo">
+  <div class="rot">Grupo de leitura no WhatsApp</div>
+  <h2>Café com Cristo</h2>
+  <p class="obj"><b>Objetivo:</b> um pequeno grupo de comunhão, amizade e crescimento espiritual, dedicado à leitura de livros cristãos, ao estudo da Palavra de Deus e ao compartilhamento de experiências e aprendizados. Teremos encontros presenciais mensais para tomar um café, conversar e refletir sobre nossas leituras. Uma iniciativa independente, sem vínculo com igrejas ou ministérios.</p>
+  <a class="cta" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Participar do grupo no WhatsApp</a>
+  <div class="cards">
+    <div class="cartao">
+      <h3>Estudo em andamento</h3>
+      <dl>
+        <dt>Livro</dt><dd>Gratidão — Um estudo para mulheres de todas as idades</dd>
+        <dt>Autora</dt><dd>Mary K. Mohler</dd>
+        <dt>Jornada</dt><dd>40 dias de gratidão com Cristo</dd>
+        <dt>Período</dt><dd>27/12/2026 a 04/02/2027</dd>
+        <dt>Hoje</dt><dd id="hojeDia">—</dd>
+      </dl>
+      <p class="nota">Todo dia: leitura, estudo bíblico, áudio e perguntas para meditar.</p>
+    </div>
+    <div class="cartao">
+      <h3>Regras do grupo</h3>
+      <ul>
+        <li>A participação é livre: não é só para mulheres, é para quem quiser.</li>
+        <li>As mensagens têm foco no estudo do dia.</li>
+        <li>Evitar links, imagens e vídeos.</li>
+        <li>Compartilhar comentários e experiências sobre o tema estudado.</li>
+        <li>O estudo do dia fica sempre fixado no grupo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <div class="faixa"><div class="dias" id="dias"></div></div>
 <div class="pag" id="estudo"></div>
@@ -193,6 +240,7 @@ function render(){
   const E = D.estudos;
   if (!E.length){ $('#estudo').innerHTML = '<p class="vazio">Os estudos aparecerão aqui em breve ☕</p>'; return; }
   const e = E[atual], L = e.leitura || {};
+  $("#hojeDia").textContent = `Dia ${e.dia} de ${TOTAL} — ${e.titulo}`;
 
   let b = '';
   for (let n = 1; n <= TOTAL; n++){
@@ -216,7 +264,7 @@ function render(){
       <div class="eyebrow">Dia ${esc(e.dia)} de ${TOTAL}${L.titulo ? ' · ' + esc(L.titulo) : ''}</div>
       <h2 class="titulo">${esc(e.titulo)}</h2>
       <div class="data">${data(e.data)}</div>
-      <nav class="menu"><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a><a href="#perguntas">Perguntas</a></nav>
+      <nav class="menu"><a href="#grupo">O grupo</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a><a href="#perguntas">Perguntas</a></nav>
     </div>
 
     <section id="audio" class="audios">
