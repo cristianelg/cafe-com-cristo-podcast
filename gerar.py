@@ -82,7 +82,7 @@ def narrate_sections(content, path, args):
             raw = tmp / f"voz-{i:03d}.{ 'mp3' if args.engine == 'edge' else 'wav' }"
             narrate(block["texto"], raw, args)
             pcm = tmp / f"bloco-{i:03d}.wav"
-            tempo = "atempo=0.90," if args.engine == "piper" else ""
+            tempo = "atempo=1.15," if args.engine == "piper" else ""
             run("ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
                 f"{tempo}aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={block['pausa']}",
                 "-c:a", "pcm_s16le", pcm)
@@ -137,7 +137,7 @@ def main():
     parser.add_argument("--inicio", default="2026-12-27")
     parser.add_argument("--engine", choices=["edge", "piper"], default="edge")
     parser.add_argument("--voice", default="pt-BR-FranciscaNeural")
-    parser.add_argument("--rate", default="-18%")
+    parser.add_argument("--rate", default="+7%")
     parser.add_argument("--model", help="Arquivo .onnx Piper para execução local.")
     parser.add_argument("--music", type=Path, default=ROOT/"assets"/"trilha_original.mp3")
     parser.add_argument("--gain", type=float, default=.07)
