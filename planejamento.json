@@ -2,7 +2,7 @@
   "projeto": "Café com Cristo — 40 Dias de Gratidão",
   "livro": "Gratidão — Um estudo para mulheres de todas as idades",
   "autora": "Mary K. Mohler",
-  "versao": "1.0",
+  "versao": "2.0",
   "inicio": "2026-12-27",
   "fim": "2027-02-04",
   "fuso_horario": "America/Sao_Paulo",
@@ -10,10 +10,14 @@
   "regras": [
     "Consultar este arquivo na branch main antes de preparar qualquer dia. É a referência oficial para capítulo, páginas, tema, mensagem, estudo, questões e desafio. Não calcular páginas por fórmula.",
     "As direções são planejamento editorial, não transcrição nem material final; ler as páginas privadas correspondentes antes de escrever; confirmar o assunto, referências bíblicas e coerência. Se houver divergência, não improvisar outra faixa: registrar pendência e revisar o planejamento.",
-    "Cada dia deve conter leitura indicada, resumo autoral, mensagem devocional, versículo-base com texto verificado e tradução de domínio público, estudo bíblico com contexto e explicação, textos de apoio, cinco questões de reflexão, desafio prático e oração. A oração final é igual no site, mensagem e áudio. Produzir as duas faixas do site e o único áudio completo do WhatsApp conforme as instruções operacionais vigentes; voz feminina acolhedora, didática e pausada.",
+    "Cada dia deve conter leitura indicada, resumo autoral, mensagem devocional, versículo-base com texto ARC verificado na edição identificada e autorizada, estudo bíblico com contexto e explicação, textos de apoio, cinco questões de reflexão, desafio prático e oração. A oração final é igual no site, mensagem e áudio. Produzir as duas faixas do site e o único áudio completo do WhatsApp conforme as instruções operacionais vigentes; voz feminina acolhedora, didática e pausada.",
     "As questões são orientadoras e podem ser adaptadas à leitura do dia sem perder os cinco questionamentos. Os dois primeiros dias já publicados permanecem intactos.",
     "Não publicar conteúdo literal do livro nem gerar PDFs de leitura em substituição a arquivos específicos enviados por Cristiane; quando disponível e autorizado para publicação, usar somente o PDF específico fornecido e conferir o caminho antes de atualizar estudos.json.",
-    "Omitir páginas vazias e deixar notas bibliográficas opcionais. Leitura principal de 14 a 130, agradecimentos p. 133 opcionais. Não incluir capa, sumário ou páginas legais na carga obrigatória."
+    "Omitir páginas vazias e deixar notas bibliográficas opcionais. Leitura principal de 14 a 130, agradecimentos p. 133 opcionais. Não incluir capa, sumário ou páginas legais na carga obrigatória.",
+    "Cada estudo tem uma contribuição pedagógica própria (objetivo, foco, exemplo, desafio e cinco perguntas específicas). Antes de produzir, compare com TODOS os estudos já publicados e com a sequência planejada para evitar repetir explicações, histórias, exemplos, perguntas, desafios ou orações. Quando a leitura retoma uma verdade, explicite o novo ângulo e limite a recapitulação ao necessário.",
+    "Os dias de reflexão do livro são laboratórios de aplicação com uma passagem bíblica distinta, não a repetição de mensagens anteriores. Manter as páginas correspondentes e usar as perguntas autorais como inspiração, não transcrição.",
+    "Fundamentar as afirmações doutrinárias na Bíblia evangélica em Almeida Revista e Corrigida (ARC), de João Ferreira de Almeida. Distinguir texto bíblico, contexto histórico verificável, interpretação e aplicação; não extrair versículos do contexto, impor uma tradição denominacional controversa como consenso, prometer prosperidade ou cura, culpabilizar sofrimento, nem reduzir fé a autoajuda. Conferir cada citação na edição ARC identificada e autorizada; usar referências sem inventar texto quando a verificação não for possível e informar a pendência.",
+    "Antes de publicar, verificar novidade pedagógica, fidelidade ao sentido bíblico e às páginas, cinco perguntas únicas e coerência das versões do site, mensagem, oração e áudio. A referência ao livro deve distinguir resumo da leitura de ensino bíblico; não atribuir à autora extrapolações editoriais."
   ],
   "dias": [
     {
@@ -82,20 +86,23 @@
           22
         ]
       },
-      "tema": "Uma nova vida em Cristo",
-      "versiculo_base": "Efésios 2:4–5",
-      "mensagem_devocional": "A misericórdia recebida muda nossa maneira de viver.",
-      "estudo_biblico": "Explicar a passagem da morte espiritual para a vida em Cristo.",
+      "tema": "Graça que gera generosidade",
+      "versiculo_base": "2 Coríntios 9:11–12",
+      "mensagem_devocional": "A graça não encerra a caminhada no benefício pessoal: move-nos a repartir.",
+      "estudo_biblico": "Interpretar o contexto da oferta aos santos e o vínculo entre generosidade e ações de graças; não usar o texto como promessa de prosperidade.",
       "questoes_reflexao": [
-        "Como a graça muda minhas escolhas?",
-        "O que significa receber vida com Cristo?",
-        "Que hábito precisa refletir essa nova vida?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que diferencia generosidade cristã de tentativa de comprar o favor divino?",
+        "Como a oferta de 2 Coríntios 9 produz ações de graças?",
+        "Que recurso posso compartilhar sem esperar recompensa?",
+        "Quando a gratidão se transforma em disponibilidade para o próximo?",
+        "Como repartir mesmo quando meus recursos são limitados?"
       ],
-      "desafio_pratico": "Memorizar uma verdade do texto e aplicá-la hoje.",
-      "oracao_direcao": "Agradecer pela misericórdia e pedir transformação.",
-      "situacao": "planejado"
+      "desafio_pratico": "Oferecer uma ajuda concreta e discreta.",
+      "oracao_direcao": "Pedir disposição para servir como resposta à graça.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir a graça recebida da resposta concreta de generosidade.",
+      "exemplo_pratico": "Uma pessoa recebe ajuda na dificuldade e depois oferece tempo a alguém.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 4,
@@ -109,20 +116,23 @@
           25
         ]
       },
-      "tema": "Gratidão que se torna atitude",
-      "versiculo_base": "Colossenses 3:15–17",
-      "mensagem_devocional": "A gratidão se expressa na vida cotidiana.",
-      "estudo_biblico": "Relacionar gratidão, Palavra e ações no nome de Jesus.",
+      "tema": "Pertencemos ao Bom Pastor",
+      "versiculo_base": "Salmos 100:3–4",
+      "mensagem_devocional": "Somos criaturas e povo do Senhor; essa identidade orienta a gratidão e a obediência.",
+      "estudo_biblico": "Estudar o Salmo 100 em seu caráter de chamado coletivo ao louvor; relacionar a imagem pastoral com João 10:27–28.",
       "questoes_reflexao": [
-        "Minha gratidão aparece em minhas palavras?",
-        "Como trato quem me cerca?",
-        "Que atitude pode honrar a Deus hoje?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que significa pertencer ao Senhor segundo o Salmo 100?",
+        "Por que reconhecer Deus como Criador muda a maneira de adorá-lo?",
+        "Como a imagem do pastor comunica cuidado e direção?",
+        "De quem tenho buscado validação acima da identidade em Cristo?",
+        "Como posso participar do louvor comunitário com sinceridade?"
       ],
-      "desafio_pratico": "Realizar uma ação de serviço sem expectativa de retorno.",
-      "oracao_direcao": "Pedir um coração verdadeiramente agradecido.",
-      "situacao": "planejado"
+      "desafio_pratico": "Ler o Salmo 100 em voz alta e orar a partir da identidade nele descrita.",
+      "oracao_direcao": "Louvar o Criador e agradecer pela identidade em Cristo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Relacionar pertencimento a Deus, identidade e adoração.",
+      "exemplo_pratico": "Alguém se sente invisível no trabalho e recorda que seu valor não depende do reconhecimento humano.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 5,
@@ -136,20 +146,23 @@
           28
         ]
       },
-      "tema": "O perigo de esquecer o Doador",
-      "versiculo_base": "Romanos 1:21",
-      "mensagem_devocional": "A ingratidão obscurece o reconhecimento de Deus.",
-      "estudo_biblico": "Examinar o contraste entre honrar a Deus e viver centrado em si.",
+      "tema": "Murmuração e esquecimento espiritual",
+      "versiculo_base": "1 Coríntios 10:10–11",
+      "mensagem_devocional": "A memória dos livramentos nos ajuda a não transformar dificuldades em desprezo pelo cuidado de Deus.",
+      "estudo_biblico": "Situar as advertências de Paulo no contexto da caminhada de Israel; distinguir lamento legítimo de revolta e ingratidão.",
       "questoes_reflexao": [
-        "Que bênçãos considero garantidas?",
-        "Como o orgulho interfere na gratidão?",
-        "Onde preciso reconhecer a dependência de Deus?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que advertência Paulo extrai da experiência de Israel?",
+        "Qual a diferença entre lamentar diante de Deus e desprezar seu cuidado?",
+        "Que lembrança da fidelidade divina tenho deixado de lado?",
+        "Que efeito minhas reclamações exercem sobre quem convive comigo?",
+        "Como responder a uma contrariedade sem alimentar ressentimento?"
       ],
-      "desafio_pratico": "Anotar uma dádiva cotidiana e agradecer conscientemente.",
-      "oracao_direcao": "Pedir humildade e memória espiritual.",
-      "situacao": "planejado"
+      "desafio_pratico": "Registrar um livramento passado e uma resposta respeitosa a uma frustração atual.",
+      "oracao_direcao": "Pedir memória, humildade e domínio da língua.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Reconhecer os perigos da murmuração e aprender com a história de Israel.",
+      "exemplo_pratico": "Uma espera frustrante apaga da memória diversas experiências anteriores de cuidado.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 6,
@@ -164,20 +177,23 @@
           31
         ]
       },
-      "tema": "Revisão: uma fonte que transborda",
-      "versiculo_base": "Salmos 100:4–5",
-      "mensagem_devocional": "Consolidar o capítulo 1 e transformar seus ensinamentos em prática.",
-      "estudo_biblico": "Estudar o chamado à gratidão no Salmo 100.",
+      "tema": "O fruto que revela o coração",
+      "versiculo_base": "Lucas 6:43–45",
+      "mensagem_devocional": "A gratidão se manifesta no fruto da vida, não apenas em declarações.",
+      "estudo_biblico": "Interpretar a relação entre fruto, coração e palavras no ensino de Jesus; aplicar as perguntas da página 30 a situações distintas.",
       "questoes_reflexao": [
-        "O que aprendi sobre a origem da gratidão?",
-        "Onde minha resposta à graça ainda é limitada?",
-        "Qual prática quero manter na próxima semana?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que Jesus ensina sobre o coração pela imagem da árvore?",
+        "Que reação recente revelou algo sobre minhas prioridades?",
+        "O que minhas palavras comunicam quando sou contrariado?",
+        "Que fruto gostaria de cultivar no relacionamento mais difícil?",
+        "Como perceber mudança real ao longo da semana?"
       ],
-      "desafio_pratico": "Rever anotações do capítulo e escolher uma prática.",
-      "oracao_direcao": "Agradecer pelas lições e pedir perseverança.",
-      "situacao": "planejado"
+      "desafio_pratico": "Fazer uma autoavaliação de três reações recentes e escolher uma resposta diferente.",
+      "oracao_direcao": "Pedir que Deus transforme o coração e as palavras.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Usar as reflexões do capítulo para reconhecer o que nossas reações revelam.",
+      "exemplo_pratico": "Uma crítica inesperada revela a diferença entre discurso agradecido e reação impaciente.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 7,
@@ -191,20 +207,23 @@
           35
         ]
       },
-      "tema": "Agradecer pelos dons e pelo Doador",
+      "tema": "Duas motivações para agradecer",
       "versiculo_base": "Tiago 1:17",
-      "mensagem_devocional": "Distinguir gratidão por benefícios e gratidão pelo caráter de Deus.",
-      "estudo_biblico": "Identificar Deus como fonte das boas dádivas.",
+      "mensagem_devocional": "Agradecer pelos presentes é legítimo; conhecer e amar a Deus aprofunda essa experiência.",
+      "estudo_biblico": "Examinar Tiago 1:12–18 no contexto de provações e da bondade constante de Deus; comparar motivos de gratidão sem criar hierarquia de pessoas.",
       "questoes_reflexao": [
-        "Qual é minha motivação para agradecer?",
-        "O que admiro em Deus além de suas dádivas?",
-        "Que diferença isso faz na oração?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que contraste Tiago estabelece entre tentação e boas dádivas?",
+        "Como posso reconhecer a bondade de Deus sem reduzir a fé a benefícios?",
+        "Que diferença há entre agradecer por algo e louvar pelo caráter do Senhor?",
+        "O que aprendo sobre a constância de Deus neste texto?",
+        "Qual atributo divino quero conhecer melhor?"
       ],
-      "desafio_pratico": "Louvar a Deus por três atributos.",
-      "oracao_direcao": "Pedir amor pelo Doador acima de seus presentes.",
-      "situacao": "planejado"
+      "desafio_pratico": "Criar duas colunas no diário: dádivas recebidas e atributos de Deus.",
+      "oracao_direcao": "Louvar a bondade e a constância do Pai.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir reconhecimento pelas dádivas e amor pelo caráter do Doador.",
+      "exemplo_pratico": "Duas pessoas agradecem uma conquista, mas uma também louva a fidelidade de Deus durante a espera.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 8,
@@ -217,20 +236,23 @@
           37
         ]
       },
-      "tema": "Quando a gratidão se volta para Deus",
+      "tema": "Quando os presentes ocupam o lugar de Deus",
       "versiculo_base": "Salmos 73:25–26",
-      "mensagem_devocional": "Cultivar amor a Deus, sem reduzir a fé a vantagens pessoais.",
-      "estudo_biblico": "Examinar Deus como porção e força do coração.",
+      "mensagem_devocional": "O Senhor é a porção do coração, não um instrumento para realizar desejos.",
+      "estudo_biblico": "Situar a crise de Asafe diante da prosperidade dos ímpios e sua mudança de perspectiva; distinguir desejo legítimo de idolatria.",
       "questoes_reflexao": [
-        "Minha fé depende do que recebo?",
-        "O que pode ocupar indevidamente o lugar de Deus?",
-        "Como fortalecer meu relacionamento com ele?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual conflito Asafe enfrenta antes de chegar à sua confissão?",
+        "O que pode tornar um desejo legítimo o centro da minha vida?",
+        "Como reagiria se um pedido importante não fosse atendido?",
+        "Que diferença há entre buscar a Deus e buscar apenas suas respostas?",
+        "O que significa tê-lo como minha porção?"
       ],
-      "desafio_pratico": "Fazer uma oração de louvor sem pedidos.",
-      "oracao_direcao": "Pedir que Deus seja o centro do coração.",
-      "situacao": "planejado"
+      "desafio_pratico": "Fazer uma oração de adoração sem apresentar pedidos materiais.",
+      "oracao_direcao": "Pedir que o amor a Deus ordene os desejos.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Identificar a inversão de prioridades quando o benefício se torna mais importante que o relacionamento com Deus.",
+      "exemplo_pratico": "Uma oração constante por promoção começa a dominar toda a vida espiritual.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 9,
@@ -243,20 +265,23 @@
           39
         ]
       },
-      "tema": "Agradecer de modo sincero",
-      "versiculo_base": "João 4:23–24",
-      "mensagem_devocional": "Transformar palavras de agradecimento em adoração verdadeira.",
-      "estudo_biblico": "Estudar adoração em espírito e verdade.",
+      "tema": "Adoração que permanece quando as circunstâncias mudam",
+      "versiculo_base": "Habacuque 3:17–18",
+      "mensagem_devocional": "A gratidão genuína não depende de otimismo superficial nem de resultados favoráveis.",
+      "estudo_biblico": "Ler a confissão final de Habacuque à luz do contexto de crise e espera; não negar dificuldades nem prometer solução rápida.",
       "questoes_reflexao": [
-        "Como evitar orações mecânicas?",
-        "O que revela a sinceridade da adoração?",
-        "Como praticar gratidão sem aparência religiosa?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Por que a confissão de Habacuque é significativa diante de perdas concretas?",
+        "Como a confiança difere de fingir que tudo está bem?",
+        "Que aspecto de Deus continua digno de louvor quando minhas circunstâncias mudam?",
+        "O que posso dizer a Deus com sinceridade em um dia frustrante?",
+        "Como acolher quem ainda não consegue encontrar palavras de louvor?"
       ],
-      "desafio_pratico": "Reservar um tempo de oração espontânea.",
-      "oracao_direcao": "Pedir sinceridade e reverência.",
-      "situacao": "planejado"
+      "desafio_pratico": "Escrever uma oração com uma dificuldade real e um fundamento de esperança.",
+      "oracao_direcao": "Pedir sinceridade e confiança em dias incertos.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Compreender que adoração se ancora em Deus mesmo diante de perdas.",
+      "exemplo_pratico": "Um projeto desejado não dá certo, mas a pessoa permanece em comunhão e busca apoio.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 10,
@@ -270,20 +295,23 @@
           42
         ]
       },
-      "tema": "Memória das bênçãos e gratidão constante",
+      "tema": "Gratidão como disposição cultivada",
       "versiculo_base": "Salmos 103:2",
-      "mensagem_devocional": "Registrar e reconhecer os cuidados do Senhor.",
-      "estudo_biblico": "Refletir sobre memória espiritual no Salmo 103.",
+      "mensagem_devocional": "A gratidão não é tarefa mecânica; pode ser cultivada pela lembrança consciente do cuidado de Deus.",
+      "estudo_biblico": "Examinar o movimento do Salmo 103 entre lembrar benefícios, reconhecer misericórdia e louvar; não reduzir o louvor a consumo de bênçãos.",
       "questoes_reflexao": [
-        "Que cuidados de Deus quase esqueci?",
-        "Por que lembrar ajuda na fé?",
-        "Como criar um hábito sustentável de gratidão?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Por que o salmista dirige uma exortação à própria alma?",
+        "Quais diferenças percebo entre lembranças superficiais e memória espiritual?",
+        "Que cuidado cotidiano passou despercebido recentemente?",
+        "Como evitar que o diário se transforme em obrigação vazia?",
+        "Que atitude nasce quando reconheço a misericórdia recebida?"
       ],
-      "desafio_pratico": "Começar um diário de gratidão.",
-      "oracao_direcao": "Agradecer pelos cuidados percebidos e não percebidos.",
-      "situacao": "planejado"
+      "desafio_pratico": "Iniciar registro de sete dias com um cuidado específico e o que ele ensina sobre Deus.",
+      "oracao_direcao": "Agradecer pela misericórdia e pela capacidade de recordar.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aprender a cultivar a memória espiritual por meio de práticas específicas.",
+      "exemplo_pratico": "Ao fim do dia, alguém percebe pequenos cuidados que não notara quando estava com pressa.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 11,
@@ -298,20 +326,23 @@
           44
         ]
       },
-      "tema": "Revisão: as duas expressões de gratidão",
+      "tema": "Louvor deliberado e constância",
       "versiculo_base": "Salmos 34:1",
-      "mensagem_devocional": "Reunir gratidão pelos presentes e louvor pelo caráter divino.",
-      "estudo_biblico": "Estudar o louvor em todo tempo no Salmo 34.",
+      "mensagem_devocional": "Louvar em todo tempo é uma orientação de vida, não negação de emoções.",
+      "estudo_biblico": "Analisar o Salmo 34 como testemunho de confiança em meio a dificuldades; aplicar as reflexões da p. 43 às duas motivações estudadas.",
       "questoes_reflexao": [
-        "Como as duas formas de gratidão se complementam?",
-        "O que mudou em minhas orações?",
-        "Que atributo de Deus quero meditar?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como o contexto do Salmo 34 amplia a ideia de louvar sempre?",
+        "Qual das motivações de gratidão tenho cultivado menos?",
+        "Que prática de louvor me parece sustentável sem rigidez?",
+        "Como lembrar as dádivas sem esquecer o Doador?",
+        "Que sinal de constância posso observar nas próximas semanas?"
       ],
-      "desafio_pratico": "Revisar o diário e escrever uma oração de louvor.",
-      "oracao_direcao": "Agradecer pelo próprio Deus, não apenas pelas bênçãos.",
-      "situacao": "planejado"
+      "desafio_pratico": "Escolher um momento fixo de louvor e uma prática de gratidão concreta por sete dias.",
+      "oracao_direcao": "Pedir constância e alegria na adoração.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Transformar a reflexão do capítulo 2 em um compromisso sustentável de louvor.",
+      "exemplo_pratico": "Uma pessoa escolhe agradecer antes de avaliar como seu dia foi produtivo.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 12,
@@ -325,20 +356,23 @@
           48
         ]
       },
-      "tema": "Compaixão por quem ainda não conhece Cristo",
-      "versiculo_base": "Romanos 10:1",
-      "mensagem_devocional": "Unir gratidão pela salvação e cuidado com o próximo.",
-      "estudo_biblico": "Examinar a oração de Paulo pela salvação de outros.",
+      "tema": "Compaixão por quem não conhece Cristo",
+      "versiculo_base": "Romanos 9:1–3",
+      "mensagem_devocional": "A graça recebida não autoriza superioridade; desperta compaixão e desejo de compartilhar a fé.",
+      "estudo_biblico": "Examinar a dor de Paulo por seus compatriotas em Romanos 9, respeitando o contexto de Israel e sem pressionar pessoas.",
       "questoes_reflexao": [
-        "Por quem tenho orado?",
-        "Como a graça recebida influencia meu olhar?",
-        "O que significa compartilhar a fé com respeito?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que atitude de Paulo revela amor por seus compatriotas?",
+        "Por que alegria pela salvação e tristeza pelo outro podem coexistir?",
+        "Tenho comunicado convicções com respeito ou superioridade?",
+        "Como demonstrar compaixão sem impor crenças?",
+        "Que oportunidade de escuta tenho negligenciado?"
       ],
-      "desafio_pratico": "Orar por alguém querido, sem pressioná-lo.",
-      "oracao_direcao": "Pedir compaixão e oportunidades de testemunho.",
-      "situacao": "planejado"
+      "desafio_pratico": "Ouvir alguém com atenção e orar em particular por essa pessoa.",
+      "oracao_direcao": "Pedir compaixão humilde e amor ao próximo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Unir alegria pela salvação e compaixão pelos outros.",
+      "exemplo_pratico": "Uma conversa familiar revela opiniões diferentes sobre fé; a escuta precede qualquer resposta.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 13,
@@ -352,20 +386,23 @@
           51
         ]
       },
-      "tema": "Perseverança na intercessão",
+      "tema": "O tempo de Deus e a perseverança na oração",
       "versiculo_base": "Colossenses 4:2–3",
-      "mensagem_devocional": "Não abandonar a oração quando a resposta parece demorar.",
-      "estudo_biblico": "Estudar perseverança, vigilância e gratidão na oração.",
+      "mensagem_devocional": "Podemos permanecer em oração sem exigir prazos ou resultados de Deus.",
+      "estudo_biblico": "Estudar a vigilância com ação de graças e a oração por oportunidades para a Palavra em Colossenses 4.",
       "questoes_reflexao": [
-        "Que oração tenho desistido de fazer?",
-        "Como agradecer enquanto espero?",
-        "Como interceder respeitando a liberdade do outro?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que Paulo associa à perseverança na oração?",
+        "Como a gratidão altera nossa maneira de esperar?",
+        "Por que demora não significa necessariamente abandono?",
+        "Que expectativa de prazo preciso reconsiderar?",
+        "Como manter uma intercessão sem desgastar o relacionamento com a pessoa?"
       ],
-      "desafio_pratico": "Anotar uma pessoa e interceder regularmente.",
-      "oracao_direcao": "Pedir paciência e esperança.",
-      "situacao": "planejado"
+      "desafio_pratico": "Estabelecer um horário breve de intercessão por uma semana, sem fixar prazo de resposta.",
+      "oracao_direcao": "Pedir paciência, vigilância e humildade.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir perseverança de tentativa de controlar respostas.",
+      "exemplo_pratico": "Uma intercessão familiar permanece sem resposta visível por meses.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 14,
@@ -379,20 +416,23 @@
           54
         ]
       },
-      "tema": "Confiar na obra de Deus",
+      "tema": "Semear sem controlar o crescimento",
       "versiculo_base": "1 Coríntios 3:6–7",
-      "mensagem_devocional": "Reconhecer que o crescimento espiritual não está sob nosso controle.",
-      "estudo_biblico": "Examinar responsabilidade humana e ação de Deus na imagem do plantio.",
+      "mensagem_devocional": "O discípulo pode semear e cuidar; o crescimento não é algo que possa fabricar.",
+      "estudo_biblico": "Examinar a figura do plantio no contexto de divisões em Corinto; evitar medir sucesso espiritual por resultados imediatos.",
       "questoes_reflexao": [
-        "Tento controlar resultados espirituais?",
-        "Que parte me cabe realizar?",
-        "Como agir com amor sem ansiedade?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que responsabilidades Paulo distingue na imagem do plantio?",
+        "Como o contexto de Corinto evita transformar evangelização em competição?",
+        "Quando confundo cuidado com controle?",
+        "Que atitude é uma semente de respeito e amor?",
+        "Como lidar com um resultado diferente do que desejava?"
       ],
-      "desafio_pratico": "Praticar um gesto respeitoso de cuidado.",
-      "oracao_direcao": "Entregar a Deus os resultados da intercessão.",
-      "situacao": "planejado"
+      "desafio_pratico": "Realizar um gesto de hospitalidade ou escuta sem condicionar o vínculo à resposta religiosa.",
+      "oracao_direcao": "Pedir fidelidade no serviço e liberdade da ansiedade por resultados.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Reconhecer os limites da responsabilidade pessoal ao compartilhar a fé.",
+      "exemplo_pratico": "Um amigo faz uma pergunta sobre fé; a resposta respeita seu ritmo e limites.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 15,
@@ -406,20 +446,23 @@
           57
         ]
       },
-      "tema": "Esperança e paciência com o próximo",
+      "tema": "A paciência de Cristo diante das histórias humanas",
       "versiculo_base": "1 Timóteo 1:15–16",
-      "mensagem_devocional": "A misericórdia divina encoraja a perseverança esperançosa.",
-      "estudo_biblico": "Estudar a experiência de Paulo como exemplo de paciência de Cristo.",
+      "mensagem_devocional": "O testemunho de Paulo ensina que uma história difícil não autoriza sentenças definitivas sobre ninguém.",
+      "estudo_biblico": "Ler 1 Timóteo 1:12–17 para situar o testemunho pessoal de Paulo; enfatizar graça, não comparação de pecados.",
       "questoes_reflexao": [
-        "Tenho rotulado pessoas pela história delas?",
-        "Como a misericórdia transforma meu olhar?",
-        "O que posso fazer com bondade hoje?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual papel Paulo atribui à misericórdia em seu testemunho?",
+        "Por que a história passada de alguém não nos autoriza a decretar seu futuro?",
+        "Que julgamento precipitado reconheço em mim?",
+        "Como combinar esperança com limites responsáveis?",
+        "Por que agradecer pela paciência divina muda nosso trato com os outros?"
       ],
-      "desafio_pratico": "Escrever uma oração específica por alguém.",
-      "oracao_direcao": "Agradecer pela paciência de Deus.",
-      "situacao": "planejado"
+      "desafio_pratico": "Substituir uma avaliação precipitada por uma oração e uma atitude respeitosa.",
+      "oracao_direcao": "Agradecer pela longanimidade de Cristo e pedir um olhar misericordioso.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Reconhecer a misericórdia divina como esperança contra julgamentos precipitados.",
+      "exemplo_pratico": "Uma pessoa com reputação difícil surpreende os demais ao buscar reparar um erro.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 16,
@@ -434,20 +477,23 @@
           59
         ]
       },
-      "tema": "Revisão: uma gratidão que intercede",
-      "versiculo_base": "1 Timóteo 2:1",
-      "mensagem_devocional": "Consolidar oração, compaixão e respeito ao próximo.",
-      "estudo_biblico": "Estudar o chamado à intercessão por todas as pessoas.",
+      "tema": "Intercessão ampla e amor sem preferência",
+      "versiculo_base": "1 Timóteo 2:1–2",
+      "mensagem_devocional": "A oração cristã inclui pessoas diferentes, autoridades e aqueles com quem discordamos.",
+      "estudo_biblico": "Estudar a abrangência das orações em 1 Timóteo 2, sem transformar o texto em propaganda ou disputa política.",
       "questoes_reflexao": [
-        "Que mudança ocorreu no meu olhar?",
-        "Quais pessoas costumo esquecer em oração?",
-        "Como manter a intercessão na rotina?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Quem aparece no horizonte da intercessão de Paulo?",
+        "De que maneira minhas preferências limitam quem eu lembro em oração?",
+        "Como orar por pessoas com quem discordo sem aprovar tudo que fazem?",
+        "Que diferença há entre interceder e tentar convencer?",
+        "Que compromisso de compaixão posso assumir depois deste capítulo?"
       ],
-      "desafio_pratico": "Criar uma lista pessoal de intercessão.",
-      "oracao_direcao": "Pedir amor, humildade e constância.",
-      "situacao": "planejado"
+      "desafio_pratico": "Criar uma lista com uma pessoa próxima, uma distante e uma autoridade; interceder sem partidarismo.",
+      "oracao_direcao": "Pedir paz, respeito e amplitude no amor ao próximo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar as reflexões do capítulo 3 ampliando a intercessão além do círculo íntimo.",
+      "exemplo_pratico": "Uma lista de oração inclui alguém com quem houve desacordo no condomínio.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 17,
@@ -461,20 +507,23 @@
           63
         ]
       },
-      "tema": "O perigo de viver ocupado demais",
+      "tema": "A pressa que nos faz esquecer de voltar",
       "versiculo_base": "Lucas 17:15–16",
-      "mensagem_devocional": "Perceber como a pressa pode esconder motivos de gratidão.",
-      "estudo_biblico": "Examinar o relato da cura dos dez leprosos em Lucas 17:11–19.",
+      "mensagem_devocional": "O retorno do homem curado coloca a gratidão acima da simples busca do benefício.",
+      "estudo_biblico": "Narrar o contexto de Lucas 17:11–19, observar a singularidade do samaritano e a pergunta de Jesus; sem concluir que enfermidade implica falta de fé.",
       "questoes_reflexao": [
-        "Quando deixo de agradecer por pressa?",
-        "Que exemplo encontro na pessoa que retornou?",
-        "Que prioridade estou deixando de lado?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que distingue a atitude do homem que retornou?",
+        "Por que Jesus chama atenção para sua origem samaritana?",
+        "Que resposta de gratidão costumo adiar após resolver problemas?",
+        "Como a pressa interfere na percepção do bem recebido?",
+        "Que situação desta semana merece uma pausa para reconhecimento?"
       ],
-      "desafio_pratico": "Fazer uma pausa consciente para agradecer.",
-      "oracao_direcao": "Pedir atenção aos cuidados de Deus.",
-      "situacao": "planejado"
+      "desafio_pratico": "Revisitar uma situação resolvida e expressar agradecimento que ficou pendente.",
+      "oracao_direcao": "Pedir atenção e prontidão para reconhecer o cuidado recebido.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Entender como a correria pode nos fazer esquecer de reconhecer o Senhor.",
+      "exemplo_pratico": "Depois de resolver um problema urgente, alguém imediatamente passa à próxima demanda.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 18,
@@ -488,20 +537,23 @@
           66
         ]
       },
-      "tema": "Prioridades e comunhão com Deus",
-      "versiculo_base": "Lucas 10:41–42",
-      "mensagem_devocional": "Diferenciar diligência de distração que sufoca a comunhão.",
-      "estudo_biblico": "Refletir sobre Marta e Maria em Lucas 10:38–42.",
+      "tema": "O custo da autoabsorção",
+      "versiculo_base": "Lucas 10:33–34",
+      "mensagem_devocional": "Convenientes rotinas e facilidades não devem nos tornar indiferentes à realidade das pessoas.",
+      "estudo_biblico": "Interpretar a parábola do bom samaritano no contexto da pergunta sobre o próximo; conectar sem generalizar povos ou culturas.",
       "questoes_reflexao": [
-        "O que tem ocupado minha mente?",
-        "Quais compromissos podem ser reorganizados?",
-        "Como reservar tempo de comunhão?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como o samaritano interrompe seu caminho para cuidar do próximo?",
+        "Que perguntas de Jesus deslocam nosso foco de nós mesmos?",
+        "Que facilidade cotidiana costumo considerar um direito automático?",
+        "Quem permanece invisível na minha rotina de tarefas?",
+        "Que limite saudável posso estabelecer para ter tempo de cuidar?"
       ],
-      "desafio_pratico": "Separar um período breve sem celular para oração.",
-      "oracao_direcao": "Pedir equilíbrio e sabedoria.",
-      "situacao": "planejado"
+      "desafio_pratico": "Dedicar um período curto a uma necessidade concreta de alguém.",
+      "oracao_direcao": "Pedir sensibilidade e menos centralidade nas próprias urgências.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Perceber que desconectar-se das próprias urgências abre espaço para o cuidado com o outro.",
+      "exemplo_pratico": "Uma agenda cheia leva alguém a passar por uma necessidade concreta sem percebê-la.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 19,
@@ -514,20 +566,23 @@
           68
         ]
       },
-      "tema": "Pensamentos, atitudes e gratidão",
+      "tema": "Transformando o diálogo interior",
       "versiculo_base": "Filipenses 4:8",
-      "mensagem_devocional": "Direcionar os pensamentos para o que honra a Deus.",
-      "estudo_biblico": "Relacionar pensamento, oração e paz em Filipenses 4.",
+      "mensagem_devocional": "Pensar de modo bíblico não significa simular alegria; significa examinar o que alimenta nossos pensamentos.",
+      "estudo_biblico": "Situar Filipenses 4:4–9 nas orientações comunitárias e distinguir discernimento de supressão emocional.",
       "questoes_reflexao": [
-        "Que pensamentos alimentam a reclamação?",
-        "Como distinguir dor legítima de hábito de resmungar?",
-        "Que verdade bíblica me ajuda hoje?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Quais qualidades Paulo identifica como dignas de atenção?",
+        "Que pensamento recorrente amplifica uma situação pequena?",
+        "Como diferenciar examinar pensamentos de censurar a tristeza?",
+        "Que perspectiva concreta poderia alterar meu diálogo interior?",
+        "Qual pensamento quero avaliar antes de reagir verbalmente?"
       ],
-      "desafio_pratico": "Substituir uma reclamação automática por reflexão e gratidão.",
-      "oracao_direcao": "Pedir renovação da mente.",
-      "situacao": "planejado"
+      "desafio_pratico": "Identificar um pensamento automático e reformulá-lo de forma realista e coerente com a Palavra.",
+      "oracao_direcao": "Pedir discernimento e renovação da mente.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Treinar a atenção sem negar emoções ou problemas reais.",
+      "exemplo_pratico": "Diante de uma tarefa doméstica cansativa, alguém percebe o hábito de alimentar irritação.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 20,
@@ -540,20 +595,23 @@
           70
         ]
       },
-      "tema": "Tempo, descanso e sabedoria",
-      "versiculo_base": "Efésios 5:15–16",
-      "mensagem_devocional": "Cultivar intencionalidade, sem transformar gratidão em mais uma cobrança.",
-      "estudo_biblico": "Estudar o uso sábio do tempo e a vida no Espírito.",
+      "tema": "O equilíbrio entre serviço e recolhimento",
+      "versiculo_base": "Marcos 1:35–38",
+      "mensagem_devocional": "Atividade intensa não elimina a necessidade de recolhimento diante de Deus.",
+      "estudo_biblico": "Examinar o contraste entre as demandas da multidão e o tempo de oração de Jesus; evitar transformar o exemplo em regra rígida de horário.",
       "questoes_reflexao": [
-        "Minha rotina reflete minhas prioridades?",
-        "Como posso desacelerar com responsabilidade?",
-        "Que espaço existe para descanso e oração?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que Jesus faz antes de continuar seu ministério em Marcos 1?",
+        "Como sua escolha revela propósito em vez de mera reação à demanda?",
+        "Que compromisso bom está competindo com minha comunhão?",
+        "Como o recolhimento pode fortalecer meu serviço ao próximo?",
+        "Qual limite preservaria melhor a saúde da minha rotina espiritual?"
       ],
-      "desafio_pratico": "Reorganizar uma atividade para abrir espaço à comunhão.",
-      "oracao_direcao": "Pedir sabedoria na administração do tempo.",
-      "situacao": "planejado"
+      "desafio_pratico": "Reservar um intervalo breve de recolhimento, sem adicionar cobranças à agenda.",
+      "oracao_direcao": "Pedir sabedoria para servir e repousar com equilíbrio.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aprender com o exemplo de Jesus a combinar serviço, oração e propósito.",
+      "exemplo_pratico": "Uma pessoa muito requisitada precisa escolher entre aceitar mais uma tarefa e reservar tempo de oração.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 21,
@@ -568,20 +626,23 @@
           73
         ]
       },
-      "tema": "Revisão: presença em meio à rotina",
-      "versiculo_base": "Salmos 90:12",
-      "mensagem_devocional": "Revisar os obstáculos provocados pela correria.",
-      "estudo_biblico": "Meditar sobre contar os dias com sabedoria.",
+      "tema": "Redimindo o tempo: um plano de vida realista",
+      "versiculo_base": "Efésios 5:15–16",
+      "mensagem_devocional": "O tempo é oportunidade para viver sabiamente, não motivo para ostentar produtividade.",
+      "estudo_biblico": "Ler Efésios 5:15–21 em contexto de sabedoria, discernimento e comunhão.",
       "questoes_reflexao": [
-        "O que aprendi sobre atenção e gratidão?",
-        "Qual distração quero reduzir?",
-        "Como criar uma rotina realista?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como Paulo relaciona tempo e sabedoria?",
+        "Quais compromissos da minha rotina são necessários e quais são automáticos?",
+        "O que não preciso fazer para provar meu valor?",
+        "Como posso abrir espaço para comunhão sem prejudicar deveres legítimos?",
+        "Que mudança concreta conseguirei acompanhar na próxima semana?"
       ],
-      "desafio_pratico": "Escolher duas pausas diárias de gratidão.",
-      "oracao_direcao": "Agradecer pelo tempo recebido e pedir discernimento.",
-      "situacao": "planejado"
+      "desafio_pratico": "Fazer uma auditoria simples de agenda e remover ou delegar uma demanda não essencial.",
+      "oracao_direcao": "Pedir sabedoria e liberdade da comparação por produtividade.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar as perguntas da p. 72 em uma reorganização concreta da rotina.",
+      "exemplo_pratico": "Uma pessoa identifica duas atividades automáticas que ocupam o espaço de convívio e oração.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 22,
@@ -595,20 +656,23 @@
           77
         ]
       },
-      "tema": "Quando a vida não é como desejamos",
-      "versiculo_base": "2 Coríntios 12:9",
-      "mensagem_devocional": "Reconhecer sofrimento sem negar a realidade e recordar a graça.",
-      "estudo_biblico": "Estudar fraqueza e suficiência da graça em 2 Coríntios 12.",
+      "tema": "Descontentamento e a vida que não escolhemos",
+      "versiculo_base": "Filipenses 4:11–13",
+      "mensagem_devocional": "A comparação com uma vida ideal pode obscurecer o presente; contentamento é aprendido com Cristo.",
+      "estudo_biblico": "Contextualizar Filipenses 4:10–13 nas circunstâncias de Paulo e na aprendizagem de viver com abundância ou falta, sem usar o texto como garantia de conquistas.",
       "questoes_reflexao": [
-        "O que é difícil aceitar em minha realidade?",
-        "Posso expressar dor a Deus sem culpa?",
-        "Onde preciso de apoio e cuidado?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que Paulo afirma ter aprendido em diferentes circunstâncias?",
+        "Como contentamento difere de desistir de mudanças legítimas?",
+        "Que comparação me impede de perceber minha realidade com equilíbrio?",
+        "Qual expectativa idealizada preciso examinar?",
+        "Como buscar apoio e ação responsável sem perder a esperança?"
       ],
-      "desafio_pratico": "Identificar um motivo de esperança e procurar apoio se necessário.",
-      "oracao_direcao": "Pedir consolação e graça nas fragilidades.",
-      "situacao": "planejado"
+      "desafio_pratico": "Escrever uma expectativa frustrada, uma necessidade legítima e um próximo passo possível.",
+      "oracao_direcao": "Pedir contentamento e coragem para lidar com a realidade.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir contentamento cristão de conformismo e negação da dor.",
+      "exemplo_pratico": "Uma mudança inesperada no trabalho provoca comparações com a trajetória de outras pessoas.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 23,
@@ -622,20 +686,23 @@
           80
         ]
       },
-      "tema": "Orar com honestidade em tempos difíceis",
-      "versiculo_base": "Salmos 42:11",
-      "mensagem_devocional": "A oração permite lamentar e esperar sem fingir alegria.",
-      "estudo_biblico": "Examinar o diálogo da alma com Deus no Salmo 42.",
+      "tema": "A graça suficiente e a oração das Escrituras",
+      "versiculo_base": "2 Coríntios 12:8–9",
+      "mensagem_devocional": "Uma oração sincera pode pedir alívio e, ao mesmo tempo, buscar força e esperança em Deus.",
+      "estudo_biblico": "Contextualizar o espinho de Paulo e sua súplica; não especular sua natureza nem prometer cura; aplicar oração de passagem bíblica.",
       "questoes_reflexao": [
-        "Como tenho expressado minhas dificuldades?",
-        "Que diferença existe entre esperança e negação da dor?",
-        "Que promessa ou verdade me sustenta?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que Paulo pede e que resposta recebe?",
+        "Por que não devemos concluir que toda dificuldade tem a mesma causa ou finalidade?",
+        "Como uma passagem bíblica pode orientar uma oração honesta?",
+        "Que pedido de alívio desejo apresentar ao Senhor?",
+        "Onde posso buscar apoio enquanto aguardo?"
       ],
-      "desafio_pratico": "Escrever uma oração honesta de lamento e esperança.",
-      "oracao_direcao": "Pedir acolhimento e força para o dia.",
-      "situacao": "planejado"
+      "desafio_pratico": "Orar a partir de uma passagem verificada, incluindo lamento, pedido e confiança.",
+      "oracao_direcao": "Pedir alívio, graça suficiente e amparo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aprender a orar biblicamente diante de uma dificuldade persistente.",
+      "exemplo_pratico": "Alguém enfrenta uma limitação recorrente e busca palavras para orar sem esconder a dor.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 24,
@@ -649,20 +716,23 @@
           83
         ]
       },
-      "tema": "Perceber a presença de Deus nas adversidades",
-      "versiculo_base": "Romanos 8:35–39",
-      "mensagem_devocional": "A segurança do amor de Cristo não depende das circunstâncias.",
-      "estudo_biblico": "Estudar a permanência do amor de Deus em meio a aflições.",
+      "tema": "O cuidado de Deus sem explicações fáceis",
+      "versiculo_base": "Romanos 5:3–5",
+      "mensagem_devocional": "A esperança não exige explicar a razão de cada dor; nasce do amor de Deus.",
+      "estudo_biblico": "Estudar a sequência entre tribulação, perseverança, experiência e esperança em Romanos 5, no contexto da justificação; não culpar quem sofre.",
       "questoes_reflexao": [
-        "O que ameaça minha sensação de segurança?",
-        "Como a passagem me encoraja?",
-        "Que cuidado posso oferecer a alguém que sofre?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Em que contexto Paulo relaciona sofrimento e esperança?",
+        "Como evitar transformar essa passagem em cobrança contra quem sofre?",
+        "Qual a diferença entre reconhecer crescimento e justificar o mal?",
+        "Que tipo de apoio tenho considerado mais útil em tempos difíceis?",
+        "Como expressar esperança sem pretender saber o motivo de cada acontecimento?"
       ],
-      "desafio_pratico": "Fazer um gesto concreto de apoio.",
-      "oracao_direcao": "Agradecer pelo amor de Cristo e orar pelos que sofrem.",
-      "situacao": "planejado"
+      "desafio_pratico": "Oferecer escuta sem conselhos automáticos a alguém que enfrenta dificuldade.",
+      "oracao_direcao": "Pedir esperança, compaixão e prudência nas palavras.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Reconhecer possibilidades de perseverança sem romantizar o sofrimento.",
+      "exemplo_pratico": "Uma pessoa em tratamento recebe conselhos simplistas e deseja acolhimento em vez de explicações.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 25,
@@ -679,20 +749,23 @@
           87
         ]
       },
-      "tema": "Revisão: gratidão sem negar a dor",
-      "versiculo_base": "Salmos 34:18",
-      "mensagem_devocional": "Integrar lamento, fé, apoio e gratidão.",
-      "estudo_biblico": "Estudar a proximidade do Senhor com os quebrantados.",
+      "tema": "Identidade que não se resume à dificuldade",
+      "versiculo_base": "Colossenses 3:3–4",
+      "mensagem_devocional": "Uma circunstância difícil faz parte da história, mas não define todo o valor da pessoa.",
+      "estudo_biblico": "Situar a vida oculta com Cristo no contexto de Colossenses 3:1–4; refletir sobre as perguntas da p. 86 sem minimizar necessidades reais.",
       "questoes_reflexao": [
-        "O que mudou em minha compreensão do sofrimento?",
-        "Como podemos acolher sem julgar?",
-        "Que esperança quero guardar?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que significa ter a vida escondida com Cristo no texto bíblico?",
+        "Que rótulo ligado a uma dificuldade tem limitado minha visão de mim?",
+        "Como reconhecer sofrimento sem reduzi-lo a uma identidade?",
+        "Que dimensão da minha história desejo recordar além da situação atual?",
+        "Como posso ajudar alguém a se sentir visto de forma integral?"
       ],
-      "desafio_pratico": "Registrar uma lição e uma ação de cuidado.",
-      "oracao_direcao": "Pedir consolo e compaixão.",
-      "situacao": "planejado"
+      "desafio_pratico": "Registrar três dimensões da própria identidade além de uma dificuldade e um apoio disponível.",
+      "oracao_direcao": "Pedir consolo e uma visão mais ampla da identidade em Cristo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar as reflexões do capítulo 5 à identidade em Cristo, sem reduzir pessoas à dor.",
+      "exemplo_pratico": "Uma pessoa passa a se descrever apenas por uma perda profissional e precisa recuperar identidade e vínculos.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 26,
@@ -706,20 +779,23 @@
           91
         ]
       },
-      "tema": "Graça maior que a culpa",
+      "tema": "O perdão que responde à culpa",
       "versiculo_base": "Romanos 8:1",
-      "mensagem_devocional": "Distinguir arrependimento de condenação paralisante.",
-      "estudo_biblico": "Examinar a ausência de condenação em Cristo.",
+      "mensagem_devocional": "A obra de Cristo oferece fundamento para abandonar a autocondenação sem negar responsabilidade.",
+      "estudo_biblico": "Estudar Romanos 8:1–4 em relação à obra de Cristo e à vida no Espírito; evitar usar perdão como desculpa para não reparar danos.",
       "questoes_reflexao": [
-        "Que culpa ainda me paralisa?",
-        "Qual a diferença entre arrependimento e autocondenação?",
-        "Como a graça muda meu próximo passo?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual é o fundamento da ausência de condenação em Romanos 8?",
+        "Como distinguir culpa saudável de acusação que paralisa?",
+        "Por que reconhecer perdão não elimina a responsabilidade por nossas ações?",
+        "Que atitude reparadora ainda cabe, se houver?",
+        "Como acolher a graça sem minimizar o erro?"
       ],
-      "desafio_pratico": "Refletir sobre uma verdade do evangelho.",
-      "oracao_direcao": "Agradecer pelo perdão e pedir restauração.",
-      "situacao": "planejado"
+      "desafio_pratico": "Registrar separadamente uma responsabilidade concreta e uma verdade sobre o perdão.",
+      "oracao_direcao": "Agradecer pelo perdão e pedir responsabilidade e restauração.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Diferenciar arrependimento, perdão e condenação paralisante.",
+      "exemplo_pratico": "Um erro antigo continua sendo recordado mesmo após reconhecimento e reparação.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 27,
@@ -733,20 +809,23 @@
           94
         ]
       },
-      "tema": "Uma fé apoiada na Palavra",
-      "versiculo_base": "2 Timóteo 3:16–17",
-      "mensagem_devocional": "Enfrentar dúvidas com estudo bíblico responsável e humildade.",
-      "estudo_biblico": "Examinar o propósito das Escrituras e a formação do discípulo.",
+      "tema": "Justificação, providência e discernimento bíblico",
+      "versiculo_base": "Romanos 5:1",
+      "mensagem_devocional": "Entender o evangelho fortalece a gratidão; humildade impede atribuir a Deus explicações que não conhecemos.",
+      "estudo_biblico": "Explicar justificação pela fé e paz com Deus no contexto de Romanos 5:1–2; distinguir afirmações bíblicas de interpretações particulares sobre eventos.",
       "questoes_reflexao": [
-        "Que questão bíblica preciso estudar melhor?",
-        "Como distinguir evidência de suposição?",
-        "Com quem posso buscar orientação confiável?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que significa ser justificado pela fé segundo Romanos 5?",
+        "Em que se fundamenta nossa paz com Deus?",
+        "Por que é arriscado adivinhar o propósito divino de cada acontecimento?",
+        "Que crença preciso examinar na Bíblia em seu contexto?",
+        "Como reconhecer os limites da minha interpretação sem abandonar a fé?"
       ],
-      "desafio_pratico": "Estudar uma passagem em contexto.",
-      "oracao_direcao": "Pedir entendimento e humildade.",
-      "situacao": "planejado"
+      "desafio_pratico": "Estudar Romanos 5:1–2 e separar o que o texto afirma das inferências pessoais.",
+      "oracao_direcao": "Pedir discernimento, humildade e paz.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Compreender a diferença entre justificação e tentativas humanas de interpretar a providência.",
+      "exemplo_pratico": "Duas pessoas atribuem sentidos opostos a um acontecimento sem evidência suficiente.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 28,
@@ -759,20 +838,23 @@
           96
         ]
       },
-      "tema": "Arrependimento e restauração",
+      "tema": "Arrependimento que produz restauração",
       "versiculo_base": "Salmos 51:10–12",
-      "mensagem_devocional": "Reconhecer falhas e buscar restauração sem perder a esperança.",
-      "estudo_biblico": "Examinar a oração de arrependimento de Davi no Salmo 51.",
+      "mensagem_devocional": "Davi reconhece a necessidade de transformação interior; Paulo também testemunha a misericórdia.",
+      "estudo_biblico": "Situar o Salmo 51 no arrependimento de Davi; comparar com o testemunho de Paulo sem justificar seus erros nem impor reconciliação insegura.",
       "questoes_reflexao": [
-        "Como reajo quando reconheço um erro?",
-        "O que caracteriza arrependimento sincero?",
-        "Que passo reparador é possível hoje?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que transformação Davi pede no Salmo 51?",
+        "O que diferencia arrependimento de apenas lamentar consequências?",
+        "Por que a graça não elimina a necessidade de corrigir comportamentos?",
+        "Como pedir perdão sem exigir que o outro restabeleça o vínculo imediatamente?",
+        "Que mudança verificável demonstra arrependimento sincero?"
       ],
-      "desafio_pratico": "Pedir perdão e reparar um erro quando apropriado.",
-      "oracao_direcao": "Pedir renovação do coração.",
-      "situacao": "planejado"
+      "desafio_pratico": "Assumir um compromisso de reparação responsável quando necessário e seguro.",
+      "oracao_direcao": "Pedir um coração renovado e disposição para corrigir erros.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aprender o valor da confissão e do arrependimento na caminhada cristã.",
+      "exemplo_pratico": "Uma pessoa pede perdão após ferir um amigo e assume compromisso de mudança.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 29,
@@ -785,20 +867,23 @@
           98
         ]
       },
-      "tema": "O passado não precisa definir o futuro",
+      "tema": "Prosseguir apesar das lembranças do passado",
       "versiculo_base": "Filipenses 3:13–14",
-      "mensagem_devocional": "Aprender com o passado sem viver aprisionado nele.",
-      "estudo_biblico": "Estudar o chamado de Paulo a prosseguir em direção a Cristo.",
+      "mensagem_devocional": "Prosseguir em direção a Cristo permite construir novos hábitos sem apagar responsabilidades anteriores.",
+      "estudo_biblico": "Contextualizar a linguagem de alvo e prêmio na trajetória de Paulo e em sua confiança em Cristo, sem tratar memória ou trauma como falha espiritual.",
       "questoes_reflexao": [
-        "Que lembrança me impede de avançar?",
-        "Como reconhecer responsabilidade e buscar restauração?",
-        "Qual próximo passo saudável é possível?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual é o alvo que orienta a trajetória de Paulo?",
+        "Que diferença há entre aprender com o passado e ser governado por ele?",
+        "Que lembrança preciso abordar com cuidado e apoio?",
+        "Como avançar sem negar a necessidade de reparar consequências?",
+        "Qual passo mensurável expressaria esperança no futuro?"
       ],
-      "desafio_pratico": "Definir um pequeno passo de esperança.",
-      "oracao_direcao": "Agradecer pela oportunidade de recomeçar.",
-      "situacao": "planejado"
+      "desafio_pratico": "Definir um próximo passo realista em uma área antes paralisada pelo medo.",
+      "oracao_direcao": "Pedir esperança, coragem e perseverança.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir aprendizagem do passado de fixação paralisante.",
+      "exemplo_pratico": "Uma oportunidade nova desperta medo por causa de uma experiência anterior difícil.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 30,
@@ -813,20 +898,23 @@
           101
         ]
       },
-      "tema": "Revisão: esperança em meio às dúvidas",
-      "versiculo_base": "Hebreus 4:16",
-      "mensagem_devocional": "Levar dúvidas e fragilidades a Deus com confiança e humildade.",
-      "estudo_biblico": "Estudar o acesso ao trono da graça.",
+      "tema": "Levar perguntas ao trono da graça",
+      "versiculo_base": "Hebreus 4:15–16",
+      "mensagem_devocional": "Questões honestas podem ser levadas a Cristo com confiança e humildade, sem estigmatizar quem pergunta.",
+      "estudo_biblico": "Estudar a compaixão do sumo sacerdote e o acesso à graça no contexto de Hebreus 4; distinguir dúvida, tentação e busca de entendimento.",
       "questoes_reflexao": [
-        "O que aprendi sobre culpa e dúvida?",
-        "Como posso acolher perguntas de outros?",
-        "Que verdade quero recordar esta semana?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que o texto revela sobre a capacidade de Cristo de compadecer-se?",
+        "Como a confiança no acesso à graça muda minha maneira de orar?",
+        "Que pergunta espiritual desejo investigar com humildade?",
+        "Como receber a dúvida de outra pessoa sem envergonhá-la?",
+        "Qual fonte bíblica confiável pode me ajudar a avançar no entendimento?"
       ],
-      "desafio_pratico": "Registrar uma pergunta e uma verdade bíblica correlata.",
-      "oracao_direcao": "Pedir fé, discernimento e esperança.",
-      "situacao": "planejado"
+      "desafio_pratico": "Escrever uma pergunta bíblica genuína e pesquisar seu contexto com apoio confiável.",
+      "oracao_direcao": "Pedir misericórdia, discernimento e confiança para buscar respostas.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar as reflexões do capítulo 6 cultivando segurança para buscar Deus em meio à dúvida.",
+      "exemplo_pratico": "Uma pessoa teme expor uma dúvida sobre a fé ao grupo e encontra escuta respeitosa.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 31,
@@ -840,20 +928,23 @@
           105
         ]
       },
-      "tema": "Gratidão em meio ao sofrimento",
-      "versiculo_base": "Salmos 46:1",
-      "mensagem_devocional": "Reconhecer que gratidão e sofrimento podem coexistir.",
-      "estudo_biblico": "Estudar Deus como refúgio e força no Salmo 46.",
+      "tema": "Duas listas: dádivas e espinhos",
+      "versiculo_base": "Salmos 13:1–6",
+      "mensagem_devocional": "A dor pode ser nomeada diante de Deus; a confiança não exige apagar a realidade.",
+      "estudo_biblico": "Examinar a estrutura do Salmo 13: queixa, pedido e confiança; relacionar à proposta do capítulo sobre reconhecimento dos espinhos.",
       "questoes_reflexao": [
-        "Que dificuldade pesa sobre mim?",
-        "Como buscar refúgio sem negar a realidade?",
-        "Que apoio consigo receber ou oferecer?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como o Salmo 13 dá espaço à queixa e ao pedido?",
+        "Por que nomear uma dificuldade não é necessariamente ingratidão?",
+        "Que diferença existe entre registrar um espinho e afirmar que a dor é boa?",
+        "Qual cuidado recebi mesmo em meio a uma dificuldade?",
+        "Como escrever essas duas listas sem me sentir obrigado a justificar a dor?"
       ],
-      "desafio_pratico": "Identificar uma fonte de apoio e agradecer por ela.",
-      "oracao_direcao": "Pedir refúgio e consolo.",
-      "situacao": "planejado"
+      "desafio_pratico": "Criar duas listas privadas: dificuldades atuais e cuidados percebidos; não forçar correspondências.",
+      "oracao_direcao": "Pedir acolhimento para a dor e gratidão pelos cuidados reais.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Praticar o lamento e a gratidão juntos, reconhecendo dificuldades concretas.",
+      "exemplo_pratico": "Uma pessoa registra a perda de uma oportunidade e também o apoio recebido naquele período.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 32,
@@ -867,20 +958,23 @@
           108
         ]
       },
-      "tema": "Fragilidades, dependência e esperança",
-      "versiculo_base": "2 Coríntios 4:16–18",
-      "mensagem_devocional": "Valorizar a esperança sem minimizar perdas ou dor.",
-      "estudo_biblico": "Examinar a renovação interior e a esperança na passagem.",
+      "tema": "A proximidade do Senhor nos vales",
+      "versiculo_base": "Salmos 23:4",
+      "mensagem_devocional": "A confiança no Pastor sustenta a caminhada mesmo quando não há solução imediata.",
+      "estudo_biblico": "Estudar o Salmo 23 como poema de cuidado e confiança, com atenção à mudança de linguagem no vale; não prometer proteção contra todo dano.",
       "questoes_reflexao": [
-        "Como minhas limitações afetam a rotina?",
-        "Que esperança encontro no texto?",
-        "Como apoiar alguém sem dar respostas fáceis?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que muda na forma de o salmista se dirigir a Deus no vale?",
+        "Que diferença há entre presença divina e ausência de adversidade?",
+        "Como expressar confiança enquanto ainda preciso de ajuda concreta?",
+        "Que pessoa pode caminhar comigo nesta fase?",
+        "Como oferecer companhia sem prometer um resultado que não controlo?"
       ],
-      "desafio_pratico": "Praticar uma atitude de cuidado consigo e com alguém.",
-      "oracao_direcao": "Pedir força e sensibilidade.",
-      "situacao": "planejado"
+      "desafio_pratico": "Procurar uma pessoa de confiança ou oferecer presença respeitosa a quem precisa.",
+      "oracao_direcao": "Pedir companhia, conforto e cuidado responsável.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Compreender a promessa de presença divina sem confundi-la com ausência de problemas.",
+      "exemplo_pratico": "Uma pessoa aguarda uma notícia preocupante e busca apoio, oração e serenidade.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 33,
@@ -894,20 +988,23 @@
           111
         ]
       },
-      "tema": "Práticas de gratidão durante a aflição",
-      "versiculo_base": "1 Pedro 5:7",
-      "mensagem_devocional": "Apresentar preocupações ao Senhor enquanto buscamos apoio.",
-      "estudo_biblico": "Estudar humildade, cuidado de Deus e confiança em 1 Pedro 5.",
+      "tema": "Esperança eterna e práticas de confiança",
+      "versiculo_base": "Apocalipse 21:4",
+      "mensagem_devocional": "A esperança da nova criação oferece perspectiva; hoje podemos buscar ajuda e exercitar confiança sem negar a dor.",
+      "estudo_biblico": "Contextualizar Apocalipse 21:1–5 como visão da nova criação; selecionar direções práticas das pp. 109–111 e conferir seus fundamentos bíblicos.",
       "questoes_reflexao": [
-        "Que preocupação posso apresentar em oração?",
-        "Que pequena dádiva consigo reconhecer hoje?",
-        "Como pedir ajuda sem culpa?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que realidade futura é apresentada em Apocalipse 21?",
+        "Como evitar usar uma promessa futura para silenciar a dor presente?",
+        "Qual prática da leitura pode sustentar a confiança hoje?",
+        "O que muda quando reconheço que a injustiça e a dor não são o fim da história?",
+        "Como compartilhar esperança respeitando o tempo do outro?"
       ],
-      "desafio_pratico": "Escrever uma preocupação e um motivo de gratidão.",
-      "oracao_direcao": "Entregar preocupações e agradecer pelo cuidado divino.",
-      "situacao": "planejado"
+      "desafio_pratico": "Escolher uma prática de confiança e uma ação de cuidado para esta semana.",
+      "oracao_direcao": "Agradecer pela esperança da nova criação e pedir perseverança.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir esperança escatológica de respostas imediatas e aplicar práticas bíblicas de gratidão.",
+      "exemplo_pratico": "Uma pessoa enfrenta uma perda e encontra conforto na esperança futura sem ignorar o luto presente.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 34,
@@ -922,20 +1019,23 @@
           114
         ]
       },
-      "tema": "Revisão: esperança e cuidado na dor",
-      "versiculo_base": "Romanos 12:15",
-      "mensagem_devocional": "Cultivar gratidão sem impor alegria a quem sofre.",
-      "estudo_biblico": "Estudar a empatia e comunhão na vida cristã.",
+      "tema": "Comunhão que carrega fardos",
+      "versiculo_base": "Gálatas 6:2",
+      "mensagem_devocional": "A gratidão em tempos difíceis pode ser cultivada em comunhão, não em isolamento obrigatório.",
+      "estudo_biblico": "Ler Gálatas 6:1–5 e distinguir ajuda mútua de assumir controle da vida de alguém; sintetizar a prática das listas sem repetir a reflexão anterior.",
       "questoes_reflexao": [
-        "Como acolho a dor de outras pessoas?",
-        "Que aprendizado quero guardar?",
-        "Que ação expressa compaixão hoje?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como Paulo conecta carregar fardos e cumprir a lei de Cristo?",
+        "Qual ajuda posso oferecer sem invadir a autonomia de alguém?",
+        "Como reconhecer que também preciso receber apoio?",
+        "Por que a comunhão não exige que todos expressem gratidão da mesma forma?",
+        "Que compromisso de cuidado conjunto poderia nascer deste capítulo?"
       ],
-      "desafio_pratico": "Oferecer escuta ou auxílio a alguém.",
-      "oracao_direcao": "Orar pelos que sofrem e pedir compaixão.",
-      "situacao": "planejado"
+      "desafio_pratico": "Combinar uma ação voluntária de apoio com alguém do grupo, respeitando sua privacidade.",
+      "oracao_direcao": "Orar por comunhão, respeito e auxílio mútuo.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar a reflexão da p. 113 por meio de apoio mútuo e responsabilidade comunitária.",
+      "exemplo_pratico": "Uma pessoa do grupo pede ajuda para enfrentar uma rotina difícil; outras oferecem auxílio concreto.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 35,
@@ -949,20 +1049,23 @@
           118
         ]
       },
-      "tema": "Gratidão em atitudes concretas",
-      "versiculo_base": "Colossenses 3:17",
-      "mensagem_devocional": "Transformar gratidão em conduta visível e bondosa.",
-      "estudo_biblico": "Examinar palavras e ações praticadas no nome de Jesus.",
+      "tema": "Gratidão dirigida ao Pai, não a uma força impessoal",
+      "versiculo_base": "Romanos 8:15",
+      "mensagem_devocional": "A atitude cristã de agradecer é relacional: dirigimo-nos ao Deus que nos conhece e nos recebe em Cristo.",
+      "estudo_biblico": "Interpretar adoção e clamor ao Pai em Romanos 8:14–17; reconhecer benefícios da cortesia sem confundi-los com a adoração cristã.",
       "questoes_reflexao": [
-        "Minha gratidão influencia meu comportamento?",
-        "A quem posso demonstrar apreço?",
-        "Que atitude simples faz diferença?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que o Espírito de adoção revela sobre nosso relacionamento com Deus?",
+        "Como gratidão dirigida ao Pai difere de uma técnica de bem-estar?",
+        "Por que podemos reconhecer cortesia em qualquer pessoa sem confundir crenças?",
+        "Como falar sobre essa diferença com respeito?",
+        "O que muda nas minhas orações quando reconheço Deus como Pai?"
       ],
-      "desafio_pratico": "Agradecer pessoalmente a alguém.",
-      "oracao_direcao": "Pedir coerência entre fé e ações.",
-      "situacao": "planejado"
+      "desafio_pratico": "Expressar gratidão consciente ao Pai em uma oração curta e específica.",
+      "oracao_direcao": "Louvar a Deus pela adoção e pelo relacionamento com ele.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Distinguir gratidão cristã de uma técnica de bem-estar ou agradecimento sem destinatário.",
+      "exemplo_pratico": "Uma conversa menciona a gratidão como hábito de bem-estar; outro participante explica com respeito sua dimensão de fé.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 36,
@@ -976,20 +1079,23 @@
           121
         ]
       },
-      "tema": "Gratidão nos relacionamentos",
-      "versiculo_base": "Efésios 4:32",
-      "mensagem_devocional": "Expressar reconhecimento, bondade e perdão nos vínculos cotidianos.",
-      "estudo_biblico": "Estudar bondade e misericórdia nas relações.",
+      "tema": "Uma cultura de gratidão dentro de casa",
+      "versiculo_base": "Romanos 12:10",
+      "mensagem_devocional": "O apreço não deve ser reservado a desconhecidos; começa com quem convive conosco.",
+      "estudo_biblico": "Situar o amor fraternal e a honra no contexto das orientações de Romanos 12; aplicar a família, amigos e conviventes de forma inclusiva.",
       "questoes_reflexao": [
-        "Quem recebe pouco reconhecimento de mim?",
-        "Como posso demonstrar apreciação sem formalidade?",
-        "Que relação precisa de mais cuidado?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Que atitude Paulo recomenda entre pessoas próximas?",
+        "Por que é mais fácil notar falhas do que contribuições na convivência?",
+        "Como posso reconhecer trabalho e cuidados invisíveis?",
+        "O que crianças e jovens aprendem observando adultos agradecidos?",
+        "Como cultivar honra sem exigir reciprocidade?"
       ],
-      "desafio_pratico": "Enviar uma mensagem sincera de agradecimento.",
-      "oracao_direcao": "Agradecer pelas pessoas e pedir mansidão.",
-      "situacao": "planejado"
+      "desafio_pratico": "Reconhecer verbalmente uma contribuição concreta de alguém da convivência.",
+      "oracao_direcao": "Pedir sensibilidade, honra e paciência nas relações próximas.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aprender a expressar honra em relações próximas e a ensinar pelo exemplo.",
+      "exemplo_pratico": "Tarefas domésticas ou cuidados familiares são feitos repetidamente sem reconhecimento explícito.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 37,
@@ -1002,20 +1108,23 @@
           123
         ]
       },
-      "tema": "Gratidão comunicada com intenção",
-      "versiculo_base": "1 Tessalonicenses 5:11",
-      "mensagem_devocional": "Usar palavras e gestos para encorajar de maneira concreta.",
-      "estudo_biblico": "Examinar edificação mútua na comunidade cristã.",
+      "tema": "Palavras que registram e multiplicam a gratidão",
+      "versiculo_base": "Efésios 4:29",
+      "mensagem_devocional": "Um agradecimento consciente identifica o bem recebido e encoraja quem o praticou.",
+      "estudo_biblico": "Estudar a orientação de Paulo sobre palavras úteis e edificantes no contexto da nova vida; distinguir apreciação de bajulação.",
       "questoes_reflexao": [
-        "Que palavras fortalecem outras pessoas?",
-        "Quando tenho deixado de expressar reconhecimento?",
-        "Como posso cultivar uma comunicação mais gentil?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual critério Paulo apresenta para uma palavra edificante?",
+        "Por que agradecer de forma específica tem mais significado que um elogio genérico?",
+        "Como evitar transformar gratidão em bajulação ou interesse?",
+        "Que gesto recente merece ser reconhecido por escrito?",
+        "Que meio de comunicação demonstra cuidado adequado nesta situação?"
       ],
-      "desafio_pratico": "Escrever um bilhete ou ligar para alguém.",
-      "oracao_direcao": "Pedir palavras que edifiquem e consolem.",
-      "situacao": "planejado"
+      "desafio_pratico": "Enviar um bilhete específico explicando o bem que uma pessoa fez.",
+      "oracao_direcao": "Pedir palavras verdadeiras, gentis e edificantes.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Transformar gratidão em comunicação específica e edificante.",
+      "exemplo_pratico": "Um profissional ou amigo recebeu uma ajuda discreta e raramente reconhecida.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 38,
@@ -1030,20 +1139,23 @@
           125
         ]
       },
-      "tema": "Revisão: uma vida que pratica gratidão",
+      "tema": "Hospitalidade, cortesia e serviço como hábito",
       "versiculo_base": "Hebreus 13:15–16",
-      "mensagem_devocional": "Consolidar o capítulo 8 em práticas concretas.",
-      "estudo_biblico": "Relacionar louvor a Deus e prática do bem.",
+      "mensagem_devocional": "O louvor e a partilha se complementam; ações de bondade podem se tornar hábitos comunitários.",
+      "estudo_biblico": "Interpretar Hebreus 13:15–16 em seu contexto de louvor contínuo, prática do bem e comunhão; não reduzir a vida cristã à etiqueta.",
       "questoes_reflexao": [
-        "Que ação de gratidão foi mais significativa?",
-        "Como fazer disso um hábito?",
-        "Quem pode ser beneficiado por minha gratidão?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Como o texto aproxima louvor e prática do bem?",
+        "Que diferença percebo entre boas maneiras e serviço intencional?",
+        "Como acolher alguém novo sem impor intimidade?",
+        "Que hábito de cortesia posso praticar inclusive quando estou cansado?",
+        "Como verificar se a gratidão se tornou mais visível em minhas relações?"
       ],
-      "desafio_pratico": "Escolher uma prática semanal de bondade.",
-      "oracao_direcao": "Agradecer e pedir constância no serviço.",
-      "situacao": "planejado"
+      "desafio_pratico": "Planejar uma ação semanal de hospitalidade ou ajuda que seja viável.",
+      "oracao_direcao": "Pedir constância, hospitalidade e generosidade.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Aplicar as reflexões da p. 124 por meio de uma prática relacional consistente.",
+      "exemplo_pratico": "Um participante oferece acolhimento a uma pessoa nova no grupo, sem esperar reconhecimento.",
+      "tipo_estudo": "aplicacao_e_reflexao"
     },
     {
       "dia": 39,
@@ -1056,20 +1168,23 @@
           128
         ]
       },
-      "tema": "Escolher uma vida de gratidão",
+      "tema": "Formando uma disposição duradoura de gratidão",
       "versiculo_base": "Salmos 92:1–2",
-      "mensagem_devocional": "Retomar os fundamentos da gratidão e escolher práticas duradouras.",
-      "estudo_biblico": "Meditar sobre louvor, misericórdia e fidelidade divinos.",
+      "mensagem_devocional": "Gratidão não é projeto temporário nem depende de temperamento; pode ser cultivada continuamente.",
+      "estudo_biblico": "Contextualizar o Salmo 92 como louvor à bondade e à fidelidade divinas e transformá-lo em ritmo de prática sustentável.",
       "questoes_reflexao": [
-        "O que mudou ao longo destes dias?",
-        "Qual obstáculo ainda exige atenção?",
-        "Que prática levarei adiante?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "O que a poesia do Salmo 92 destaca ao longo do dia?",
+        "Que hábito desenvolvido durante o percurso cabe na minha rotina futura?",
+        "Qual situação costuma me fazer abandonar boas práticas?",
+        "Como criar lembretes sem converter gratidão em cobrança?",
+        "Com quem posso compartilhar um compromisso voluntário de continuidade?"
       ],
-      "desafio_pratico": "Revisar o diário e registrar as mudanças percebidas.",
-      "oracao_direcao": "Agradecer pelo percurso e pedir perseverança.",
-      "situacao": "planejado"
+      "desafio_pratico": "Montar um plano pessoal de 30 dias com frequência realista e um ponto de revisão.",
+      "oracao_direcao": "Agradecer pela jornada e pedir perseverança no próximo mês.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Planejar a continuidade após o estudo, com hábitos compatíveis com a vida real.",
+      "exemplo_pratico": "Uma pessoa termina o desafio de 40 dias e precisa evitar abandonar todos os hábitos no dia seguinte.",
+      "tipo_estudo": "aprofundamento"
     },
     {
       "dia": 40,
@@ -1085,20 +1200,28 @@
           131
         ]
       },
-      "tema": "A gratidão que honra ao Senhor",
+      "tema": "Enraizados em Cristo, agradecidos para sempre",
       "versiculo_base": "Colossenses 2:6–7",
-      "mensagem_devocional": "Concluir o ciclo com compromisso de cultivar gratidão centrada em Cristo.",
-      "estudo_biblico": "Estudar enraizamento em Cristo, fé e abundância de gratidão.",
+      "mensagem_devocional": "A gratidão amadurece à medida que a vida permanece enraizada em Cristo; o encerramento aponta para uma caminhada contínua.",
+      "estudo_biblico": "Estudar as imagens de andar, enraizar, edificar e firmar a fé em Colossenses 2:6–7; concluir distinguindo as práticas estudadas de seu fundamento em Cristo.",
       "questoes_reflexao": [
-        "Que aprendizado foi mais transformador?",
-        "Como manter a gratidão depois dos 40 dias?",
-        "Como compartilhar esse aprendizado no grupo?",
-        "Que verdade bíblica desta leitura quero guardar e por quê?",
-        "Qual ação concreta posso colocar em prática hoje?"
+        "Qual relação Paulo estabelece entre permanecer em Cristo e abundar em gratidão?",
+        "Que imagem da passagem representa meu aprendizado ao longo dos 40 dias?",
+        "Que obstáculo à gratidão aprendi a reconhecer com mais clareza?",
+        "Como os estudos modificaram minha compreensão de Deus e do próximo?",
+        "Que compromisso concreto desejo levar para a próxima etapa do grupo?"
       ],
-      "desafio_pratico": "Elaborar um compromisso pessoal de continuidade.",
-      "oracao_direcao": "Agradecer pelos 40 dias e pedir crescimento espiritual contínuo.",
-      "situacao": "planejado"
+      "desafio_pratico": "Preparar um testemunho voluntário de aprendizado e um compromisso pessoal de continuidade.",
+      "oracao_direcao": "Louvar a Cristo pela jornada e pedir crescimento permanente na fé.",
+      "situacao": "planejado",
+      "objetivo_aprendizagem": "Integrar os aprendizados do livro em uma visão cristocêntrica e de continuidade.",
+      "exemplo_pratico": "O grupo compartilha aprendizados diferentes, reconhecendo que o percurso de cada pessoa continua.",
+      "tipo_estudo": "aprofundamento"
     }
-  ]
+  ],
+  "biblia": {
+    "traducao": "Almeida Revista e Corrigida (ARC)",
+    "tradutor": "João Ferreira de Almeida",
+    "orientacao": "Perspectiva cristã evangélica, centrada em Cristo e fundamentada nas Escrituras. Conferir cada referência e o texto na ARC em edição identificada e autorizada antes de publicar ou narrar. Não misturar traduções, inventar citações, ou apresentar paráfrase como texto bíblico; respeitar direitos da edição. Se não houver acesso verificável ao texto ARC, informar pendência, não substituir silenciosamente."
+  }
 }
