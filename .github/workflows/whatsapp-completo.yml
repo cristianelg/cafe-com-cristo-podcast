@@ -1,0 +1,52 @@
+name: Gerar MP3 completo para WhatsApp
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'roteiros/whatsapp/dia_*.json'
+permissions:
+  contents: read
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: command -v ffmpeg && command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Renderizar apenas roteiros de WhatsApp alterados
+        shell: bash
+        run: |
+          mkdir -p whatsapp
+          git diff --name-only HEAD^ HEAD -- 'roteiros/whatsapp/dia_*.json' > /tmp/roteiros_whatsapp.txt
+          python - <<'PY'
+          import json, tempfile, subprocess
+          from pathlib import Path
+          from types import SimpleNamespace
+          import gerar
+          fontes = [Path(s) for s in Path('/tmp/roteiros_whatsapp.txt').read_text().splitlines() if s]
+          assert fontes
+          for fonte in fontes:
+              conteudo = json.loads(fonte.read_text(encoding='utf-8'))
+              dia = fonte.stem.split('_')[-1]
+              destino = Path('whatsapp') / f'Cafe_com_Cristo_Dia_{dia}_completo.mp3'
+              args = SimpleNamespace(engine='edge',voice='pt-BR-FranciscaNeural',rate='+7%',model=None)
+              with tempfile.TemporaryDirectory() as tmp:
+                  voz = Path(tmp) / 'voz.wav'
+                  mp3 = Path(tmp) / 'completo.mp3'
+                  gerar.narrate_sections(conteudo, voz, args)
+                  gerar.mix(voz, Path('assets/trilha_original.mp3'), mp3, .07)
+                  subprocess.run(['ffmpeg','-v','error','-y','-i',str(mp3),'-c:a','libmp3lame','-b:a','48k',str(destino)],check=True)
+                  subprocess.run(['ffmpeg','-v','error','-i',str(destino),'-f','null','-'],check=True)
+                  assert 120 < gerar.duration(destino) < 1200
+                  print(destino, gerar.duration(destino))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whatsapp-completo
+          path: whatsapp/*.mp3
+          retention-days: 1
