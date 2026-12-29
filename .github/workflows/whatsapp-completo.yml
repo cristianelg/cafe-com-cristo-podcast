@@ -34,7 +34,7 @@ jobs:
               conteudo = json.loads(fonte.read_text(encoding='utf-8'))
               dia = fonte.stem.split('_')[-1]
               destino = Path('whatsapp') / f'Cafe_com_Cristo_Dia_{dia}_completo.mp3'
-              args = SimpleNamespace(engine='edge',voice='pt-BR-FranciscaNeural',rate='+7%',model=None)
+              args = SimpleNamespace(engine='edge',voice='pt-BR-FranciscaNeural',rate='-18%',model=None)
               with tempfile.TemporaryDirectory() as tmp:
                   voz = Path(tmp) / 'voz.wav'
                   mp3 = Path(tmp) / 'completo.mp3'
