@@ -20,7 +20,7 @@ Para usar uma gravação autorizada:
 ```
 python gerar.py --dia 1 --tipo devocional --voz-gravada minha_voz.wav
 ```
-A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=+7%.
+A narração é preservada. Ajuste o volume da trilha com --gain 0.10 ou a voz Edge com --voice e --rate=-18%.
 Arquivos de saída ficam em saida/. O programa preserva os arquivos existentes por padrão; use `--force` para regenerar com substituição atômica após validação.
 ## Rotina diária: publicação automática
 - Dia 1: 27/12/2026; dia 40: 04/02/2027 (horário de Brasília).
@@ -57,8 +57,12 @@ Arquivos de saída ficam em saida/. O programa preserva os arquivos existentes p
 - Trilha original: decodificação e duração verificadas; qualidade musical não foi avaliada por escuta neste ambiente.
 
 ## Perfil narrativo
-- Edge TTS: `pt-BR-FranciscaNeural` a +7% (aumento de 25 pontos percentuais sobre -18%); Piper: `atempo=1.15` (aumento de 0,25 sobre 0,90). Configuração aplicável aos próximos dias; preservar os MP3 dos dias 1 e 2 já publicados.
+- Edge TTS: `pt-BR-FranciscaNeural` a -18%; Piper: `atempo=0.90` (configuração anterior restaurada por solicitação de Cristiane em 28/12/2026). Configuração aplicável aos próximos dias; preservar os MP3 dos dias 1 e 2 já publicados.
 - Roteiros aceitam listas de objetos `texto` e `pausa` (em segundos); texto antigo continua aceito.
 - Pausas de cerca de 1,4–2 s entre blocos e 3,5 s em perguntas reflexivas.
 - Trilha de fundo em 0,07 de ganho durante a fala; introdução de 5 s e encerramento de 7 s.
 - Estruture os próximos roteiros com contexto, explicação, exemplo, aplicação, reflexão e oração. Não acrescente texto não autorizado do livro.
+
+### Dia 03 — PDF autoral e correção de áudio
+- Cristiane autorizou expressamente a publicação do PDF autoral do estudo Dia 03 em 28/12/2026, sem reprodução das páginas do livro. O arquivo autorizado foi publicado em `leitura/Cafe_com_Cristo_Dia_03.pdf`, vinculado a `estudos.json`; esta autorização específica não alterou automaticamente as regras dos demais dias.
+- Regenerar exclusivamente as faixas do Dia 03 no ritmo restaurado (-18%). Preserve os áudios dos Dias 1 e 2.
