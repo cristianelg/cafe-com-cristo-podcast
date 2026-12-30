@@ -5,9 +5,9 @@ O site lê tudo deste repositório (branch `main`). Não existe outro passo: o q
 
 ## Como o site funciona (importante para os links)
 Endereço principal: **https://grupocafecomcristo.netlify.app** (reserva: https://cristianelg.github.io/cafe-com-cristo-podcast/).
-O site tem três telas, e uma barra fixa no topo leva de uma para outra (Início, Sobre o grupo, Estudo e o botão do WhatsApp):
-1. **Início**: três botões lado a lado, *Sobre o grupo*, *Começar o estudo* e *Grupo no WhatsApp*.
-2. **Sobre o grupo**: propósito, orientações, o que compartilhar e evitar, princípios e o livro em estudo (o cartão do livro abre o estudo).
+O site tem três telas, e uma barra fixa no topo leva de uma para outra (Início, Sobre, Estudo, Playlist e Receber):
+1. **Início**: três botões lado a lado, *Sobre*, *Começar o estudo* e *Receber o estudo*.
+2. **Sobre**: Grupo de Leitura, propósito e o livro em estudo (o cartão do livro abre o estudo). Não há link de grupo de WhatsApp nem texto sobre amizade ou interação.
 3. **Estudo**: um dia de cada vez, com áudios, leitura, estudo bíblico, oração e perguntas.
 
 ### Link de cada dia
