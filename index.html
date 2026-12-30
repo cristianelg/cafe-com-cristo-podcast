@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Café com Cristo · 40 dias de gratidão</title>
-<meta name="description" content="Estudo diário do livro Gratidão: leitura, estudo bíblico e áudio.">
+<meta name="description" content="Grupo de leitura e estudo da Palavra de Deus. Livro em estudo: Gratidão.">
 <meta name="theme-color" content="#fcf6ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -116,11 +116,11 @@ footer{background:var(--aguada);color:var(--tinta);border-top:1px solid var(--li
 .abertura h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,7vw,46px);line-height:1.1}
 .abertura p{color:var(--suave);max-width:340px}
 .abertura button{border:0;background:#c98f86;color:#fff;border-radius:99px;padding:15px 34px;font:500 16px var(--sans);cursor:pointer}
-.sobre{padding:56px 0 24px}
+.sobre{padding:56px 28px 24px}
 .sobre .rot{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro);font-weight:500}
 .sobre h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,7vw,56px);line-height:1.05;margin:10px 0 14px}
 .sobre .obj{max-width:640px;font-size:1.06em}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;text-decoration:none;background:#25a66a;color:#fff;border-radius:99px;padding:15px 30px;font:500 16px var(--sans)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;text-decoration:none;background:#c98f86;color:#fff;border-radius:99px;padding:15px 30px;font:500 16px var(--sans)}
 .cta.peq{margin:0;padding:12px 24px;font-size:15px}
 .cards{display:grid;gap:18px;margin-top:38px}
 @media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
@@ -177,7 +177,6 @@ body[data-view="sobre"] .faixa,body[data-view="sobre"] #estudo{display:none}
 body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:none!important}
 .btn-ab{display:block;width:min(330px,100%);text-align:center;text-decoration:none;border-radius:99px;padding:15px 22px;font:500 16px var(--sans);background:rgba(255,252,246,.92);color:#5a3a30;border:1px solid #e4d5bb;box-shadow:0 8px 22px rgba(120,80,50,.18)}
 .btn-ab.primario{background:#c98f86;color:#fff;border-color:#c98f86}
-.btn-ab.zap{background:#25a66a;color:#fff;border-color:#25a66a}
 .acoes-ab{flex-direction:row!important;justify-content:center;align-items:stretch!important;gap:10px!important;flex-wrap:nowrap}
 .acoes-ab .btn-ab{flex:1 1 0;width:auto;max-width:230px;min-width:0;display:flex;align-items:center;justify-content:center;border-radius:22px;padding:14px 10px;font-size:clamp(13px,3.4vw,16px);line-height:1.2}
 :root{--tb:56px}
@@ -185,7 +184,6 @@ body[data-view="estudo"] header.capa,body[data-view="estudo"] #grupo{display:non
 .faixa{top:var(--tb)!important}
 .topbar a{text-decoration:none;color:var(--tinta);border:1px solid var(--linha);border-radius:99px;padding:8px clamp(10px,3vw,16px);font-size:clamp(12.5px,3.4vw,14px);font-weight:400;background:#fffaf2;white-space:nowrap}
 .topbar a.at{background:#c98f86;color:#fff;border-color:#c98f86}
-.topbar a.zap-s{background:#25a66a;color:#fff;border-color:#25a66a}
 .cartao-link{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s;cursor:pointer}
 .cartao-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(120,80,50,.16)}
 .cartao-link .abrir{display:inline-block;margin-top:14px;background:#c98f86;color:#fff;border-radius:99px;padding:10px 20px;font-weight:500;font-size:15px}
@@ -263,6 +261,27 @@ body.tem-player .fs{bottom:96px}
   .pl-ver{font-size:13px}
 }
 .fs{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);font:500 14px var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+/* ===== Cadastro, cancelamento e crédito ===== */
+#cadastro,#cancelar{display:none}
+body[data-view="cadastro"] #cadastro,body[data-view="cancelar"] #cancelar{display:block}
+body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[data-view="cadastro"] .faixa,body[data-view="cadastro"] #estudo,body[data-view="cancelar"] header.capa,body[data-view="cancelar"] #grupo,body[data-view="cancelar"] .faixa,body[data-view="cancelar"] #estudo{display:none!important}
+.form [hidden]{display:none!important}
+.form{display:grid;gap:16px;max-width:640px;margin:8px 0 56px}
+.form label{display:grid;gap:6px;font-weight:400;font-size:15px}
+.form input[type=text],.form input[type=tel],.form input[type=email],.form input[type=date]{width:100%;font:300 16px var(--sans);color:var(--tinta);background:#fffaf2;border:1px solid var(--linha);border-radius:14px;padding:12px 14px}
+.form input:focus-visible{outline:2px solid #c98f86;outline-offset:2px}
+.form fieldset{border:1px solid var(--linha);border-radius:18px;padding:12px 16px 14px}
+.form legend{font-weight:500;font-size:15px;padding:0 6px}
+.form .op{display:flex;gap:10px;align-items:flex-start;line-height:1.5;padding:5px 0;cursor:pointer}
+.form .op input{margin-top:5px;accent-color:#c98f86;flex:0 0 auto}
+.form .dica{font-size:13px;color:var(--suave);line-height:1.5}
+.form .armadilha{position:absolute;left:-9999px}
+.form button{justify-self:start}
+.aviso-f{border-radius:16px;padding:14px 18px;background:#e1ebdc;color:#2f4a31}
+.aviso-f.erro{background:#f6dcd6;color:#7d3442}
+.credito{font-family:var(--sans);font-style:normal;font-size:13px;line-height:1.5;color:var(--suave);margin-top:14px}
+.credito a{color:#7b3f45}
+.acoes-ab .credito{flex:1 1 100%;text-align:center;margin:2px 0 0;color:#4a362c}
 </style>
 </head>
 <body data-view="inicio">
@@ -290,30 +309,32 @@ body.tem-player .fs{bottom:96px}
 </defs></svg>
 
 <div class="abertura" id="abertura">
-  <picture class="fundo"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+  <picture class="fundo"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Leitura"></picture>
   <div class="acoes-ab">
-    <a class="btn-ab" href="#sobre">Sobre o grupo</a>
+    <a class="btn-ab" href="#sobre">Sobre</a>
     <a class="btn-ab primario" href="#estudo">Começar o estudo</a>
-    <a class="btn-ab zap" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Grupo no WhatsApp</a>
+    <a class="btn-ab" href="#cadastro">Receber o estudo</a>
     <a class="btn-ab ouvir" href="#playlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ouvir todos os áudios</a>
+    <p class="credito">Desenvolvido por <a href="https://www.linkedin.com/in/cristianeleite" target="_blank" rel="noopener">Cristiane Gonçalves</a> com Claude Code e OpenAI</p>
   </div>
 </div>
 
-<nav class="topbar" id="topbar"><a href="#inicio" data-v="inicio">Início</a><a href="#sobre" data-v="sobre">Sobre o grupo</a><a href="#estudo" data-v="estudo">Estudo</a><a href="#playlist" data-v="playlist">Playlist</a><a class="zap-s" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">WhatsApp</a></nav>
+<nav class="topbar" id="topbar"><a href="#inicio" data-v="inicio">Início</a><a href="#sobre" data-v="sobre">Sobre</a><a href="#estudo" data-v="estudo">Estudo</a><a href="#playlist" data-v="playlist">Playlist</a><a href="#cadastro" data-v="cadastro">Receber</a></nav>
 
 <header class="capa">
-  <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Leitura"></picture>
   <h1 class="so-leitor">Café com Cristo — 40 dias de Gratidão</h1>
 </header>
 
 <section class="pag sobre" id="grupo">
-  <div class="rot">Grupo de leitura no WhatsApp</div>
-  <h2>Café com Cristo</h2>
-  <p class="resumo">Um pequeno grupo independente para ler livros cristãos, estudar a Palavra e fortalecer a amizade e a comunhão, com encontros presenciais mensais para um café.</p>
+  <div class="rot">Sobre</div>
+  <h2 style="margin-bottom:0">Café com Cristo</h2>
+  <p class="sub" style="margin:0 0 14px">Grupo de Leitura</p>
+  <p class="resumo">Somos um grupo de leitura e estudo da Palavra de Deus. A cada jornada, um livro é escolhido para ser estudado em grupo.</p>
   <h3 class="sub">Nosso propósito</h3>
-  <p class="obj">Aprofundar o conhecimento da Palavra de Deus por meio da leitura de livros cristãos e estudos bíblicos, compartilhando experiências, reflexões e aprendizados.</p>
-  <p class="obj">Teremos encontros presenciais mensais para tomar um café, conversar e fortalecer nossa amizade e comunhão. Somos um pequeno grupo independente, sem vínculo com igrejas, denominações ou ministérios.</p>
-  <a class="cta" target="_blank" rel="noopener" href="https://chat.whatsapp.com/IwEgJzPpw31BB1UXhjj8sW">Participar do grupo no WhatsApp</a>
+  <p class="obj">Aprofundar o conhecimento da Palavra de Deus por meio da leitura do livro escolhido e de estudos bíblicos diários.</p>
+  <p class="obj">É uma iniciativa independente, sem vínculo com igrejas, denominações ou ministérios.</p>
+  <a class="cta" href="#cadastro">Receber o estudo todos os dias</a>
   <div class="cards">
     <a class="cartao cartao-link" href="#estudo">
       <img class="livro-card" src="capa-livro.png" alt="Capa do livro Gratidão"><h3>Estudo em andamento</h3>
@@ -328,56 +349,20 @@ body.tem-player .fs{bottom:96px}
       <span class="abrir">Abrir o estudo de hoje →</span>
     </a>
     <div class="cartao">
-      <h3>Orientações da jornada</h3>
+      <h3>Em cada dia de estudo</h3>
       <ul class="ok">
-        <li>Para convidar alguém, use o botão do grupo aqui na página ou a mensagem fixada no grupo.</li>
-        <li>As mensagens do grupo têm foco no estudo que está sendo ministrado.</li>
-        <li>Evitar links, imagens e vídeos; vamos focar em comentários e experiências sobre o tema estudado.</li>
-        <li>O estudo do dia fica sempre fixado no grupo.</li>
-        <li>Os estudos de outros dias ficam disponíveis aqui nesta página.</li>
+        <li>Resumo da leitura e versículos de apoio.</li>
+        <li>Uma pitada de estudo bíblico, com contexto e aplicação.</li>
+        <li>Áudio para ouvir o estudo.</li>
+        <li>Perguntas para reflexão, desafio e oração.</li>
+        <li>PDF do estudo para baixar.</li>
       </ul>
-    </div>
-    <div class="cartao">
-      <h3>O que compartilhar</h3>
-      <ul class="ok">
-        <li>Reflexões sobre o livro ou tema em estudo.</li>
-        <li>Experiências pessoais relacionadas à leitura.</li>
-        <li>Dúvidas, aprendizados e conhecimentos.</li>
-        <li>Indicações de livros cristãos e estudos bíblicos.</li>
-        <li>Pedidos de oração.</li>
-        <li>Sugestões para nossos encontros.</li>
-        <li>Materiais relevantes ao tema estudado.</li>
-      </ul>
-    </div>
-    <div class="cartao">
-      <h3>O que evitar</h3>
-      <ul class="nao">
-        <li>Links, vídeos, áudios e mensagens fora do contexto do estudo.</li>
-        <li>Propagandas, vendas e divulgações comerciais.</li>
-        <li>Correntes e mensagens de encaminhamento em massa.</li>
-        <li>Discussões políticas ou conflitos denominacionais.</li>
-        <li>Divulgação de eventos e atividades não relacionados ao propósito do grupo.</li>
-        <li>Julgamentos, críticas pessoais ou imposição de opiniões.</li>
-        <li>Compartilhamento de relatos pessoais de outras participantes sem autorização.</li>
-      </ul>
-    </div>
-    <div class="cartao">
-      <h3>Nossos princípios</h3>
-      <ul>
-        <li>Respeito às diferenças.</li>
-        <li>Liberdade para compartilhar e aprender.</li>
-        <li>Acolhimento e confidencialidade.</li>
-        <li>Participação espontânea, sem cobranças.</li>
-        <li>Compromisso com o propósito do grupo.</li>
-        <li>Cristo e a Palavra de Deus como centro de nossos estudos.</li>
-      </ul>
-      <p class="nota">Vamos preservar este espaço para que seja leve, agradável, edificante e especial para todas.</p>
     </div>
   </div>
 </section>
 
 <section class="pag sobre" id="playlist">
-  <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+  <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Leitura"></picture>
   <div class="rot" style="margin-top:34px">Reprodução contínua</div>
   <h2>Playlist</h2>
   <p class="resumo">Ouça os áudios de todos os dias em sequência, sem precisar iniciar um por um.</p>
@@ -406,10 +391,45 @@ body.tem-player .fs{bottom:96px}
   <div id="plLista"><p class="vazio">Carregando os áudios…</p></div>
 </section>
 
+<section class="pag sobre" id="cadastro">
+  <div class="rot">Estudo diário</div>
+  <h2>Receber o estudo</h2>
+  <p class="resumo">Preencha os dados e escolha como quer receber o estudo bíblico de cada dia.</p>
+  <form class="form" id="formCad" novalidate>
+    <label>Nome completo<input type="text" name="nome" autocomplete="name" maxlength="120" required></label>
+    <label>Cidade<input type="text" name="cidade" autocomplete="address-level2" maxlength="120" required></label>
+    <label>Telefone com DDD<input type="tel" name="telefone" autocomplete="tel-national" placeholder="(11) 91234-5678" maxlength="20" required></label>
+    <label class="op"><input type="checkbox" id="mesmoZap" checked> Meu WhatsApp é o mesmo número</label>
+    <label id="campoZap" hidden>WhatsApp com DDD<input type="tel" name="whatsapp" placeholder="(11) 91234-5678" maxlength="20"></label>
+    <label>Qual igreja você frequenta?<input type="text" name="igreja" maxlength="120" placeholder="Se não frequenta, escreva nenhuma" required></label>
+    <label>Data de nascimento<input type="date" name="nascimento" autocomplete="bday" min="1900-01-01" required></label>
+    <label>E-mail<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+    <fieldset>
+      <legend>Como quer receber o estudo?</legend>
+      <label class="op"><input type="radio" name="canal" value="email" checked> Por e-mail (PDF do estudo, todos os dias)</label>
+      <label class="op"><input type="radio" name="canal" value="whatsapp"> Pelo WhatsApp</label>
+    </fieldset>
+    <label class="op"><input type="checkbox" name="consentimento" required> <span>Autorizo o uso destes dados somente para receber o estudo bíblico.<br><span class="dica">Você pode cancelar quando quiser pelo link que vai no e-mail.</span></span></label>
+    <label class="armadilha" aria-hidden="true">Não preencha<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
+    <div class="aviso-f" id="cadAviso" role="status" hidden></div>
+    <button class="btn" type="submit">Cadastrar</button>
+  </form>
+</section>
+
+<section class="pag sobre" id="cancelar">
+  <div class="rot">Estudo diário</div>
+  <h2>Cancelar o recebimento</h2>
+  <p class="resumo" id="canTexto">Deseja parar de receber o estudo?</p>
+  <div class="form">
+    <div class="aviso-f" id="canAviso" role="status" hidden></div>
+    <button class="btn" type="button" id="canBtn">Sim, parar de receber</button>
+  </div>
+</section>
+
 <div class="faixa"><div class="dias" id="dias"></div></div>
 <div class="pag" id="estudo"></div>
 
-<footer>Um café, boas leituras, boas amizades e Cristo no centro de tudo.</footer>
+<footer>Um café, boas leituras e Cristo no centro de tudo.<p class="credito">Desenvolvido por <a href="https://www.linkedin.com/in/cristianeleite" target="_blank" rel="noopener">Cristiane Gonçalves</a> com Claude Code e OpenAI</p></footer>
 <button class="fs" id="aa" aria-label="Aumentar letra">Aa</button>
 
 <div class="mini" id="mini" role="region" aria-label="Player da playlist">
@@ -499,12 +519,12 @@ function render(){
   const perg = (L.perguntas || []).map(p => `<li>${esc(p)}</li>`).join('');
 
   $('#estudo').innerHTML = `
-    <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Estudo Bíblico"></picture>
+    <picture class="banner-dia"><source media="(max-aspect-ratio: 1/1)" srcset="capa-cafe-vertical.webp"><img src="capa-cafe.webp" alt="Café com Cristo — Grupo de Leitura"></picture>
     <div class="dia-cab">
       <div class="eyebrow">Dia ${esc(e.dia)} de ${TOTAL}${L.titulo ? ' · ' + esc(L.titulo) : ''}</div>
       <h2 class="titulo">${esc(e.titulo)}</h2>
       <div class="data">${data(e.data)}</div>
-      <nav class="menu"><a href="#sobre">O grupo</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a>${e.oracao ? '<a href="#oracao">Oração</a>' : ''}<a href="#perguntas">Perguntas</a></nav>
+      <nav class="menu"><a href="#sobre">Sobre</a><a href="#audio">Áudio</a><a href="#leitura">Leitura</a><a href="#estudo-biblico">Estudo bíblico</a>${e.oracao ? '<a href="#oracao">Oração</a>' : ''}<a href="#perguntas">Perguntas</a></nav>
     </div>
 
     ${arteDia(e)}
@@ -534,7 +554,7 @@ function render(){
       ${e.aprofundando?.length ? `<div class="bloco"><h4>Aprofundando nosso conhecimento</h4><div class="c">${paras(e.aprofundando)}</div></div>` : ''}
       ${comp ? `<div class="bloco"><h4>Textos complementares</h4><div class="c"><ul class="p">${comp}</ul></div></div>` : ''}
       ${e.aplicacao?.length ? `<div class="bloco"><h4>Aplicação para nossa vida</h4><div class="c">${paras(e.aplicacao)}</div></div>` : ''}
-      ${e.reflexao ? `<div class="bloco"><h4>Para compartilhar</h4><div class="c"><p>${esc(e.reflexao)}</p></div></div>` : ''}
+      ${e.reflexao ? `<div class="bloco"><h4>Para refletir</h4><div class="c"><p>${esc(e.reflexao)}</p></div></div>` : ''}
     </section>
 
     ${e.oracao ? `<section id="oracao" class="grupo oracao"><div class="rot">Para encerrar</div><h3>Oração</h3><div class="caixa-oracao">${paras(Array.isArray(e.oracao) ? e.oracao : [e.oracao])}</div></section>` : ''}
@@ -785,7 +805,43 @@ if ('mediaSession' in navigator){
 if ('IntersectionObserver' in window) new IntersectionObserver(es => document.body.classList.toggle('pl-fora', !es[0].isIntersecting), {rootMargin: '-60px 0px 0px 0px'}).observe(G('plPlayer'));
 desenhaTudo();
 
-const VISTAS = ['inicio','sobre','estudo','playlist']; let primeira = true;
+// ===== Cadastro e cancelamento =====
+const API = window.CAFE_API || 'https://ldxrlctwdfthivngxwwo.supabase.co/functions/v1/cafe-com-cristo';
+const avisoF = (id, texto, erro) => { const el = G(id); el.textContent = texto; el.hidden = !texto; el.classList.toggle('erro', !!erro); };
+G('mesmoZap').onchange = ev => G('campoZap').hidden = ev.target.checked;
+G('formCad').onsubmit = async ev => {
+  ev.preventDefault();
+  const f = ev.target, b = f.querySelector('button');
+  const d = Object.fromEntries(new FormData(f));
+  if (G('mesmoZap').checked) d.whatsapp = d.telefone;
+  d.consentimento = f.consentimento.checked;
+  b.disabled = true; b.textContent = 'Enviando…'; avisoF('cadAviso', '');
+  try {
+    const r = await fetch(API + '?acao=cadastrar', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(d)});
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.erro);
+    f.reset(); G('campoZap').hidden = true;
+    avisoF('cadAviso', 'Cadastro recebido! Confira seu e-mail (olhe também o lixo eletrônico).');
+  } catch (e) {
+    avisoF('cadAviso', e.message && !/fetch|JSON/i.test(e.message) ? e.message : 'Não foi possível enviar agora. Tente novamente em instantes.', true);
+  }
+  b.disabled = false; b.textContent = 'Cadastrar';
+};
+function telaCancelar(codigo){
+  const b = G('canBtn');
+  setVista('cancelar');
+  b.hidden = !codigo; b.disabled = false; avisoF('canAviso', codigo ? '' : 'Este link não é válido.', true);
+  b.onclick = async () => {
+    b.disabled = true;
+    try {
+      const r = await fetch(API + '?cancelar=' + encodeURIComponent(codigo), {method: 'POST'});
+      if (!(await r.json()).ok) throw 0;
+      b.hidden = true; avisoF('canAviso', 'Pronto: você não receberá mais o estudo.');
+    } catch { b.disabled = false; avisoF('canAviso', 'Não foi possível cancelar agora. Tente novamente.', true); }
+  };
+}
+
+const VISTAS = ['inicio','sobre','estudo','playlist','cadastro']; let primeira = true;
 function setVista(v){
   document.body.dataset.view = v;
   if (v === 'playlist') carregaDurs();
@@ -794,7 +850,8 @@ function setVista(v){
 }
 function rota(){
   const h = location.hash.slice(1);
-  if (VISTAS.includes(h)) setVista(h);
+  if (/^cancelar(=|-erro$)/.test(h)) telaCancelar(h.startsWith('cancelar=') ? h.slice(9) : '');
+  else if (VISTAS.includes(h)) setVista(h);
   else if (/^dia-\d+$/.test(h)) {
     const i = diaDoHash();
     if (i >= 0 && i !== atual) { atual = i; render(); }
