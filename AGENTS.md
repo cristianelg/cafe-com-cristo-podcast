@@ -24,3 +24,10 @@
 - Ritmo narrativo restaurado por Cristiane: `pt-BR-FranciscaNeural`, taxa `-18%` (Edge TTS), ou `atempo=0.90` (Piper), preservando a trilha e pausas originais. Não alterar dias anteriores.
 
 - Confirmação final de Cristiane, 29/12/2026: todos os 40 dias terão exclusivamente o PDF autoral do estudo no site. Não publicar recortes nem livro integral. Manter o PDF autoral no pacote diário único, sem disparos extras.
+
+## Propósito do grupo (Cristiane, 30/12/2026)
+- O Café com Cristo é um **Grupo de Leitura**: leitura e estudo da Palavra de Deus. A cada jornada, um livro é escolhido para ser estudado em grupo.
+- Não é grupo de amizade nem de interação. Em mensagens, e-mails, áudios, artes e PDFs, não fale em amizade, encontros, café presencial, interação ou convite para grupo de WhatsApp.
+- Nos materiais novos, use "Grupo de Leitura" como subtítulo de "Café com Cristo".
+- O site tem cadastro próprio (https://grupocafecomcristo.netlify.app/#cadastro). Os inscritos por e-mail recebem automaticamente, às 07h, o PDF publicado em `leitura/`; não envie e-mail a eles por outro meio.
+
