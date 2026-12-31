@@ -282,6 +282,25 @@ body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[da
 .credito{font-family:var(--sans);font-style:normal;font-size:13px;line-height:1.5;color:var(--suave);margin-top:14px}
 .credito a{color:#7b3f45}
 .acoes-ab .credito{flex:1 1 100%;text-align:center;margin:2px 0 0;color:#4a362c}
+/* ===== Referências bíblicas e janela da passagem ===== */
+.ref{color:inherit;font:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--ouro);text-decoration-thickness:2px;text-underline-offset:3px}
+.rp{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;background:rgba(59,43,37,.45);padding:20px}
+.rp[hidden]{display:none}
+.rp-c{background:var(--creme);color:var(--tinta);width:min(560px,100%);max-height:80vh;overflow:auto;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.3);padding:18px 22px 22px;text-align:left}
+.rp-t{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.rp-t h4{margin:0;flex:1;font-family:var(--serif);font-weight:400;font-size:1.3em}
+.rp-x{order:2;border:1px solid var(--linha);background:var(--creme);color:var(--tinta);border-radius:18px;padding:6px 14px;font:400 14px var(--sans);cursor:pointer}
+#rpAbrir{display:inline-block;margin:4px 0}
+.rp-n{font-size:12.5px;color:var(--suave)}
+@media (max-width:900px),(pointer:coarse){
+  .rp{align-items:flex-end;padding:0}
+  .rp-c{width:100%;max-height:70vh;border-radius:20px 20px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+  .rp-x{order:0}
+  /* nada de botões no canto inferior direito */
+  .fs{left:16px;right:auto}
+  .mini input.rg{display:block;width:60%}
+  .mini .info{order:2;pointer-events:none;text-align:right}
+}
 </style>
 </head>
 <body data-view="inicio">
@@ -428,6 +447,13 @@ body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[da
 <footer>Um café, boas leituras e Cristo no centro de tudo.<p class="credito">Desenvolvido por <a href="https://www.linkedin.com/in/cristianeleite" target="_blank" rel="noopener">Cristiane Gonçalves</a> com Claude Code e OpenAI</p></footer>
 <button class="fs" id="aa" aria-label="Aumentar letra">Aa</button>
 
+<div class="rp" id="rp" hidden><div class="rp-c" role="dialog" aria-modal="true" aria-labelledby="rpT">
+  <div class="rp-t"><button type="button" class="rp-x" id="rpX">✕ Fechar</button><h4 id="rpT"></h4></div>
+  <div id="rpTexto"></div>
+  <p><a class="btn sec" id="rpAbrir" target="_blank" rel="noopener">Abrir a passagem (ARC)</a></p>
+  <p class="rp-n">Almeida Revista e Corrigida (ARC), Sociedade Bíblica do Brasil.</p>
+</div></div>
+
 <div class="mini" id="mini" role="region" aria-label="Player da playlist">
   <input class="rg" type="range" id="miniSeek" min="0" max="1000" value="0" step="1" aria-label="Posição do áudio">
   <div class="linha">
@@ -571,6 +597,7 @@ function render(){
       <button id="prox" ${atual===E.length-1?'disabled':''}>Próximo dia →</button>
     </div>`;
 
+  marcarRefs($('#estudo'));
   $('#copiar').onclick = async ev => {
     const b = ev.currentTarget, u = linkDoDia(e);
     try { await navigator.clipboard.writeText(u); } catch { const t = document.createElement('textarea'); t.value = u; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
@@ -858,6 +885,65 @@ function rota(){
   primeira = false;
 }
 addEventListener('hashchange', rota); rota();
+
+// ===== Referências bíblicas: sublinha e abre a passagem (versão ARC) =====
+const LIVROS = {'Gênesis':'gn','Êxodo':'ex','Levítico':'lv','Números':'nm','Deuteronômio':'dt','Josué':'js','Juízes':'jz','Rute':'rt','1 Samuel':'1sm','2 Samuel':'2sm','1 Reis':'1rs','2 Reis':'2rs','1 Crônicas':'1cr','2 Crônicas':'2cr','Esdras':'ed','Neemias':'ne','Ester':'et','Jó':'job','Salmos':'sl','Salmo':'sl','Provérbios':'pv','Eclesiastes':'ec','Cânticos':'ct','Isaías':'is','Jeremias':'jr','Lamentações':'lm','Ezequiel':'ez','Daniel':'dn','Oseias':'os','Joel':'jl','Amós':'am','Obadias':'ob','Jonas':'jn','Miqueias':'mq','Naum':'na','Habacuque':'hc','Sofonias':'sf','Ageu':'ag','Zacarias':'zc','Malaquias':'ml','Mateus':'mt','Marcos':'mc','Lucas':'lc','João':'jo','Atos':'atos','Romanos':'rm','1 Coríntios':'1co','2 Coríntios':'2co','Gálatas':'gl','Efésios':'ef','Filipenses':'fp','Colossenses':'cl','1 Tessalonicenses':'1ts','2 Tessalonicenses':'2ts','1 Timóteo':'1tm','2 Timóteo':'2tm','Tito':'tt','Filemom':'fm','Hebreus':'hb','Tiago':'tg','1 Pedro':'1pe','2 Pedro':'2pe','1 João':'1jo','2 João':'2jo','3 João':'3jo','Judas':'jd','Apocalipse':'ap'};
+const RE_REF = new RegExp('(?<![\\p{L}\\d])(' + Object.keys(LIVROS).sort((a,b) => b.length - a.length).join('|') + ')\\s(\\d{1,3})(?::(\\d{1,3})(?:\\s?[–-]\\s?(\\d{1,3}))?)?', 'gu');
+function lerRef(t){
+  const m = [...String(t).matchAll(RE_REF)][0]; if (!m) return null;
+  const sigla = LIVROS[m[1]], cap = m[2], v1 = m[3] || '', v2 = m[4] || v1;
+  return {sigla, cap, v1, v2, chave: [sigla, cap, v1, v2].join('|')};
+}
+function textoDaRef(r){
+  const T = {};
+  for (const e of D.estudos){
+    const itens = [[e.referencia, e.versiculo], ...((e.leitura || {}).versiculos_apoio || []).map(v => [v.ref, v.texto])];
+    for (const [ref, texto] of itens){ const k = ref && lerRef(ref); if (k && texto && !T[k.chave]) T[k.chave] = texto; }
+  }
+  if (T[r.chave]) return T[r.chave];
+  const partes = [];
+  for (let v = +r.v1; r.v1 && v <= +r.v2; v++){ const x = T[[r.sigla, r.cap, v, v].join('|')]; if (!x) return ''; partes.push(x); }
+  return partes.join(' ');
+}
+function marcarRefs(raiz){
+  if (!raiz) return;
+  const andar = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT), nos = [];
+  while (andar.nextNode()) if (!andar.currentNode.parentElement.closest('a,button,script,style,h2')) nos.push(andar.currentNode);
+  for (const no of nos){
+    const s = no.nodeValue, achados = [...s.matchAll(RE_REF)]; if (!achados.length) continue;
+    const f = document.createDocumentFragment(); let fim = 0;
+    for (const m of achados){
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'ref'; b.textContent = m[0];
+      f.append(s.slice(fim, m.index), b); fim = m.index + m[0].length;
+    }
+    f.append(s.slice(fim)); no.replaceWith(f);
+  }
+}
+let refOrigem = null;
+function fecharRef(){ G('rp').hidden = true; refOrigem?.focus(); }
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.ref'); if (!b) return;
+  const r = lerRef(b.textContent); if (!r) return;
+  refOrigem = b;
+  const texto = textoDaRef(r);
+  // No computador, capítulos inteiros abrem direto a janela da passagem.
+  const url = 'https://www.bibliaonline.com.br/arc/' + r.sigla + '/' + r.cap + (r.v1 ? '/' + r.v1 + (r.v2 !== r.v1 ? '-' + r.v2 : '') : '');
+  if (!texto && !matchMedia('(max-width:900px),(pointer:coarse)').matches && window.open(url, 'passagem', 'popup,width=640,height=720')) return;
+  G('rpT').textContent = b.textContent;
+  G('rpTexto').innerHTML = texto ? '<p>“' + esc(texto) + '”</p>' : '<p>Toque em “Abrir a passagem” para ler o texto completo.</p>';
+  G('rpAbrir').href = url;
+  G('rp').hidden = false; G('rpX').focus();
+});
+// No computador a passagem abre numa janelinha; no celular e no tablet, numa nova aba.
+G('rpAbrir').onclick = ev => {
+  if (matchMedia('(max-width:900px),(pointer:coarse)').matches) return;
+  if (window.open(ev.currentTarget.href, 'passagem', 'popup,width=640,height=720')) ev.preventDefault();
+};
+G('rpX').onclick = fecharRef;
+G('rp').onclick = ev => { if (ev.target === G('rp')) fecharRef(); };
+addEventListener('keydown', ev => { if (ev.key === 'Escape' && !G('rp').hidden) fecharRef(); });
+addEventListener('hashchange', () => { G('rp').hidden = true; });
+marcarRefs(G('grupo'));
 </script>
 </body>
 </html>
