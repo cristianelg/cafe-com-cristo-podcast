@@ -394,7 +394,7 @@ body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[da
 <section class="pag sobre" id="cadastro">
   <div class="rot">Estudo diário</div>
   <h2>Receber o estudo</h2>
-  <p class="resumo">Preencha os dados e escolha como quer receber o estudo bíblico de cada dia. Todos os campos são obrigatórios.</p>
+  <p class="resumo">Preencha os dados para receber o estudo bíblico de cada dia. <b>O estudo será enviado pelo WhatsApp.</b> Todos os campos são obrigatórios.</p>
   <form class="form" id="formCad" novalidate>
     <label>Nome completo<input type="text" name="nome" autocomplete="name" maxlength="120" required></label>
     <label>Cidade<input type="text" name="cidade" autocomplete="address-level2" maxlength="120" required></label>
@@ -404,11 +404,7 @@ body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[da
     <label>Qual igreja você frequenta?<input type="text" name="igreja" maxlength="120" placeholder="Se não frequenta, escreva nenhuma" required></label>
     <label>Data de nascimento<input type="date" name="nascimento" autocomplete="bday" min="1900-01-01" required></label>
     <label>E-mail<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
-    <fieldset>
-      <legend>Como quer receber o estudo?</legend>
-      <label class="op"><input type="radio" name="canal" value="email" checked> Por e-mail (PDF do estudo)</label>
-      <label class="op"><input type="radio" name="canal" value="whatsapp"> Pelo WhatsApp</label>
-    </fieldset>
+    <input type="hidden" name="canal" value="whatsapp">
     <label class="op"><input type="checkbox" name="consentimento" required> <span>Autorizo o uso destes dados somente para receber o estudo bíblico.<br><span class="dica">Para parar de receber, é só avisar a Cristiane.</span></span></label>
     <label class="armadilha" aria-hidden="true">Não preencha<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
     <div class="aviso-f" id="cadAviso" role="status" hidden></div>
@@ -821,7 +817,7 @@ G('formCad').onsubmit = async ev => {
     const j = await r.json();
     if (!j.ok) throw new Error(j.erro);
     f.reset(); G('campoZap').hidden = true;
-    avisoF('cadAviso', 'Cadastro recebido! A Cristiane vai enviar o estudo para você.');
+    avisoF('cadAviso', 'Cadastro recebido! A Cristiane vai enviar o estudo para você pelo WhatsApp.');
   } catch (e) {
     avisoF('cadAviso', e.message && !/fetch|JSON/i.test(e.message) ? e.message : 'Não foi possível enviar agora. Tente novamente em instantes.', true);
   }
