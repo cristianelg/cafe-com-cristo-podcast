@@ -29,5 +29,5 @@
 - O Café com Cristo é um **Grupo de Leitura**: leitura e estudo da Palavra de Deus. A cada jornada, um livro é escolhido para ser estudado em grupo.
 - Não é grupo de amizade nem de interação. Em mensagens, e-mails, áudios, artes e PDFs, não fale em amizade, encontros, café presencial, interação ou convite para grupo de WhatsApp.
 - Nos materiais novos, use "Grupo de Leitura" como subtítulo de "Café com Cristo".
-- O site tem cadastro próprio (https://grupocafecomcristo.netlify.app/#cadastro). Os inscritos por e-mail recebem automaticamente, às 07h, o PDF publicado em `leitura/`; não envie e-mail a eles por outro meio.
+- O site tem cadastro próprio (https://grupocafecomcristo.netlify.app/#cadastro). Às 07h a Cristiane recebe por e-mail o PDF publicado em `leitura/` com a lista de inscritos e faz o encaminhamento; não envie e-mail aos inscritos por outro meio.
 
