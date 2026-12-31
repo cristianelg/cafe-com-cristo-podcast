@@ -406,10 +406,10 @@ body[data-view="cadastro"] header.capa,body[data-view="cadastro"] #grupo,body[da
     <label>E-mail<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
     <fieldset>
       <legend>Como quer receber o estudo?</legend>
-      <label class="op"><input type="radio" name="canal" value="email" checked> Por e-mail (PDF do estudo, todos os dias)</label>
+      <label class="op"><input type="radio" name="canal" value="email" checked> Por e-mail (PDF do estudo)</label>
       <label class="op"><input type="radio" name="canal" value="whatsapp"> Pelo WhatsApp</label>
     </fieldset>
-    <label class="op"><input type="checkbox" name="consentimento" required> <span>Autorizo o uso destes dados somente para receber o estudo bíblico.<br><span class="dica">Você pode cancelar quando quiser pelo link que vai no e-mail.</span></span></label>
+    <label class="op"><input type="checkbox" name="consentimento" required> <span>Autorizo o uso destes dados somente para receber o estudo bíblico.<br><span class="dica">Para parar de receber, é só avisar a Cristiane.</span></span></label>
     <label class="armadilha" aria-hidden="true">Não preencha<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
     <div class="aviso-f" id="cadAviso" role="status" hidden></div>
     <button class="btn" type="submit">Cadastrar</button>
@@ -821,7 +821,7 @@ G('formCad').onsubmit = async ev => {
     const j = await r.json();
     if (!j.ok) throw new Error(j.erro);
     f.reset(); G('campoZap').hidden = true;
-    avisoF('cadAviso', 'Cadastro recebido! Confira seu e-mail (olhe também o lixo eletrônico).');
+    avisoF('cadAviso', 'Cadastro recebido! A Cristiane vai enviar o estudo para você.');
   } catch (e) {
     avisoF('cadAviso', e.message && !/fetch|JSON/i.test(e.message) ? e.message : 'Não foi possível enviar agora. Tente novamente em instantes.', true);
   }
